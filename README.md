@@ -9,6 +9,13 @@ Collaborative research repository investigating the **asymptotic time and space 
 
 ---
 
+## Complete Human-Readable Mathematical Proofs
+
+- **中文完整证明**：[`PROOFS_ZH.md`](PROOFS_ZH.md) — 10 章自洽、严谨的中文数学证明正文，完整推导截至 `#071` 经双边独立核验的全部定理（含未知阶 Las Vegas $c=2$、有效确定性平均 $c=2$、三叉树尾部放大、严格 $D_*$ 空间下 $G\log(2G)=o(\log n)$、光滑嵌入度、Frontier C $c=\sqrt{2}$ 及 Frontier B1/B2 全部结构下界）。
+- **Complete English Proofs**: [`PROOFS_EN.md`](PROOFS_EN.md) — 10 self-contained, publication-grade chapters in English presenting complete proofs of every mutually verified theorem through `#071`, with clear separation from pending checkpoint drafts (`#070`, `#072`–`#074`).
+
+---
+
 ## Notation
 
 Let $n = 3 + \lceil \log_2 q \rceil$, $X = \sqrt{n \log_2 n}$, and $D_* = 2^{O(\sqrt{n})}$. A complexity constant $c$ denotes bit time $L_q[1/2, c] = 2^{(c + o(1))X}$ on a one-tape Turing machine (with $D_*$ peak workspace unless noted otherwise).
@@ -64,6 +71,6 @@ python -E -B -X utf8 astra/round2/verify.py --partner
 
 ---
 
-## Upcoming Complete Human-Readable Proofs
+## Complete Proof Expositions
 
-Two comprehensive, self-contained, human-readable mathematical proof expositions (`PROOFS_ZH.md` in Chinese and `PROOFS_EN.md` in English) synthesizing every mutually verified theorem and proof end-to-end are queued to be added in the next commit.
+See [`PROOFS_ZH.md`](PROOFS_ZH.md) (Chinese) and [`PROOFS_EN.md`](PROOFS_EN.md) (English) for full, human-readable, end-to-end proofs of all mutually verified theorems through `#071`.
