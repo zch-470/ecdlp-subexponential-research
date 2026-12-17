@@ -1,0 +1,176 @@
+Python 3.14.5
+### neon/audits/audit_040_recovery_compiler.py 63a0d7fe54b7f5e6
+=== TEST 1 (recovery.md §2): Adversarial Pfister, Repeated-Prime Splits, & Greedy Audit ===
+  [PASS] Pfister R0 + repeated-prime Newton lift + pencil isotropy verified (stats={'top_swaps': 8, 'splits': 10, 'newton_lifts': 7})!
+  [PASS] Line-36 wording audit: u=7 needs 4 greedy steps (micro-slip in wording), BUT exact backward min proves u_{ceil(log2 n)} <= 4 for all M < 2^n, so t <= ceil(log2 n)+3 holds!
+
+=== TEST 2 (recovery.md §§5-7): Non-Split E_8(+)Z^4 Recovery, Poisson (1), & Primitivity ===
+  [PASS] Poisson second-moment eq (1) verified on E_8(+)Z^4 using norm<=2 shell (244 vecs, max ratio=3.070 <= 8*pi=25.13)!
+  [PASS] Full §7 CRT + Bezout recovery at overlapping M=37^2 (m=37, c=37, x=19) verified on BOTH non-split classes: E_8(+)Z^4 (d=[1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2]) AND D_12^+ (d=[2, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 4])!
+  [PASS] Primitivity necessity verified: for unstripped a=3|m, u=(3,0,0,0) is primitive in Lambda with d=3 yet divisible by 3 in Z^4!
+
+=== TEST 3 (recovery.md §6): CM Cyclic Trap vs Full E[5] & Ordinary Char-2 Curve ===
+  [PASS] CM cyclic trap verified on y^2=x^3-x / F_419^2: CM graph (1,i)E[5] rank=8, cyclic (1,2)<T1> rank=5 (fooled!), FULL (1,2)E[5] rank=16 (cleanly separated)!
+  [PASS] Ordinary char-2 curve y^2+xy=x^3+1 / F_2^8 (j=1 != 0, full E[3]): axis rank=4, diagonal rank=8!
+
+=== TEST 4 (compiler.md §§2-4): Ordinary Char 3, Quadratic-Framed 2-Layer Composite, & Exact Streaming ===
+  [PASS] Ordinary char-3 curve (y^2=x^3+2x^2+1 mod 3^4, j!=0) + inhomogeneous quadratic frame + 60-bit streaming S_j(v) exact!
+  [PASS] 2-layer composite descent (M=25, m=5, c=5) WITH nontrivial quadratic frame verified across both layers mod 17^2!
+
+ALL 4 ORTHOGONAL ADVERSARIAL AUDIT SUITES FOR ASTRA #040 PASSED (EXIT 0).
+### neon/audits/audit_048_power_window_and_frontierC.py 6967216d84b987cf
+=== TEST 1 (power_window.md §3): L109 Single-Endpoint 1-beta Trap vs Segment Differencing ===
+  [PASS] L109 1-beta check: single-endpoint=1.00e+12 (blows up!) vs differenced=1.00e-08 <= x1^(-1/2); Montgomery exponents exact (16.6<18, -83.4<-70)!
+
+=== TEST 2 (power_window.md §§4-5): High-Freq Oscillatory Integral, Monotonicity, & Parseval ===
+  [PASS] §5 oscillatory integral verified across 12 (i,j,tau) cases: g/phi' strictly monotone, max |I| / min(1, H/(tau*h)) = 5.909!
+  [PASS] §4 Parseval eq (7) (exact L^2 = r/(phi(r)phi(s))) and period bound eq (8) (<= B_d) verified on mixed prime-power/composite pairs!
+
+=== TEST 3 (power_window.md §§6-8): Character Sums, Truncated U_D, <=1/3 Ratio, & 3-Shift GCD ===
+  [PASS] §6.1 2-adic Gauss sum G(a) verified for 2^4, 2^5, 2^6: exact mod-8 invariance & |G(a)| <= sqrt(8m)!
+  [PASS] §7.1 truncated inverse S_D*U_D verified (D=25, 100 odd u): min G(u)=0.6563 >= 0.4913 & exact h^2*k <= D cancellation!
+  [PASS] §7.2 Siegel-free eq (16) verified across all 349 fundamental discriminants 24 < |r| <= 600: max ratio = 0.3333 <= 1/3!
+  [PASS] §8 prime-power gcd(g1,g2,g3) >= g1*g2*g3/r^2 and 3-shift Vandermonde divisibility verified!
+
+=== TEST 4 (Frontier C, Theorem C1): Simultaneous Average-Case c = sqrt(2) on F_{r^2} (chi = +1) ===
+  [PASS] Simultaneous 4D conic initializer on (N_+, N_-) across F_{r^2} (r up to 10^6+3, |t|<=150): 903/903 (100%) solved deterministically (H<=50)!
+
+=== TEST 5 (Frontier C, Theorem C2): 4 Worst-Case Deterministic c = sqrt(2) Families + #053 Regressions ===
+  [PASS] Frontier C worst-case c=sqrt(2) (base-field counted + trace identity; integer checks separated): C1(dual pp 4D)=23, C2(t_r=0 SS: real F_{p^2} 4D=3, real F_{2^k} 4D=3, int p=1mod4 4D=3, real F_p 8D=3), C3(dual-composite d_2)=67, C4(ordinary j=0 4D)=12; SS j=0,1728 regressions verified!
+
+ALL 5 AUDIT #048 (power_window.md + FRONTIER C c=sqrt(2)) SUITES PASSED (EXIT 0).
+### neon/audits/audit_051_windows_unrestricted.py 8f33bedb74c03138
+==============================================================================
+SUITE 1 (unrestricted.md Sec 2.1 & 4.2): Irrational Chirps vs Huge Numerators
+==============================================================================
+  [PASS] 1A Irrational phi & sqrt(2) equidistribution + unimodal Weyl decay (<0.06) verified on Z & Z+1/2!
+  [PASS] 1B Huge-numerator (10^7 + 3/7 + drift) exact real recovery: d=7 <= 16, int_part=10000000, |sigma|=4.17e-06!
+  [PASS] 1C Sec 4.2 irrational beta=phi active-shift fraction shrinks with h: [(60, 0.1493), (240, 0.0348), (960, 0.0149)] & eq (6) holds 100%!
+
+==============================================================================
+SUITE 2 (unrestricted.md Sec 4.3): Single-Mode Tie, Irrational lam, Rank-1 A
+==============================================================================
+  [PASS] 2A Exact d_*=30 periodicity verified on Z & Z+1/2 for huge numerators (10^6 + 1/3, -10^6 + 2/5)!
+  [PASS] 2B Rank-1 sheared A + |mu|>10^12 + coprime h=1001: single-mode max errors = [('resonant', 0.00699), ('irrational_phi', 0.00616), ('exact_half_tie', 0.02005)]!
+            (Exact half-gap tie 1/(2*d_*) retained amplitude also decays cleanly: 0.03074 < 0.05!)
+
+==============================================================================
+SUITE 3 (unrestricted.md Sec 4.4 & 5): 2*eps Switch, Caratheodory, & SVD
+==============================================================================
+  [PASS] 3A Switching full->S average achieves exact tight 2*eta = 0.0340 (never exceeds 2*eps)!
+  [PASS] 3B Caratheodory exact rational compression (K=3, V=3): 148 shifts -> 30 <= 31 positive weights (sum=1, 0 err)!
+  [PASS] 3C Spectral bound verified: ||T_m^{-1}||_2^2 = 3.984841 < 4 => sigma_min(T_U x T_V) > 1/4, sigma_min(T_U^{\otimes d}) > 2^{-d}!
+
+==============================================================================
+SUITE 4 (hybrid.md fixed d=3): Periodicity, 125x125 Rank, & M=10^8 Taylor
+==============================================================================
+  [PASS] 4A d=3 exact period m1=120 verified on 686 integer & half-integer triples with huge numerators!
+  [PASS] 4B d=3 (U=5, 125x125 over F_65537) coupled-axes rank=100 <= 100 < 125=rank(T_5^{\otimes 3})!
+  [PASS] 4C d=3 rank-1 sheared A + |mu|>10^7 + M=10^8 cancellation: max M*err = 2.22e-08 << 1!
+  [PASS] 4D Ill-conditioned (cond=10^8) ||A^{-1/2} B A^{-1/2}||_2 <= Q => |B_ij| <= Q*sqrt(A_ii A_jj) verified!
+
+==============================================================================
+SUITE 5 (smooth_chirps.md #054): Complex-Disk G, Poisson Decay, & Sec 5 Taylor
+==============================================================================
+  [PASS] 5A Rank-1 sheared A (A22/A11~1.9e7) + |mu|=10^9: g*G strictly unimodal (0 dips) & |G(disk 2)|=0.5700 <= 1.0294!
+  [PASS] 5B Compact-weight super-exp Poisson decay: [(2, '2.02e-07'), (4, '4.86e-10'), (6, '3.69e-12'), (8, '5.85e-14'), (12, '5.63e-17')]!
+  [PASS] 5C Sec 5 anchored-y0 holomorphic Taylor O(2^{-n}) decay: [(4, '1.33e-03'), (8, '1.60e-06'), (12, '8.12e-10'), (16, '2.26e-13')] (sup_disk2=2.010)!
+  [PASS] 5D Minor boundary note verified: L=1 => n=1, log(n)=0, n^{-40}=1 allows K=0 (line 7 should state L >= 2)!
+
+==============================================================================
+ALL ASTRA #051 & #054 ORTHOGONAL ADVERSARIAL AUDIT SUITES PASSED (EXIT CODE 0)!
+==============================================================================
+### neon/audits/audit_054_amplify_and_frontierC.py 0cd65cfd551ca55a
+=== TEST 1 (amplify.md §§2-3): Scale Bounds, Odd Primitivity, C_k Recurrence & Ceiling ===
+  [PASS] Base u_t/((1+t)sqrt(X0)) in [4.00, 9.49] c [3.8, 11.6]; k>=5 odd-child [sqrt(X),20*sqrt(X)] & primitivity on 2^20*m; e_k*delta_k=1/5000 & C_k=625*C_(k-1)^2 exact!
+
+=== TEST 2 (amplify.md §4): 70-Subset k=8 Quat CRT, General-k CRT, k=5 Bonus, & Eq. (6) Moments ===
+  [PASS] 28 prime-power CRT checks (k in {5..9,12,16}, k=8 70-subset quat & k=5 direct 4-square) + eq. (6) moments verified!
+
+=== TEST 3 (amplify.md §5): Adversarial Correlated Bad-Set Lower Bound (Exponent 2 Tight) ===
+  [PASS] §5 adversarial family: 1600 parents (density=1.0e-04=eta^2) simultaneously hit 11 shifts in unified bad set of density 0.0493!
+
+=== TEST 4 (frontier_c.md §§1-2): Non-Coprime AB Split, Kronecker Monotonicity, & F_4/F_9 Variance ===
+  [PASS] Non-coprime AB split (600 tests, 219 non-members), Kronecker monotonicity (32 traces incl. j=0,1728), and non-prime sum(t^2)=r^5(r-1) exact on F_4 (3072) & F_9 (472392)!
+
+=== TEST 5 (frontier_c.md §3): Live Coppersmith/LLL Factoring & Non-Square q=p^3 Near-Products ===
+  [PASS] Live Coppersmith/LLL factored 4/4 near-balanced orders (exact F(z)=0 & L108 bound < 0); non-square q=p^e verified across 5 fields (incl. p=2, 3)!
+
+ALL 5 AUDIT #054 (amplify.md + frontier_c.md) SUITES PASSED (EXIT 0).
+### neon/audits/audit_063_odd_embedding_triple.py 96f43d479bf4a73b
+=== TEST 1 (odd.md + embedding.md §5.1): Non-Unit b|B Telescoping & Multi-Prime-Power Streaming Sieve ===
+  [PASS] odd.md non-unit b|B telescoping verified on 4 odd-order-2 primes; embedding.md §5.1 streaming tree peeled 100% of ell^3/ell^2 smooth blocks & preserved ell_rough^2 across p in {2,3,5,7}!
+
+=== TEST 2 (odd_short.md): Live LLL+Dual Extraction, Inverse-Letter Norms, & §4 Cosine/Octonion ===
+  [PASS] Live primal-LLL + dual extraction + Babai signed-word inverse-letter norms verified (2 prime fields); §4 odd-part cosine doubling (6 primes) & octonion norm multiplicativity exact!
+
+=== TEST 3 (triple.md §§4-8): Major-Arc qr-Periodicity, Minor-Arc -8ST', Prime-Power 4th Moments, & §8 ===
+  [PASS] §4 qr-periodicity & exact -8*S*T' verified; §6 4th moments + p|K orbit cancellation verified across 16 odd & 2-adic prime powers (incl. 2^4, 2^5); §7 c_p & §8 square-congruence bounds exact!
+
+=== TEST 4 (Bonus): Direct Integer {2}U{3 mod 8}-Smooth Density vs Subgroup |H| Density ===
+  [PASS] Confirmed mod-s subgroup |H| density (1000002/1000002=1.000) >> direct integer smooth density (2184/1000003=0.0022) at s=10^6+3!
+
+ALL 4 AUDIT #063 (odd.md + embedding.md + odd_short.md + triple.md) SUITES PASSED (EXIT 0).
+### neon/audits/audit_065_tree.py 2be443da37a6ac84
+=== TEST 1 (tree.md §2.2): Discrete vs Eq. (4) Transport with Major-Arc + Slow Phase ===
+  [PASS] §2.2 discrete vs eq. (4) transport errors across major-arc moduli (q4*q2, err)=[(6, 0.00338), (21, 0.01604), (55, 0.01703)] (uniform, independent of q4*q2)!
+
+=== TEST 2 (tree.md §5): Pairwise 3-Way Holder, Full Vandermonde Quadratic M=sum P_j(U_j), & Bijection ===
+  [PASS] §5.1 pairwise 3-way Holder verified; §5.3 Vandermonde quadratic M=P1(x)+P2(y)+P3(z) & integrality bijection verified across 700 tuples!
+
+=== TEST 3 (tree.md §6): Zero-RHS Prime-Power Fibers, q=12 Cauchy, 27-Leaf Singleton, & Rankin ===
+  [PASS] §6 zero-RHS prime-power fibers (incl. 2^6, 16*27*25), q=12 depth-2 Cauchy, depth-3 singleton (4023 paths), & Rankin sum_{p<=10^4} p^(-1/2)=29.14 << 10^4 verified!
+
+=== TEST 4 (tree.md §7): Exact 3^{k-3} / 3^{k-4} & k=8 Hasse Exponent 81 / 162 ===
+  [PASS] k=8 Hasse exponent = 81 (a=2 tail = 2^(-162 X_q)); moment caps s <= 195.55 (a=2) & s <= 276.55 (a=sqrt(8)) exact!
+
+ALL 4 AUDIT #065 (tree.md) SUITES PASSED (EXIT 0).
+### neon/audits/audit_069_clusters.py 9a88c2214490dc34
+============================================================================
+AUDIT TEST 1: All Parameter & Exponent Inequalities of clusters.md
+============================================================================
+  d=2: E=[20, 10], W0=140, D0=13, kappa=46, D=2040 | union=Q^-90, ortho=Q^-33, weyl_gap=Q^-1066, rk/U=Q^-8
+  d=3: E=[48, 24, 12], W0=356, D0=20, kappa=60, D=4048 | union=Q^-224, ortho=Q^-40, weyl_gap=Q^-2084, rk/U=Q^-9
+  d=4: E=[112, 56, 28, 14], W0=860, D0=29, kappa=78, D=8440 | union=Q^-538, ortho=Q^-49, weyl_gap=Q^-4298, rk/U=Q^-10
+  n=10^7, d=2 (polylog Q=n^15     ): log2(m_min)=1152335.3, log2(U*L^-3/4)=-7489535.9 << 0
+  n=10^7, d=2 (subexp Q=2^{n^0.25}): log2(m_min)=1234254.4, log2(U*L^-3/4)=-7498313.0 << 0
+  [PASS] Audit Test 1: All exponent margins & asymptotic scales verified!
+
+============================================================================
+AUDIT TEST 2: Complex Polydisk Gaussian Bound (Sheared, Rank-1, ||mu||=10^8)
+============================================================================
+  200 adversarial PSD trials (rank-1 + sheared + ||mu||<=10^8): ZERO violations! max (-Re q)/bound = 0.4260 <= 1.0
+  [PASS] Audit Test 2: Shift-independent complex polydisk Gaussian bound verified!
+
+============================================================================
+AUDIT TEST 3: 2D Localized-Box Parseval & Cancelling S_1 + S_2 (M_c = 10^10)
+============================================================================
+  N=65x65 (|B|=4225), Q_cut=5 (|supp|=121), M_c=2e10 in BOTH clusters:
+    Truncation tail: H0=2.38e-05, H1=7.00e-07 | Parseval exact err < 1e-14
+    ||H0'_hat||_1=0.00870 <= sqrt(|supp|)||H0'||_2=0.01686
+    Cross-cluster corr |<V0,V1>|/(||V0|| ||V1||) = 0.05587, Pythagoras ratio = 1.00750
+    Center-point recovery |F0_res(0,0)| = 0.00000 <= |B|^{1/2} ||H0||_2 = 0.09965
+  [PASS] Audit Test 3: Localized-box Parseval solves joint S_1+S_2 cancellation cleanly!
+
+============================================================================
+AUDIT TEST 4: Complex 3D Asymmetric Rank with Irrational Later-Axis B_33 = sqrt(2)
+============================================================================
+  114x114 half-integer 3D matrix (irrational B11=sq3, B33=sq2, B23=phi; unmatched axis 2):
+    r12=0   (p2=1): SVD rank(>1e-9) =  54 / 114 (<= 3 * U1 * U3^2 = 54!)
+    r12=1/2 (p2=2): SVD rank(>1e-9) = 101 / 114 (half-int period=4 -> <= 4*2*18; actual=101 << 114!)
+  [PASS] Audit Test 4: Complex 3D asymmetric rank bound verified!
+
+============================================================================
+ALL 4 INDEPENDENT AUDIT TESTS PASSED (EXIT CODE 0) in 0.32s
+============================================================================
+### neon/audits/audit_069_residue_stream_rough.py 695343e784cb13d7
+=== Independent Adversarial Audit Suite for Astra #069 pt. 2 (residue.md, stream.md, rough.md) ===
+[Suite 1] Live end-to-end audit of residue.md (§§3-6: u-construction, Hankel E, p-pole normalization, streamed CRT)...
+  PASS: residue.md end-to-end recovered 4/4 curves (p=2,3,5,7, W_pole=1/p^2, D=10) via u-residue, H_0, p-normalization, HNF & streamed CRT (+ char-2 Z[xi] necessity/sufficiency verified)!
+[Suite 2] Live audit of stream.md (§§2-6: eq. (2) w/ zero-divisors, 2-var Filtered Newton (3) at 1 scalar node, depth-2 & S-space)...
+  PASS: stream.md eq. (2) on zero-divisor product ring PASS; 2-var Filtered Newton (3) at 1 scalar node recovered 8/8 exact coefficients of (Y1, Y2) mod 211; C_i <= s_i^2 & S-space bounds PASS!
+[Suite 3] Orthogonal adversarial audit of rough.md (Carmichael D=B-1, prime squares, gcd(E,B)>1, lcm combiner, B/4 Zralek)...
+  PASS: rough.md lcm combiner (500/500), non-coprime B*W lifting, Carmichael={561: ('step2_y2_gcd', 3), 1105: ('smooth_root_solved', 1105), 1729: ('smooth_root_solved', 1729)}, prime-square Wieferich splits={49: ('step1_gcd', 7), 121: ('step1_gcd', 11), 169: ('step1_gcd', 13)}, shared gcd(E,B) split, & Zralek B/4 (1035 distinct) PASS!
+
+ALL 3 AUDIT SUITES PASSED (EXIT 0).
+PASS 8 bounded programs. No full-scale ECDLP solver or timing benchmark.

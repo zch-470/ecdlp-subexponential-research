@@ -1,0 +1,13 @@
+q=  8 char=  2 #H= 14 exp= 14 r=  7 p|M=1 a=  1 {'cocycle': 2744, 'p-rel': 21, 'rho': 49, 'collision': 42, 'arc': 7, 'simple': 5, 'double': 12}
+q= 16 char=  2 #H=  9 exp=  3 r=  3 p|M=0 a=  0 {'cocycle': 729, 'p-rel': 12, 'rho': 9, 'collision': 27, 'double': 4, 'simple': 1}
+q=  9 char=  3 #H= 16 exp=  4 r=  4 p|M=0 a=  0 {'cocycle': 4096, 'p-rel': 20, 'rho': 16, 'collision': 48, 'arc': 4, 'simple': 3, 'double': 6}
+q=  9 char=  3 #H= 15 exp= 15 r=  5 p|M=1 a=  1 {'cocycle': 3375, 'p-rel': 20, 'rho': 25, 'collision': 45, 'arc': 5, 'simple': 3, 'double': 8}
+q= 27 char=  3 #H= 38 exp= 38 r= 38 p|M=0 a=  2 {'cocycle': 4332, 'p-rel': 76, 'rho': 1444, 'collision': 114, 'arc': 38, 'simple': 35, 'double': 73}
+q=  5 char=  5 #H=  6 exp=  6 r=  6 p|M=0 a=  0 {'cocycle': 216, 'p-rel': 12, 'rho': 36, 'collision': 18, 'arc': 6, 'simple': 3, 'double': 9}
+q=  7 char=  7 #H=  9 exp=  3 r=  3 p|M=0 a=  6 {'cocycle': 729, 'p-rel': 12, 'rho': 9, 'collision': 27, 'double': 4, 'simple': 1}
+q= 19 char= 19 #H= 18 exp=  6 r=  6 p|M=0 a=  2 {'cocycle': 5832, 'p-rel': 24, 'rho': 36, 'collision': 54, 'arc': 6, 'simple': 4, 'double': 9}
+q= 29 char= 29 #H= 35 exp= 35 r= 35 p|M=0 a= 24 {'cocycle': 3675, 'p-rel': 70, 'rho': 1225, 'collision': 105, 'arc': 35, 'simple': 32, 'double': 67}
+q= 47 char= 47 #H= 48 exp= 48 r= 48 p|M=0 a=  0 {'cocycle': 6912, 'p-rel': 96, 'rho': 2304, 'collision': 144, 'arc': 48, 'simple': 45, 'double': 93}
+q=101 char=101 #H=106 exp=106 r=106 p|M=0 a= 97 {'cocycle': 33708, 'p-rel': 212, 'rho': 11236, 'collision': 318, 'arc': 106, 'simple': 103, 'double': 209, 'fit': 3}
+q=191 char=191 #H=197 exp=197 r=197 p|M=0 a=186 {'cocycle': 116427, 'p-rel': 394, 'rho': 38809, 'collision': 591, 'arc': 197, 'simple': 194, 'double': 391, 'fit': 3}
+OK {'cocycle': 182775, 'p-rel': 969, 'rho': 55198, 'collision': 1533, 'arc': 452, 'simple': 429, 'double': 885, 'fit': 6}

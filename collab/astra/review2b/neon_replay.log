@@ -1,0 +1,41 @@
+
+=== TEST A1: Exact 2-Call Homogenization Equivalence S_0(G, h) <=_T S_0(G_tilde, 0) ===
+  [interior h=(2.3, 1.7)] alpha= 4: err=3.054e-17 <= bound=9.338e-17
+  [interior h=(2.3, 1.7)] alpha= 8: err=1.295e-33 <= bound=3.960e-33
+  [interior h=(2.3, 1.7)] alpha=12: err=5.492e-50 <= bound=1.680e-49
+  [exterior h=(-0.8, 1.4)] alpha= 4: err=2.037e-21 <= bound=9.338e-17
+  [exterior h=(-0.8, 1.4)] alpha= 8: err=8.641e-38 <= bound=3.960e-33
+  [exterior h=(-0.8, 1.4)] alpha=12: err=3.665e-54 <= bound=1.680e-49
+  [3D->4D correlated] alpha=6: err=3.675e-27 (PASS)
+  PASS: Theorem A1 verified!
+
+=== TEST A2: #SUBSET-SUM 2-Call Reduction to Strictly Centered S_0(G_tilde, 0) ===
+  a=[2, 3, 5, 7, 10], T= 1: exact #SUBSET-SUM = 0, est = 0.00000697, P=72b (PASS)
+  a=[2, 3, 5, 7, 10], T=10: exact #SUBSET-SUM = 3, est = 3.00000697, P=72b (PASS)
+  a=[2, 3, 5, 7, 10], T=12: exact #SUBSET-SUM = 3, est = 3.00001046, P=72b (PASS)
+  a=[2, 3, 5, 7, 10], T=14: exact #SUBSET-SUM = 1, est = 1.00002441, P=72b (PASS)
+  a=[2, 3, 5, 7, 10], T=15: exact #SUBSET-SUM = 3, est = 3.00001046, P=72b (PASS)
+  a=[2, 3, 5, 7, 10], T=27: exact #SUBSET-SUM = 1, est = 1.00001395, P=72b (PASS)
+  PASS: Theorem A2 verified!
+
+=== TEST A3: Exact 1-Call Centered S_0(G_tilde, 0) Reduction for #SIMPLEX-COUNT & #ILP_std ===
+  Denumerant 3x1+5x2+7x3=29         : exact= 6, 1-call est=6.000000, lam=11, alpha=3, P=29b (PASS)
+  Denumerant 2x1+3x2+5x3=20         : exact=11, 1-call est=11.000000, lam=11, alpha=3, P=29b (PASS)
+  Denumerant 4x1+6x2+10x3=13 (NO)   : exact= 0, 1-call est=0.000000, lam=11, alpha=3, P=29b (PASS)
+  Simplex 3y1+5y2<=19 (via slack)   : exact=18, 1-call est=18.000000, lam=11, alpha=3, P=29b (PASS)
+  2x2 Contingency #ILP_std (m=3, s=4): exact=4, 1-call est=3.9999996 (PASS)
+  PASS: Theorem A3 verified!
+
+=== TEST A4: Positive-Orthant SVP Convex-FPT Decomposition & Theorem A4 ECDLP Scaling ===
+  20 random 3D PD matrices: lambda_1^+(G) == min_i min_{x_i>=1} x^T G x (100% exact);
+  lambda_1^+(G) > lambda_1(G) strictly in 4/20 trials (e.g. trial 0: pos=10 vs full=4).
+
+  Theorem A4 effective L[1/2, c_eff] = (min_a log2 T(a)) / sqrt(n log2 n):
+     log2(n) | beta=0,g=0 | beta=0.5,g=0 | beta=0,g=1/lln | beta=1.0,g=0
+          20 |     9.0333 |      15.4011 |        13.7312 |      25.0881
+         100 |     4.0398 |      10.6250 |         8.9472 |      27.5390
+        1000 |     1.2775 |       6.0319 |         6.5442 |      28.4162
+      100000 |     0.1277 |       1.9103 |         4.9582 |      28.5633
+   100000000 |     0.0040 |       0.3397 |         3.9182 |      28.5657
+  10000000000000000 |     0.0000 |       0.0034 |         2.7706 |      28.5657
+  PASS: Theorem A4 verified (beta<1 & gamma'=o(1) -> L[1/2, 0]; beta=1 -> 28.5657 = Theta(1))!

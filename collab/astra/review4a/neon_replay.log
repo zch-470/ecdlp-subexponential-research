@@ -1,0 +1,72 @@
+==============================================================================
+Track 4A Live Verification: Prime-Field CM & X_0(d_w) + Astra Degree-2 Trace
+==============================================================================
+
+=== SUITE 1: Unimodular Kernel Chart (Astra 1D Carry A & 2D Kani Block Carry A_F) ===
+  [PASS 1A] Astra 1D carry matrix A verified across 13 cases up to 107-bit M:
+            det(A^t) == M, full chart det(U_chart) == +-1 (UNIMODULAR),
+            exact max |(A^t)^(-1)_{ij}| = 0.925926 <= 1.000000.
+  [PASS 1B] D=-4 (j=1728) : M=1280225, s1=3 (dim=6), det(A_F^t)==M, det(U_2D)==+-1, max|(A_F^t)^(-1)|=0.2278 = O(1)
+  [PASS 1B] D=-3 (j=0)    : M=1184683, s1=3 (dim=6), det(A_F^t)==M, det(U_2D)==+-1, max|(A_F^t)^(-1)|=0.3018 = O(1)
+  [PASS 1B] D=-11 (d_w=3) : M=7003049, s1=4 (dim=8), det(A_F^t)==M, det(U_2D)==+-1, max|(A_F^t)^(-1)|=1.9096 = O(1)
+  [PASS 1B] D=-19 (d_w=5) : M=12724459, s1=4 (dim=8), det(A_F^t)==M, det(U_2D)==+-1, max|(A_F^t)^(-1)|=1.3954 = O(1)
+
+=== SUITE 2: Non-Deformability of psi on E_S / X_0(d_w) & Live Growing-M deg_S ===
+  [PASS 2A-1] j=0 (D=-3)    : j(E_1)=0, but j(E_S) takes 5 distinct values on S=1..5 => End(E_S_bar) = Z (Aut w does NOT lift!)
+  [PASS 2A-1] j=1728 (D=-4) : j(E_1)=1728, but j(E_S) takes 5 distinct values on S=1..5 => End(E_S_bar) = Z (Aut w does NOT lift!)
+  [PASS 2A-2] X_0(3) on D=-11/F_113: Phi_3(j(E_1), j(E_1)) == 0 at S=1, but Phi_3(j(E_S), j(E_S)) != 0 on 5/5 fibers S=2..6 => j(E'_S) != j(E_S), so [A] + [B]w_S CANNOT be formed on X_0(3)!
+  [PASS 2A-3] X_0(M) base degree blowup verified: deg_S(Tr(s1^M)) == 2*M = 6, 10, 14, 22 for M = 3, 5, 7, 11 (exponential for M ~ 2^n!).
+  [PASS 2B-0] Ground-truth cross-check vs Astra general.md sec 11.2 (M=27, B=5, 729 br, F_109): F^sharp == 4*t^(-1) + 39 + O(t) [EXACT MATCH!]
+  [PASS 2B] j=0 (D=-3)        : M=5(25br):deg_S=30(tz=31), M=7(49br):deg_S=44(tz=17), M=11(121br):deg_S=36(tz=25), M=13(169br):deg_S=48(tz=13), M=17(289br):deg_S=44(tz=17), M=19(361br):deg_S=46(tz=15), M=23(529br):deg_S=46(tz=15)
+  [PASS 2B] j=1728 (D=-4)     : M=5(25br):deg_S=30(tz=31), M=11(121br):deg_S=36(tz=25), M=17(289br):deg_S=44(tz=17)
+  [PASS 2B] D=-11 (j=-32768)  : M=5(25br):deg_S=30(tz=31), M=11(121br):deg_S=36(tz=25), M=17(289br):deg_S=44(tz=17)
+  [PASS 2B] D=-19 (j=-884736) : M=5(25br):deg_S=30(tz=31), M=11(121br):deg_S=36(tz=25), M=17(289br):deg_S=44(tz=17)
+
+=== SUITE 3: Non-Vanishing Hit Value G in k^* & Double-Sum Indicator Across ALL CM Families ===
+  [PASS 3] Char 2 ord D=-7 (F_32)  : #E= 44, r=M=11, j=(1, 0, 0, 0, 0), G=(1, 0, 0, 0, 0) != 0, hit=M*G != 0, 0 on all 10 non-hits.
+  [PASS 3] Char 2 SS j=0 (F_32)    : #E= 41, r=M=41, j=(0, 0, 0, 0, 0), G=(1, 0, 0, 0, 0) != 0, hit=M*G != 0, 0 on all 40 non-hits.
+  [PASS 3] Char 3 ord (F_27)       : #E= 38, r=M=19, j=(2, 0, 0), G=(2, 0, 0) != 0, hit=M*G != 0, 0 on all 18 non-hits.
+  [PASS 3] Char 3 SS j=0 (F_27)    : #E= 28, r=M= 7, j=(0, 0, 0), G=(1, 0, 0) != 0, hit=M*G != 0, 0 on all 6 non-hits.
+  [PASS 3] j=0 (D=-3, F_19)        : #E= 13, r=M=13, j=(0,), G=(16,) != 0, hit=M*G != 0, 0 on all 12 non-hits.
+  [PASS 3] j=0 (D=-3, F_31)        : #E= 43, r=M=43, j=(0,), G=(18,) != 0, hit=M*G != 0, 0 on all 42 non-hits.
+  [PASS 3] j=1728 (D=-4, F_37)     : #E= 26, r=M=13, j=(26,), G=(12,) != 0, hit=M*G != 0, 0 on all 12 non-hits.
+  [PASS 3] D=-7 (j=-3375, F_37)    : #E= 44, r=M=11, j=(29,), G=(29,) != 0, hit=M*G != 0, 0 on all 10 non-hits.
+  [PASS 3] D=-8 (j=8000, F_43)     : #E= 34, r=M=17, j=(2,), G=(20,) != 0, hit=M*G != 0, 0 on all 16 non-hits.
+  [PASS 3] D=-11 (j=-32768, F_113) : #E= 93, r=M=31, j=(2,), G=(110,) != 0, hit=M*G != 0, 0 on all 30 non-hits.
+  [PASS 3] D=-19 (j=-884736, F_47) : #E= 61, r=M=61, j=(39,), G=(37,) != 0, hit=M*G != 0, 0 on all 60 non-hits.
+  [PASS 3-SIGN] Independent tangent-line divisor check on j=0 E/F_19 (Q3=(15,3), lam=8): T_diff[1] == +8/3 == 9 mod 19 (EXACT SIGN & NORMALIZATION MATCH!).
+
+=== SUITE 4: Obstruction II (Circulant Full-Support) & Failure of Half-Size CM Domain F_Phi ===
+  [PASS 4A] j=0 (D=-3, F_19)        : r=13, exact rank_{F_19}(C_f) = 12 == r-1 => ker(C_f) = span(1) (FULL SUPPORT r^2 REQUIRED!).
+  [PASS 4A] j=0 (D=-3, F_31)        : r=43, exact rank_{F_31}(C_f) = 42 == r-1 => ker(C_f) = span(1) (FULL SUPPORT r^2 REQUIRED!).
+  [PASS 4A] j=1728 (D=-4, F_37)     : r=13, exact rank_{F_37}(C_f) = 12 == r-1 => ker(C_f) = span(1) (FULL SUPPORT r^2 REQUIRED!).
+  [PASS 4A] D=-7 (j=-3375, F_37)    : r=11, exact rank_{F_37}(C_f) = 10 == r-1 => ker(C_f) = span(1) (FULL SUPPORT r^2 REQUIRED!).
+  [PASS 4A] D=-8 (j=8000, F_43)     : r=17, exact rank_{F_43}(C_f) = 16 == r-1 => ker(C_f) = span(1) (FULL SUPPORT r^2 REQUIRED!).
+  [PASS 4A] D=-11 (j=-32768, F_113) : r=31, exact rank_{F_113}(C_f) = 30 == r-1 => ker(C_f) = span(1) (FULL SUPPORT r^2 REQUIRED!).
+  [PASS 4A] D=-19 (j=-884736, F_47) : r=61, exact rank_{F_47}(C_f) = 60 == r-1 => ker(C_f) = span(1) (FULL SUPPORT r^2 REQUIRED!).
+  [PASS 4B] j=0 (D=-3, F_19, r=13)   : |F_Phi|=13 (bijection onto Z/13Z, max|j|,|k|<=O(sqrt(r))): FAILS cancellation! 5/6 rows have nonzero L_j coeff, AND 11/12 non-hits are NONZERO!
+  [PASS 4B] j=1728 (D=-4, F_37, r=13): |F_Phi|=13 (bijection onto Z/13Z, max|j|,|k|<=O(sqrt(r))): FAILS cancellation! 4/4 rows have nonzero L_j coeff, AND 12/12 non-hits are NONZERO!
+
+=== SUITE 5: Obstruction III (Master Label-Volume / Entropy Conservation) ===
+  [PASS 5] 1D Astra radix (j,k in [0,M))               : min c = 2.828427 == 2*sqrt(2.0) = 2.828427 (at alpha1=1.4140)
+  [PASS 5] 2D Z[w] norm-Y^2 radix (4*d1 ints, L=Y)     : min c = 2.828427 == 2*sqrt(2.0) = 2.828427 (at alpha1=0.7070)
+  [PASS 5] 2D Z[w] norm-Y radix (4*d ints, L=sqrt(Y))  : min c = 2.828427 == 2*sqrt(2.0) = 2.828427 (at alpha1=0.7070)
+  [PASS 5] 3D split (6*d1 ints)                        : min c = 2.828427 == 2*sqrt(2.0) = 2.828427 (at alpha1=0.4715)
+  [PASS 5] 4D split (8*d1 ints)                        : min c = 2.828427 == 2*sqrt(2.0) = 2.828427 (at alpha1=0.3535)
+  [PASS 5] Subgroup M_sub = q^{1/2} (|Omega|=q)        : min c = 2.000000 == 2*sqrt(1.0) = 2.000000 (at alpha1=1.0000)
+  [PASS 5] G_m single-label (|Omega|=M=q)              : min c = 2.000000 == 2*sqrt(1.0) = 2.000000 (at alpha1=1.0000)
+
+=== SUITE 6: Positive Synergies (Eisenstein s1_0, sec 9.4 on X_0(3)/X_0(5), Re-Optimized gamma_max) ===
+  [PASS 6B] Exact Eisenstein E_2(q) - l*E_2(q^l) identity for s_{1,0}(q) verified 100% exact mod q^120 for l = 3, 5, 7, 11, 13 (O(K_q log K_q) time, O(1) registers!).
+  [PASS 6C] X_0(3), D=-11/F_113 (zeta_3 not in F_p): sec 9.4 residue [t^24] + l*[q^72] == exact G(1) for v=1,2,3: [(1, 8, 74), (2, 10, 1), (3, 16, 96)] (ZERO zeta_3, ZERO poles, ZERO S-array!)
+  [PASS 6C] X_0(5), D=-19/F_47 (zeta_5 not in F_p): sec 9.4 residue [t^36] + l*[q^180] == exact G(1) for v=1,2,3: [(1, 14, 9), (2, 18, 32), (3, 30, 42)] (ZERO zeta_5, ZERO poles, ZERO S-array!)
+  Re-optimized Intermediate-CM cutoffs gamma_max beating Astra general c = sqrt(8) ~ 2.828427:
+    [PASS 6D] m=1 Model A (RAM / fast 1-tape rho<=2.5)       : gamma_max = 0.378937 (exact=0.378937), c(0)=2.4495, c(0.20)=2.6495
+    [PASS 6D] m=1 Model A (Newton 1-tape K_S^5 + K_q^3)      : gamma_max = 0.378937 (exact=0.378937), c(0)=2.4495, c(0.20)=2.6495
+    [PASS 6D] m=1 Factored sec 9.4 + E_2 (1-tape, O(K_q) sp) : gamma_max = 0.378937 (exact=0.378937), c(0)=2.4495, c(0.20)=2.6495
+    [PASS 6D] m=1 Literal v1 cost.tex (1-tape K_S^5+K_q^4)   : gamma_max = 0.353500 (exact=0.353553), c(0)=2.4495, c(0.20)=2.6495
+    [PASS 6D] m=3 Literal v1 cost.tex (verify ZERO m>1 gain) : gamma_max = 0.353500 (exact=0.353553), c(0)=2.4495, c(0.20)=2.6495
+    [PASS 6D] m=1 Strict O(d_w)-space sec 9.4 (det. c_1^3)   : gamma_max = 0.310218 (exact=0.310238), c(0)=2.4495, c(0.20)=2.6577
+    [PASS 6D] m=1 Naive unfactored sec 9.4 (K_q^6)           : gamma_max = 0.193935 (exact=0.193954), c(0)=2.4495, c(0.20)=2.8458
+
+ALL 6 VERIFICATION SUITES PASSED 100% CLEANLY in 126.80s (exit code 0).

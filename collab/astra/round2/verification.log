@@ -1,0 +1,361 @@
+Python 3.14.5
+### astra/round2/average/check_average.py c560e25b510bb243
+four-square certificates {'total': 1074818, 'mixed': 2968, 'power': 25, 'high_two': 37825, 'third': 413693, 'pure': 132}
+Hasse positions 730580 max odd roots 3 max tails 4
+Legendre sums 21534 large conductor comparisons 47047 small 46286
+finite projection entries 228
+periodic projection Gram checks 984
+PASS
+### astra/round2/factor/check037.py 96bd07254dccd951
+m=3 quaternion-supported octonion graph: 16 unit pairs
+Diagonal cutoff levels {0: 1233, 1: 5} forced [716225382587, 1198511234269419, 760367538473094685, 12610403538759, 7414340536099211]
+PASS
+### astra/round2/factor/check042.py 3b02e8991849974d
+PASS {'chebyshev': 18470, 'coprime_gcrd': 518, 'half_associate': 46, 'noncoprime': 129, 'not_two_square': 76, 'p_squared': 138, 'ramified_two': 91, 'selberg_weight': 30}
+### astra/round2/factor/check056a.py 973215624b4ba540
+F47, M=59: odd dimension/rank 28, sign orbit rank 29; solvable sign rows [1]
+Odd coefficients in lexicographic order [31, 25, 11, 13, 42, 1, 29, 28, 8, 15, 35, 13, 10, 16, 44, 8, 29, 8, 15, 12, 43, 12, 21, 24, 8, 31, 11, 29]
+F11, M=17: b=2 zero separator [7, 7, 4, 9, 1, 5, 3, 2, 0, 0, 0, 0, 0, 0, 0, 0] even coefficients [10, 1, 5, 0, 6, 7, 7, 10, 0, 0]
+PASS
+### astra/round2/factor/check_automata.py fa8844fba84871e3
+virtual argument 493/64 bad modulo ell 11 accidental zeros 2 longest toy word 723
+quadratic span progression [2, 4, 7, 11, 16, 22]
+quadratic span progression [2, 4, 7, 11, 16, 22]
+checked states and lifts 612
+### astra/round2/factor/check_chirps.py 14497deeb3f8f9ef
+Half-lattice rational phase: period 24 max error 1.02e-15
+Scale bounds and stationary-strip sections 60
+Poisson shift 0.0 absolute error 7.05e-14
+Poisson shift 0.5 absolute error 6.1e-15
+Largest non-nearest mean 1.62e-15
+X block rank 108 bound 108
+Y block rank 60 bound 60
+PASS
+### astra/round2/factor/check_goldbach.py 8c9a16acf0ee08e5
+radix identities 19788 tail values [0, 1, 2, 3, 4, 5, 6, 7]
+three-prime sums 511
+filtered triples 35 Y doublings 365
+streamed CRT 16 3 mod 4 six-coordinate blocks 100
+certificates 83 mod 4 variant 14 mixed gcd 36 even exponents 36 max coordinates 48
+odd exponent subblocks 1185 overlap 190
+### astra/round2/factor/check_gram.py 5d7704910f4ab3e2
+rational quadratic norms 28 denominator reductions 53
+equality cases, residue and real evaluation ranks 30
+exact chains 48 odd composite evaluations 960
+degrees along P=t [2, 4, 8, 16, 32]
+### astra/round2/factor/check_pell.py b0082d8ea76e136b
+Max tested CF length, residue, multiplier (970, 8951, 101)
+Unmodified +2 traps [(119, [-19, 2, -19, 1]), (287, [-31, 2, -31, 1]), (343, [-19, 18, -3, 29, -6, 9, -27, 2, -27, 9, -6, 29, -3, 18, -19, 1]), (391, [-30, 9, -15, 13, -19, 18, -15, 2, -15, 18, -19, 13, -15, 9, -30, 1])]
+PASS {'auxiliary': 3265, 'bare_7_trap': 50, 'composite_norm': 1235, 'negative_gap': 15561, 'recursive_checked': 3246, 'split': 6011, 'square_lift': 48, 'target_1_mod8': 566, 'target_3_mod8': 742, 'target_5_mod8': 587, 'target_7_mod8': 1670, 'tiny_no_auxiliary': 4}
+### astra/round2/factor/check_power.py 5739137e2576efc3
+PASS {'dyadic_character': 1008, 'dyadic_energy': 12, 'full_block_phase': 266, 'harmonic': 363, 'inverse': 123, 'shift': 33600}
+### astra/round2/factor/check_reverse.py 841f057051fcb86e
+PASS {'dyadic_lift': 58, 'hyperbolic_chart': 1818, 'transcript': 5}
+### astra/round2/factor/check_review024.py 91f478ac70c8460c
+F61 pairings 16 value 20 F73 eigenline checks 12
+F257 X0(3) direct target (128, 109) [73, 206] 55
+Synthetic scalar grid 257 3 5 256 inner 256 coefficient 11
+Synthetic scalar grid 65537 5 4 512 inner 512 coefficient 39935
+Synthetic scalar grid 65537 7 4 512 inner 1024 coefficient 31636
+stored 0.378937381963 2.828427124746
+single-grid 0.189468690982 2.828427124746
+PASS
+### astra/round2/factor/check_short_window.py 1c8463e24064f1ca
+PASS {'crt_block': 4096, 'exceptional_cover': 1584, 'fourier_block': 20, 'frozen_root': 12, 'incomplete_gram': 1, 'lattice_pair': 15480, 'primitive_norm': 3523, 'primitive_projection': 2709, 'ramanujan_average': 1952, 'real_character': 236, 'tail_orthogonality': 55, 'window_hit': 2567, 'window_miss': 1433}
+### astra/round2/front5/check.py 4d11e4c583215241
+E2 twist 1 order, 2- and 5-torsion (104, 2, 1)
+E2 twist 2 order, 2- and 5-torsion (100, 2, 5)
+affine ABP [(4, 3), (18, 18), (6, 3), (9, 16), (12, 18), (8, 18)] external poles [0, 1, 2, 3, 5, 7, 10] coefficients [1, 14, 15, 7, 2, 16, 17, 18, 7, 9, 7, 0, 8]
+closed trace widths [3, 3, 4, 4, 5, 7]
+full dyadic fibers, rank k^s for k=1..4 {(97, 1): 16, (97, 2): 4, (193, 1): 48, (193, 2): 12, (257, 1): 60, (257, 2): 12}
+gluing 1 10 E2 j 94 1728 mod p 11 actual pairs 4278 nonzero full kernel pairs 46
+semaev 38736 box counterexample (19, 0, 2, 4, 3, 8, 9, 6)
+split lifts 23696
+PASS
+### astra/round2/growing/check042.py ab2e8a4f5fa35680
+m=5 diag Q,J, swapped pullbacks (0, 1, 1, 1) (1, 0, 1, 1) (1, 0, 1, 1) (0, 1, 1, 1)
+unimodular examples, swapped failures 4320 2880
+standard glued half-shell, nonzero coefficients 2048
+quartic commutator nonzero, distinct squared components False 2
+quartic commutator nonzero, distinct squared components True 12
+n, log2 chart overhead (lower), log2 structural upper 16 64 53248
+n, log2 chart overhead (lower), log2 structural upper 64 208 4980736
+n, log2 chart overhead (lower), log2 structural upper 256 576 553648128
+composite primitive checks 23736
+PASS
+### astra/round2/jets/check025.py fcaaaff81a5822fe
+rank12 masses [Fraction(3, 31), Fraction(6, 31), Fraction(22, 31)] uniform ternary planes (Fraction(165, 2501), Fraction(576, 2501), Fraction(1760, 2501)) counts [2956800, 10321920, 31539200]
+Golay complete weights {12: 24, 9: 440, 6: 264, 0: 1}
+octonion 3 first halves checked 576
+octonion 5 first halves checked 3728
+octonion 7 first halves checked 12368
+octonion 11 first halves checked 69232
+{'octalar': 85904, 'generic': 29420, 'graphs': 38614, 'zero_last': 1146, 'nongraph': 456, 'split': 8048}
+PASS
+### astra/round2/jets/check045.py 8d1f40eec1a0bce8
+Hadamard changes 6561 C4 size 16 half characteristics 4
+T u = (-51, -102, 51, 153, 102, -68) centered spectra 9
+true lattice classes {(17, 2): [0], (51, 2): [1, 13], (34, 2): [2, 15], (68, 2): [3, 4, 10, 16], (102, 2): [5, 6], (119, 4): [7, 11, 12, 14], (85, 4): [8], (68, 4): [9]}
+greedy cases 262140 denominator recurrence 30
+PASS
+### astra/round2/jets/check057.py 819d5ffec1d16533
+digit regroupings 900
+unit node tests 924
+one-coordinate parity valuations 16380
+unique assignment rank (1, 3, 0) 64
+unique assignment rank (2, 2, 0) 256
+unique assignment rank (1, 2, 16) 16
+product degree partitions 1270 square hook checks 23
+full rank pair counterexamples 95832 292640
+PASS
+### astra/round2/jets/check_orbit.py 79d059c11f2b4cc3
+glue 6 Z 2
+glue 6 D 4
+glue 6 dual 2
+glue 6 plus 4
+glue 6 mixed 8
+glue 8 Z 2
+glue 8 D 4
+glue 8 dual 2
+glue 8 plus 4
+glue 8 mixed 8
+projective 13 cyclic 12 [12, 12]
+projective 13 dihedral 24 [2, 2, 12]
+projective 11 triangle 12 [2, 3, 3]
+projective 17 triangle 24 [2, 3, 4]
+projective 11 triangle 60 [2, 3, 5]
+{'signed lift commutators': 2976, 'affine systems': 24, '2-torsion classes': 70912, 'nonidentity projective actions': 127, 'oblique averages': 60, 'binary form fibers': 18, 'joint factorial bounds': 1512}
+PASS
+### astra/round2/jets/check_packet.py dd7032110c02bd58
+T shell 11 rank 4 vectors 480 slopes {0: 8, 1: 4, 2: 8, 3: 4, 4: 4, 5: 4, 6: 4, 7: 4, 8: 4, 9: 8, 10: 4}
+T shell 13 rank 4 vectors 580 slopes {0: 8, 1: 4, 2: 8, 3: 8, 4: 4, 5: 4, 6: 4, 7: 4, 8: 4, 9: 4, 10: 8, 11: 8, 12: 4}
+T shell 17 rank 6 vectors 688 slopes {0: 8, 1: 4, 2: 8, 5: 4, 6: 4, 8: 12, 9: 8, 13: 4, 15: 8}
+{'chi': 248128, 'short': 2544, 'active': 2264, 'fiber groups': 20, 'proper divisor': 64, 'fixed': 128, 'graph tests': 24, 'binary norm': 1200, 'good local': 241, 'bad local': 239}
+PASS
+### astra/round2/jets/check_rank.py a833f1893862b4b6
+split 256 directions/ranks [(1, 0, 4, 8), (1, 1, 8, 16), (1, 2, 16, 25), (1, 3, 16, 25), (1, 4, 8, 16), (0, 1, 4, 8)]
+split 6561 directions/ranks [(1, 0, 4, 8), (1, 1, 8, 16), (1, 2, 16, 25), (1, 3, 16, 25), (1, 4, 8, 16), (0, 1, 4, 8)]
+split 175561 directions/ranks [(1, 0, 4, 8), (1, 1, 8, 16), (1, 2, 16, 25), (1, 3, 16, 25), (1, 4, 8, 16), (0, 1, 4, 8)]
+D12+ exact 175561 characters 768 size/rank [(25, 8), (49, 8), (25, 12), (1225, 8), (1225, 39)]
+PASS
+### astra/round2/jets/check_recovery.py d4f22d760f037a74
+Pfister {'zero child': 889, 'greedy': 505, 'top swap': 62, 'gcd split': 198, 'CRT split': 191, 'matrix lift': 24, 'padded G=8': 2, 'padded G=32': 1, 'padded G=64': 1, 'padded G=4': 1}
+nonsplit G, m, M, norm, rays 12 3 27 2 132
+nonsplit G, m, M, norm, rays 16 3 27 2 112
+nonsplit G, m, M, norm, rays 16 5 75 2 112
+nonsplit G, m, M, norm, rays 16 7 147 2 112
+support cases 29 CRT rows 568 mixed predicates 110912
+PASS
+### astra/round2/jets/check_residue.py c1d3c1f96c1d2c2e
+single pole order 14 degree numerator 10
+endpoint polynomial [Fraction(-7, 4), Fraction(3, 1), Fraction(1, 1)] W(Y) (Fraction(-1, 3), Fraction(1, 3))
+auxiliary residue scans 16 high orders 517 p-adic checks 10
+PASS
+### astra/round2/jets/check_slice.py c79b16c7881ed0e7
+projection resultant 1006 including inseparable 8
+irreducibility nullities [1, 1, 1, 2, 3, 3]
+chart parity solutions 50362 points across charts 3078564
+cusp [[1, 0, 3, 1, 0, -2], [1, 0, 3, 0, 1, -16], [1, 5, 3, -29, 0, 28]] order 22
+integer basis at 16 [3, 6, 10, 14, 18] versus 1024 words
+integer basis at 81 [3, 6, 10, 14, 18] versus 1024 words
+integer basis at 625 [3, 6, 10, 14, 18] versus 1024 words
+jet endpoint tests 120
+PASS
+### astra/round2/jets/check_span.py 410a0d334f5ae5f1
+{'contains T': 796, 'nonunit degree': 719, 'integral projectors': 203, 'rank two': 116, 'degree inequalities': 15360, 'image inclusions': 2543, 'rank-one lines': 14, 'central gcd': 8, 'quadratic center reductions': 214, 'flag negative norms': 45, 'flag split': 1, 'flag nonunit': 2}
+PASS
+### astra/round2/jets/check_stream.py d6f872fc531e6655
+filtered Newton 256 nodes, solution [[1, 0, 3, 1, 0, 255, 222, 67], [1, 0, 3, 0, 1, 241, 237, 233], [1, 5, 3, 228, 0, 28, 189, 56]] inverse checks 72
+one ball 21 d 1 monic residue [0, 0]
+one ball 21 d 3 monic residue [178, 192]
+PASS
+### astra/round2/positive/check_hasse.py 0b96245ef3e7128f
+small-basis projections {'first gcd': 2215, 'powers': 263, 'active': 2119, 'local order': 1604, 'distinct': 5654, 'no target': 2384, 'digits': 1767, 'mismatched digit': 442, 'inactive': 2}
+frequency expansion incl. residue correction {'pairs': 220, 'frequency terms': 1360655, 'ordinary': 19, 'nonordinary': 3}
+rational spacing, repeated fractions and exponents {'multiplicities': 1168, 'zero': 1987, 'all': 232903, 'endpoint': 219}
+PASS bounded checks; no asymptotic inference from counts.
+### astra/round2/positive/check_odd.py 62a8cf1ea8c3e91c
+{'prime orders': 195, 'subgroups': 1365, 'eight-square witnesses': 780, 'odd-order pair': 89, 'proper subgroup pair': 188, 'empty small trial': 11}
+odd-order examples [(7, 36163, 3, ([(2, 1)], [(2, 2)]), [25835, 22897, 0, 0, 12544, 20692, 0, 0]), (23, 307051, 11, ([(2, 2)], [(2, 6)]), [97088, 176638, 0, 0, 35049, 47910, 0, 0]), (47, 52778651, 23, ([(2, 2)], [(2, 9)]), [28309480, 32940469, 0, 0, 13514322, 46438816, 0, 0]), (71, 276168133, 35, ([(2, 14), (2, 10)], [(2, 28), (2, 25)]), [80897980, 20864178, 0, 0, 177522912, 184670739, 0, 0])]
+nonunit auxiliary prime checks 245
+all-subgroup count inequalities 1273
+PASS
+### astra/round2/shell/check025.py b0998befae16ee23
+rank-4 conic graphs 2508
+prime powers 470
+dimension 4 {'unit': 992, 'coord': 28, 'split': 138}
+dimension 8 {'unit': 11746, 'coord': 28, 'split': 1886}
+greedy branches {'zero-unit': 20724, 'zero-coord': 131, 'k-split': 6706, 'spp': 14577, 'zero-split': 2574, 'r-split': 254}
+rounding counterexample bit length 291 R4 1048575
+PASS
+### astra/round2/shell/check036.py 40097a9d41e53e64
+order-six odd-vector minima 94 last (1171, 460203)
+zero plus two unit orbits 28
+Gaussian-ideal scaling 39
+GF(2) finite rank increments [(5, 1), (13, 7), (17, 12), (25, 25), (29, 35), (37, 57), (65, 168)]
+cross Q exact ranks 33 34
+theta reflection 19 of 58 exactly preserved hyperplane, sampled frequencies 1430
+Pade truncation y=6 1 unrestricted 2
+PASS
+### astra/round2/shell/check047.py 2af0f5a14d0c1455
+B=257, R 4 H 64 size 49 leak counts 1 1
+B=257, R 5 H 100 size 81 leak counts 2 1
+all steps 11336 PASS
+### astra/round2/shell/check_amplify.py 5285fc0bf330de63
+pair inversions 107625
+bad-pair parents 1221 adversarial parents 2809 projections 14
+k 4 certificates 2352 toy misses 148
+k 5 certificates 2495 toy misses 5
+k 6 certificates 2500 toy misses 0
+k 7 certificates 2500 toy misses 0
+k 8 certificates 2500 toy misses 0
+PASS
+### astra/round2/shell/check_extension.py 5cb137857ffb8599
+order seven only in cubic extension [10, 4, 5, 1] [22, 9, 10, 1] [252, 147, 148, 1] {'odd-negative': 2, 'eight-square': 27, 'extension-zero': 4, 'base-negative': 6, 'odd-split': 1, 'split': 8}
+odd quotients after gcd 18
+PASS
+### astra/round2/shell/check_fixed_kernel.py f84600eab7ac47b4
+Frobenius 300 sharp kernels 141 PASS
+### astra/round2/shell/check_power.py 5ae73af43d6a0177
+complete primitive-character sums 12254 nonreal 12084
+resonant cell pairs 50 integral weights 200
+expanded lattice points 19200 three-shift determinants 96000
+partial Euler products 462
+PASS
+### astra/round2/shell/check_springer.py 8dfacd06f6c7b0eb
+odd monic quotients {'negative': 474, 'nonconstant': 395}
+cyclotomic polynomial descent {'ramified': 18, 'value': 348, 'max_steps': 20, 'negative': 126, 'split': 414}
+odd multiples and radix identities 3420 different local orders 8
+PASS
+### astra/round2/shell/check_tree.py ddf943fb776669a5
+Vandermonde reconstruction 1715 three directional differences 2240 box fourth differences 72
+residue transports and cell masses 360
+single-node inputs 2360096 masked 1738388 nonunit slope choices 39
+depth-two ternary energies 7 explicit fibers 243 largest fiber 16
+outer-prime singleton cancellations 9207
+PASS
+### astra/round2/shell/check_triple.py 590f31e76b20cef1
+local autocorrelations 1861 nonunit phases 662 prime-power collision bounds 32
+regrouped Fourier coefficients 1584
+residue-wise major arc cancellation 30 frequency energy 36
+square congruence counts 24089 three projections 114688
+PASS
+### astra/round2/shell/check_uniform.py 071bbe18b40a351b
+two groups of three 34650
+certificate checks 2998 toy misses 2
+uniform recurrences 1021
+growth-moment threshold checks 45
+mixed-tree exponents and subset checks 21
+small-real-conductor exclusions 6172
+PASS
+### astra/round2/shell/verify_almost.py 3f9fac9b96c81352
+arc determinant 35151 near 839 threshold equalities 1118
+sparse weighted convolution 4096 nonzero 3806
+Ramanujan averages 3292 off-diagonal terms 1448
+four squares/CRT 188490 nonunit 6611 prime powers 530 mixed powers 495 Hasse max shifts/tail 4 4
+long models 2 equations 16 classes 5 mass 2 orders 5
+long models 3 equations 162 classes 8 mass 3 orders 7
+long models 5 equations 2500 classes 12 mass 5 orders 9
+long models 7 equations 14406 classes 18 mass 7 orders 11
+PASS
+### astra/round2/transfer/audit_hasse.py 779622625656c298
+{'asymmetric exact DFT': 112, 'gap pairs': 651616, 'nonordinary DFT': 6, 'ordinary signs': 3942, 'positive DFT': 21, 'prefix bounds': 3568, 'repeated fractions': 2292, 'residual orders': 3040}
+PASS
+### astra/round2/transfer/check025.py b3e3e7299138bfb5
+F_p direct counts {'F1': 134, 'F2': 33, 'F3': 50, 'F4.2': 51, 'F4.3': 139}
+F_(r^2) explicit equations verified 13 composite M 7
+direct long Weierstrass extension counts 32
+integer Hasse data {'CM': 5209, 'CM-peel': 2269, 'positive': 72429, 'trace': 142912}
+edge regressions + certificates {'cert': 7996, 'overlap': 14, 'peel': 526, 'ratio': 7987, 'split': 53}
+### astra/round2/transfer/check035.py f0cfb9e9f8a80df3
+short interval weights 303
+chirps, Hankel cancellation, char-2 support, GLV coverage, cusp checks passed
+F 32 order 33 kernel test at (0, 3, 22) ell 11 ranks [2, 4, 6, 8, 10, 12, 10, 12, 10, 12, 2]
+F 81 order 77 kernel test at (22, 4, 47) ell 7 ranks [2, 4, 6, 8, 8, 6, 2]
+F 81 order 77 kernel test at (22, 4, 47) ell 11 ranks [2, 4, 6, 8, 10, 12, 10, 12, 12, 12, 2]
+flag duality checks 12
+### astra/round2/transfer/check_compiler.py 45ec37d96499ddf8
+product 2 5 {'short': 467, 'zero parity': 7, 'max frontier': 169, 'reconstructed': 8152}
+product 3 4 {'short': 425, 'zero parity': 5, 'max frontier': 147, 'reconstructed': 7546}
+product 5 3 {'short': 425, 'zero parity': 5, 'max frontier': 147, 'reconstructed': 7546}
+product 7 3 {'short': 425, 'zero parity': 5, 'max frontier': 146, 'reconstructed': 7484}
+G=4 partial and full descent {'short': 5758, 'max frontier': 486, 'reconstructed': 1812} {'short': 1678, 'zero parity': 12, 'max frontier': 381, 'reconstructed': 64}
+### astra/round2/transfer/check_density.py 52823310a8d49d94
+Hasse integer identities {'overlap': 392, 'ratio': 8354, 'shared': 691, 'split': 1083, 'witness': 7271}
+conductor and sign factors {'local': 1166, 'mean': 805, 'orders': 3006}
+ordinary model counts 2472
+### astra/round2/transfer/check_embedding.py 7eacc408c35c8ab2
+root probes {'order-1': 237, 'split': 42, 'order-2': 103, 'no hit': 5}
+embedding filters {'p+1': 521, 'repeated': 59, 'cases': 1753, 'sqrt -1': 406, 'binary': 885, 'overlap': 275, 'split': 891, 'p-1': 370, 'lifted binary': 6, 'lifted quaternion': 3}
+streamed power tree {'stream cases': 2131, 'extracted': 1761}
+streamed residue checks 2 11 7 22 3
+streamed residue checks 2 83 127 1577 8
+trace identities {'small t': 320, 'small characteristic': 8, 'actual |t|=0': 630, 'actual |t|=2': 1142, 'actual |t|=1': 598}
+### astra/round2/transfer/check_frontier_c.py 5f0f807e335d92dc
+long models 2 smooth 16 all t^2 32 smooth t^2 24
+long models 3 smooth 162 all t^2 486 smooth t^2 432
+long models 5 smooth 2500 all t^2 12500 smooth t^2 12000
+long models 7 smooth 14406 all t^2 100842 smooth t^2 98784
+integer windows {'class ratio': 914, 'dual witnesses': 2997, 'nonunit prime': 195, 'odd overlap': 517, 'one-sided': 94, 'traces': 3112}
+nearby products {'LLL envelope': 16, 'divisibility': 948, 'ordered collisions': 298, 'orders': 948}
+overlapping annihilators 4202 nonmembers 1844
+### astra/round2/transfer/check_localize.py fd2a91b9dfc7e70a
+first-layer carry-free labels {'products': 3690}
+last direction {'checked': 9000, 'contains': 2477, 'elliptic': 14, 'nonunit': 1683, 'rank2': 192, 'rank3': 2, 'rank4': 600}
+### astra/round2/transfer/check_odd_short.py 1136f024aaa71750
+{'dual LLL steps': 27, 'dual combine': 24, 'dual direct': 24, 'dual nonunit': 36, 'dual thin': 24, 'even via interval': 220, 'even via radical': 127, 'expanded witnesses': 11, 'inverse letters': 1354, 'mixed witnesses': 100, 'octonion additions': 38, 'partial counts': 657947}
+PASS
+### astra/round2/transfer/check_rough.py b61c8fce048419a4
+{'isolated intervals': 10062, 'local masks': 15300, 'masked split': 4278, 'order split': 254, 'partial component': 882, 'roots': 3469, 'same order cyclic': 4, 'same order log split': 16, 'scalar cases': 3354, 'shared denominator': 1912, 'shared prime split': 8, 'sign split': 4878, 'strict components': 7668, 'uncovered': 2413}
+PASS
+### astra/round2/transfer/check_shifted.py d3153987f88d0c5b
+{'CRT classes': 15606, 'all triples': 567, 'char 2 twist pairs': 120, 'char 3 twist pairs': 116, 'duplicate traces': 89, 'fourth derivative margins': 204, 'good injective': 368, 'harmonic masses': 3, 'inverse shifts': 3952, 'joint short weights': 129, 'odd twist pairs': 1272, 'ordinary good': 255}
+PASS
+### astra/round2/transfer/check_torus.py db29dcdc7ad37272
+{'cyclotomic units': 7149, 'determinants': 40, 'divided weights': 14078, 'idempotent splits': 3, 'noncoprime phases': 14832, 'nonreduced bases': 13807, 'oriented images': 10010, 'oriented products': 19701, 'partial geometry': 9688, 'proper splitting degree': 3094, 'support unions': 150}
+PASS
+### astra/round2/windows/check056b.py 991f1508393561ba
+unit triangular 4 17 1 4 5
+unit triangular 4 17 2 4 25
+unit triangular 4 17 3 2 27
+unit triangular 6 37 2 12 169
+formal specialization B,J,k,p,pair,size,rank 17 4 1 1009 False 5 5
+formal specialization B,J,k,p,pair,size,rank 17 4 1 1009 True 5 5
+active cubic root specialization rank 5
+formal specialization B,J,k,p,pair,size,rank 17 4 2 1009 False 25 25
+formal specialization B,J,k,p,pair,size,rank 17 4 2 1009 True 25 25
+active cubic root specialization rank 5
+formal specialization B,J,k,p,pair,size,rank 17 1 3 1009 False 8 8
+formal specialization B,J,k,p,pair,size,rank 17 1 3 1009 True 8 8
+active cubic root specialization rank 4
+PASS
+### astra/round2/windows/check_clusters.py 438517ae92209270
+rectangular Weyl reductions 153
+exact support with shifted frequencies 372
+axis periods 2000
+3 axes, dimension, rank, bound 114 54 54
+chirped constant nonzero DFT modes before and after demodulation 17 1
+symmetric half-grid cancellation 9
+PASS
+### astra/round2/windows/check_dual.py 32539954ffcfc5d7
+dual reverse traversal 40 points 702
+PASS
+### astra/round2/windows/check_hybrid.py 88b486bd5f5741d8
+step/truncation checks 33173
+period checks 6534
+thin ellipses 18 shift pairs 2061
+Taylor small-beta residuals 1083
+matrix 10 2 1 16 bound 40
+matrix 12 3 1 24 bound 72
+matrix 13 4 0 12 bound 52
+PASS
+### astra/round2/windows/check_unrestricted.py e83ed2dee33590f2
+near-integer events 5376 dense 559 nonzero drift 195
+one-mode checks 144 max scaled residual 0.00186251
+positive quadrature 2 2 69 13 coordinates 12
+positive quadrature 3 1 69 11 coordinates 10
+positive quadrature 4 1 69 15 coordinates 14
+asymmetric ranks 15 8 54
+PASS
+Verified local link targets 585
+PASS 57 bounded programs. No full-scale ECDLP solver or timing benchmark.

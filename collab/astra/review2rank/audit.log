@@ -1,0 +1,13 @@
+B, s=1: target=1.00373488547558 printed_integral=0.0864279872292721
+B, s=2: target=1.04711370314272 printed_integral=0.0901631806091262
+D precision envelopes=1000, rational dual counterexamples=5
+star: s=17, G00=3, rho/L=1.114978
+star: s=65, G00=4, rho/L=1.201985
+star: s=257, G00=6, rho/L=1.380595
+KKT exact rational identities=400
+Filon: h=[Fraction(0, 1), Fraction(0, 1)], panels=144, frequency panels=0, rel.error=2.91e-12
+Filon: h=[Fraction(13, 1), Fraction(4, 1)], panels=144, frequency panels=64, rel.error=4.613e-12
+Filon: h=[Fraction(-50, 1), Fraction(20, 1)], panels=144, frequency panels=0, rel.error=8.325e-12
+Filon: h=[Fraction(10000, 1), Fraction(12, 1)], panels=144, frequency panels=64, rel.error=9.975e-12
+Filon: h=[Fraction(40, 1), Fraction(-11, 1)], panels=144, frequency panels=64, rel.error=6.414e-12
+PASS. Exact counterexamples, finite KKT identities, and reduced-precision quadrature tests.

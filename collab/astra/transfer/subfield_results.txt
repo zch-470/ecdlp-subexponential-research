@@ -1,0 +1,17 @@
+p= 2 q= 64 r= 8 m=2 chi=+1 N= 80 t= +1 ann=[8, 10] {'ok': 3591, 'absent': 2809}
+p= 2 q= 64 r= 8 m=2 chi=-1 N= 50 t= +1 ann=[50] {'ok': 1563, 'absent': 937}
+p= 2 q= 64 r= 4 m=3 chi=+1 N= 76 t= +1 ann=[4, 19] {'ok': 3773, 'absent': 2003}
+p= 2 q= 64 r= 4 m=3 chi=-1 N= 54 t= +1 ann=[6, 9] {'ok': 561, 'absent': 2355}
+p= 2 q= 64 r= 2 m=6 chi=+1 N= 56 t= -1 ann=[4, 2, 1, 7] {'ok': 1849, 'absent': 1287}
+p= 3 q= 81 r= 9 m=2 chi=+1 N= 84 t= +4 ann=[6, 14] {'ok': 2107, 'absent': 4949}
+p= 3 q= 81 r= 9 m=2 chi=-1 N= 80 t= +4 ann=[80] {'ok': 1155, 'absent': 5245}
+p= 3 q= 27 r= 3 m=3 chi=+1 N= 36 t= +1 ann=[3, 12] {'ok': 427, 'absent': 869}
+p= 3 q= 27 r= 3 m=3 chi=-1 N= 20 t= +1 ann=[5, 4] {'ok': 147, 'absent': 253}
+p= 5 q= 25 r= 5 m=2 chi=+1 N= 27 t= -3 ann=[9, 3] {'ok': 187, 'absent': 542}
+p= 5 q= 25 r= 5 m=2 chi=-1 N= 25 t= -3 ann=[25] {'ok': 521, 'absent': 104}
+p= 5 q=125 r= 5 m=3 chi=+1 N=108 t= -3 ann=[9, 12] {'ok': 3829, 'absent': 7835}
+p= 5 q=125 r= 5 m=3 chi=-1 N=144 t= -3 ann=[3, 48] {'ok': 3355, 'absent': 17381}
+p= 7 q= 49 r= 7 m=2 chi=+1 N= 55 t= +3 ann=[5, 11] {'ok': 2331, 'absent': 694}
+p=11 q=121 r=11 m=2 chi=+1 N=140 t= -2 ann=[14, 10] {'ok': 6321, 'absent': 13279}
+p=19 q=361 r=19 m=2 chi=+1 N=399 t= -1 ann=[21, 19] {'ok': 103243, 'absent': 55958}
+OK {'ok': 134960, 'absent': 116500}

@@ -1,0 +1,84 @@
+==============================================================================
+TEST 1: Root-Free phi_r, Resultant M_k, Direct-Sum CRT (p > 3, p = 3, p = 2)
+==============================================================================
+  [PASS] p=17, q=17^2 (m'=2, chi=+1): #E=323, t1=-1, M_k={1: 19, 2: 17}, CRT OK!
+  [PASS] p=17, q=17^2 (m'=2, chi=-1): #E=257, t1=-1, M_k={4: 257}, CRT OK!
+  [PASS] p=5, q=5^3 (m'=3, chi=+1): #E=108, t1=-3, M_k={1: 9, 3: 12}, CRT OK!
+  [PASS] p=5, q=5^3 (m'=3, chi=-1): #E=144, t1=-3, M_k={2: 3, 6: 48}, CRT OK!
+  [PASS] p=5, q=5^4 (m'=4, chi=+1): #E=675, t1=-3, M_k={1: 9, 2: 3, 4: 25}, CRT OK!
+  [PASS] p=5, q=5^4 (m'=4, chi=-1): #E=577, t1=-3, M_k={8: 577}, CRT OK!
+  [PASS] p=3, q=3^6 (m'=6, chi=+1): #E=720, t1=1, M_k={1: 3, 2: 5, 3: 12, 6: 4}, CRT OK!
+  [PASS] p=3, q=3^6 (m'=6, chi=-1): #E=740, t1=1, M_k={4: 5, 12: 148}, CRT OK!
+  [PASS] p=2, q=2^6 (r=2, m'=6, chi=+1): #E=56, t1=-1, M_k={1: 4, 2: 2, 3: 1, 6: 7}, CRT OK!
+  [PASS] p=2, q=2^6 (r=2, m'=6, chi=-1): #E=74, t1=-1, M_k={4: 2, 12: 37}, CRT OK!
+  [PASS] p=2, q=4^3 (r=4, m'=3, chi=+1): #E=76, t1=1, M_k={1: 4, 3: 19}, CRT OK!
+  [PASS] p=2, q=8^2 (r=8, m'=2, chi=+1): #E=72, t1=-3, M_k={1: 12, 2: 6}, CRT OK!
+
+==============================================================================
+TEST 2: Galois-Orbit A_O(t_1) + Stage A/B/C Peeling (Shared Primes, Rank-2, Tate)
+==============================================================================
+  [PASS] 2A Galois-Orbit Theorem: 3672 (r,t1,k,j) pairs, 372 shared-prime hits, 100% caught & bounded!
+  [PASS] 2B q=7^3 (19 | M_3 & 19 | q-1) (t1=3, #E=380): k=1(M=5, peeledA=1, cop=5, C=[]); k=3(M=19, peeledA=1, cop=1, C=[(3, 19, 19, 19, 18)])
+  [PASS] 2B q=19^2 (SHARED 5 | gcd(M1=15, M2=25)) (t1=5, #E=375): k=1(M=5, peeledA=5, cop=1, C=[]); k=2(M=25, peeledA=25, cop=1, C=[])
+  [PASS] 2B q=23^2 (t1=2 -> M_1=22, 11 | q-1) (t1=-2, #E=572): k=1(M=13, peeledA=1, cop=13, C=[]); k=2(M=11, peeledA=1, cop=1, C=[(1, 11, 11, 11, 10)])
+  [PASS] 2B q=31^2 (c_5=2 > e_5=1 -> b2=5 strips 5^2!) (t1=-7, #E=975): k=1(M=13, peeledA=1, cop=13, C=[]); k=2(M=25, peeledA=1, cop=1, C=[])
+  [PASS] 2C F_251 (a=1, b=37, #E=275, c_5=2 < e_5=3, B_*=125, cyclic E[25]): max r''=5, (r'')^2 | 25 & mu^125 = nu_125 on all 25 pts!
+  [PASS] 2C F_251 (a=2, b=89, #E=275, c_5=2 < e_5=3, B_*=125, NON-CYCLIC E[5]xE[5]): max r''=5, (r'')^2 | 25 & mu^125 = nu_125 on all 25 pts!
+  [PASS] 2C F_109 (a=1, b=7, #E=108, NON-CYCLIC Z/9 x Z/3): max r''=3, r'' in {1,3} & mu^27 = nu_27 on all 27 pts!
+
+==============================================================================
+TEST 3: Astra First-Jet G != 0, t1=0 Compatible (mu, beta), & Char-2 9^s Probes
+==============================================================================
+  [PASS] 3A-0 Calibration vs general.md §11.2 (F_243, M=121, r=11, mu=1): G = 2 == 2 EXACT!
+  [PASS] 3A-0b Astra #019 long-model drift regression: F_101 (3 isomorphic models -> G=82), F_32 (a1=1 -> G=23) ALL EXACT!
+  [PASS] 3A-1 Odd-char subfield q=17^2 ker(phi_17 - 1): M_cop=19, b=1 (compatible!), G=(9, 0) != 0!
+  [PASS] 3A-2 Char-2 subfield q=4^3 ker(Phi_3(phi_4)): M_cop=19, b=1 (compatible!), G=(1, 0, 0, 0, 0, 0) != 0!
+  [PASS] 3B Supersingular t1=0 q=53^2 (M=27=3^3, u53 ord=27): explicit (mu_compat, beta_compat) gives D=1, rank-2 exact, G!=0 for ALL orders s in {3,9,27}!
+  [PASS] 3B-2 Supersingular t1=0 m'=6 (q=13^6, j=5, M_3=M_6=157 | q-1): phi_13^3 compat mu gives b=1, G!=0!
+  [PASS] 3C Char-2 9^s-Probe H^0(L^9) (F_{2^20}, M=25, r=5, D=5, G!=0): ALL 6561 probes 5-periodic, full witness counts=[333, 382, 382, 382, 382], FULL D_w(x*e) over x=1..25 gives R=25, S=5, h0=5!
+
+==============================================================================
+TEST 4: j in {0, 1728} ALL char p >= 2 + Fix of neon_cm_review.md §7.1 (Deg-8 Twist)
+==============================================================================
+  [PASS] 4A Char-2 §7.1 fix: E0 (tr=[0, -4, 0, 8, 0, -16, 0, 32]) vs E1 (tr=[-2, 0, 4, -8, 8, 0, -16, 32]) distinct for k=1..7, bijective iso over F_{2^8} (#E=225)!
+  [PASS] 4B Char-2 j=0 Q_8 (F_{2^8}, E_0[5]=Z/5xZ/5): i^2=j^2=-1, ij=-ji, {T(P,P), T(P,iP), T(P,jP)} non-degenerate on ALL 24 pts!
+  [PASS] 4C Char-3 j=0 Z/3 x| Z/4 (F_{3^6}, E_0[7]=Z/7xZ/7): {T(P,P), T(P,sigma P), T(P,iota P)} non-degenerate on ALL 48 pts!
+  [PASS] 4D Odd p>3 root-free phi_p for j=0 (p=5,7) and j=1728 (p=7, both sq & nsq) verified!
+  [PASS] 4E Astra #019 regressions: F_27 char-3 j=0 (#E=37,19 vs 6 F_3 models=28), smallchar.md §2 (22 blocks), & non-primitive Q_8 (r_res^2 | 125) ALL PASS!
+
+==============================================================================
+TEST 5: Asymptotic Exponents c = sqrt(8*theta(m', chi)), Space, & m'-Growth
+==============================================================================
+  Constants Table (Deterministic 1-tape TM, log_2 Space = O(sqrt(n))):
+    m' | chi=+1: theta   |  c_main=sqrt(8th) | c_9.4=sqrt(6th) | c_S1=2*sqrt(th) || chi=-1: theta   | c_main=sqrt(8th)
+    ---+-----------------+-------------------+-----------------+-----------------++-----------------+-----------------
+     2 |  1/2  = 0.5000 |      2.0000       |      1.7321     |      1.4142     ||  2/2  = 1.0000 |      2.8284
+     3 |  2/3  = 0.6667 |      2.3094       |      2.0000     |      1.6330     ||  2/3  = 0.6667 |      2.3094
+     4 |  2/4  = 0.5000 |      2.0000       |      1.7321     |      1.4142     ||  4/4  = 1.0000 |      2.8284
+     5 |  4/5  = 0.8000 |      2.5298       |      2.1909     |      1.7889     ||  4/5  = 0.8000 |      2.5298
+     6 |  2/6  = 0.3333 |      1.6330       |      1.4142     |      1.1547     ||  4/6  = 0.6667 |      2.3094
+     8 |  4/8  = 0.5000 |      2.0000       |      1.7321     |      1.4142     ||  8/8  = 1.0000 |      2.8284
+     9 |  6/9  = 0.6667 |      2.3094       |      2.0000     |      1.6330     ||  6/9  = 0.6667 |      2.3094
+    10 |  4/10 = 0.4000 |      1.7889       |      1.5492     |      1.2649     ||  8/10 = 0.8000 |      2.5298
+    12 |  4/12 = 0.3333 |      1.6330       |      1.4142     |      1.1547     ||  8/12 = 0.6667 |      2.3094
+    15 |  8/15 = 0.5333 |      2.0656       |      1.7889     |      1.4606     ||  8/15 = 0.5333 |      2.0656
+    30 |  8/30 = 0.2667 |      1.4606       |      1.2649     |      1.0328     || 16/30 = 0.5333 |      2.0656
+
+  [PASS] 5B Exact r-crossover for Stage-A Galois-orbit peeling: r >= 128 guarantees sqrt(12 * log|A_O|/(th*n)) < sqrt(8)!
+
+  Asymptotic Main Branch Convergence (smooth ceiling-free a_M = g_M * d_M, log_2(n) = 20, 40, 200, 2000, 20000):
+    m'=2 (theta=0.5000, target 2.0000): log2(n)=20..20000 -> [2.3725, 2.2099, 2.0533, 2.007, 2.0009]
+    m'=3 (theta=0.6667, target 2.3094): log2(n)=20..20000 -> [2.7605, 2.5629, 2.3733, 2.3177, 2.3104]
+    m'=6 (theta=0.3333, target 1.6330): log2(n)=20..20000 -> [1.9159, 1.7933, 1.6742, 1.6385, 1.6337]
+
+  Primorial m'-Growth Regime (Mertens theta ~ e^{-gamma}/ln ln m'; bounded vs super-exp r):
+    m'=primorial( 7)=210             theta=0.2286 -> c=1.3522 (bdd-r exp/sqrt(n)=4.49; ln ln m'=1.68 vs super-exp ln ln n=5.02)
+    m'=primorial(13)=30030           theta=0.1918 -> c=1.2387 (bdd-r exp/sqrt(n)=5.28; ln ln m'=2.33 vs super-exp ln ln n=9.94)
+    m'=primorial(23)=223092870       theta=0.1636 -> c=1.1440 (bdd-r exp/sqrt(n)=6.38; ln ln m'=2.96 vs super-exp ln ln n=18.86)
+    m'=primorial(37)=7420738134810   theta=0.1487 -> c=1.0908 (bdd-r exp/sqrt(n)=7.40; ln ln m'=3.39 vs super-exp ln ln n=29.27)
+  [PASS] 5D Primorial growth verified: L_q[1/2, o(1)] with theta ~ e^{-gamma}/ln ln m' (matching ln ln n iff ln ln m' ~ ln ln n)!
+  [PASS] 5E Uniform Mobius bound (C=710.62): 1344 small-r (r=2..13, k=1..24) block bounds ALL <= C * r^{phi(k)} (theta*n + O(1))!
+
+==============================================================================
+ALL TRACK 4B VERIFICATION SUITES PASSED (EXIT CODE 0)!
+==============================================================================

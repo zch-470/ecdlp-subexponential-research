@@ -1,0 +1,24 @@
+=== Test 1: Cyclotomic lattice L_{B, r} in Z^r ===
+  r=3, B=13, a=3, h=1: orbits=3, dim=3, min_H=2
+  r=3, B=13, a=3, h=2: orbits=3, dim=6, min_H=5
+  r=3, B=13, a=3, h=3: orbits=3, dim=10, min_H=9
+  r=3, B=19, a=7, h=1: orbits=4, dim=4, min_H=3
+  r=3, B=19, a=7, h=2: orbits=4, dim=10, min_H=9
+  r=3, B=19, a=7, h=3: orbits=4, dim=20, min_H=19
+  r=5, B=11, a=3, h=1: orbits=2, dim=2, min_H=1
+  r=5, B=11, a=3, h=2: orbits=2, dim=3, min_H=2
+  [PASS] Cyclotomic invariance and weight-vs-index cancellation verified.
+
+=== Test 2: Twisted Frobenius indicator for j(E) in F_r ===
+  [PASS] Char 5 quadratic twist (j in F_5, E/F_25, e=2): 48 vectors passed.
+  [PASS] Char 2 cubic twist (j=0 in F_2, E/F_16, e=3): 48 vectors passed.
+
+=== Test 3: CM Frobenius telescoping gate over prime fields F_p ===
+  [PASS] j=0 prime-field CM gate (p=67, #E=79, pi_p-1=(-10)+(-7)*omega): hits EXACTLY at i=[0, 79] (values [23, 55])!
+  [PASS] j=1728 prime-field CM decomposition (p=73, #E=80, odd M=5, pi_p-1=(-4)+(-8)*i) verified!
+
+=== Test 4: K^{1/2}-space block evaluation ((a,k)-split & geometric xi-grid) ===
+  [PASS] (a,k)-split of X(U,t) matches direct sum identically mod 25 up to deg 41!
+  [PASS] Streaming geometric xi-interpolation + batched L-node evaluation matches identically mod 10201!
+
+ALL VERIFICATION TESTS PASSED!

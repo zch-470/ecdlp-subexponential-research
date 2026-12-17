@@ -1,0 +1,132 @@
+=== count_windows.py ===
+one_v1 {'v': 1, 'm': 2, 'A0': 16, 'J': (5,), 'NG': 11, 'l0': 41984, 'l1': 5374568, 'P': 671744, 'Pmin': 231070672693664, 'steps': 8}
+  log2 {'NG': 3.4594, 'nodes': 42.1747, 'first': 96.4307, 'second': 40.3944, 'pair': 136.825, 'cube': 26.6101, 'active': 192.1335, 'unpruned': 260.9184}
+  excess {'nodes': -85.8253, 'pair': 8.825, 'cube': -101.3899, 'active': 64.1335, 'unpruned': 132.9184}
+one_app {'v': 1, 'm': 1, 'A0': 16, 'J': (1,), 'NG': 3, 'l0': 1116227840, 'l1': 303613973352, 'P': 37951746560, 'Pmin': 737451556302758636907936, 'steps': 9}
+  log2 {'NG': 1.585, 'nodes': 70.7844, 'first': 158.5738, 'second': 64.6446, 'pair': 223.2184, 'cube': 13.3051, 'active': 258.3988, 'unpruned': 342.4882}
+  excess {'nodes': -57.2156, 'pair': 95.2184, 'cube': -114.6949, 'active': 130.3988, 'unpruned': 214.4882}
+v1_15 {'v': 15, 'm': 30, 'A0': 16, 'J': (22,), 'NG': 6283298708943145751953125, 'l0': 194560, 'l1': 24909840, 'P': 3112960, 'Pmin': 4962604683198528, 'steps': 8}
+  log2 {'NG': 82.3778, 'nodes': 139.5179, 'first': 109.1869, 'second': 47.8394, 'pair': 157.0263, 'cube': 399.1519, 'active': 235.8138, 'unpruned': 774.4836}
+  excess {'nodes': 11.5179, 'pair': 29.0263, 'cube': 271.1519, 'active': 107.8138, 'unpruned': 646.4836}
+main_16 {'v': 16, 'm': 32, 'A0': 16, 'J': (54,), 'NG': 397030588105939686862303733490241, 'l0': 226304, 'l1': 28973520, 'P': 3620864, 'Pmin': 6713961239045952, 'steps': 8}
+  log2 {'NG': 108.2909, 'nodes': 166.8671, 'first': 110.1522, 'second': 48.2789, 'pair': 158.4311, 'cube': 425.7621, 'active': 237.5224, 'unpruned': 830.1516}
+  excess {'nodes': 38.8671, 'pair': 30.4311, 'cube': 297.7621, 'active': 109.5224, 'unpruned': 702.1516}
+main_18 {'v': 18, 'm': 36, 'A0': 16, 'J': (54, 261), 'NG': 108599379734029576607759077917852130489, 'l0': 254976, 'l1': 32644376, 'P': 4079616, 'Pmin': 8522990353970272, 'steps': 8}
+  log2 {'NG': 126.3523, 'nodes': 187.2726, 'first': 111.0105, 'second': 48.7235, 'pair': 159.734, 'cube': 478.9823, 'active': 239.7376, 'unpruned': 905.9926}
+  excess {'nodes': 59.2726, 'pair': 31.734, 'cube': 350.9823, 'active': 111.7376, 'unpruned': 777.9926}
+main_zero_removed_12 {'v': 12, 'm': 24, 'A0': 16, 'J': (54,), 'NG': 2812664781782894485727281, 'l0': 178176, 'l1': 22811480, 'P': 2850816, 'Pmin': 4161895916522848, 'steps': 8}
+  log2 {'NG': 81.2182, 'nodes': 135.1044, 'first': 108.3573, 'second': 47.3097, 'pair': 155.667, 'cube': 319.3215, 'active': 232.4147, 'unpruned': 686.8407}
+  excess {'nodes': 7.1044, 'pair': 27.667, 'cube': 191.3215, 'active': 104.4147, 'unpruned': 558.8407}
+app_16 {'v': 16, 'm': 16, 'A0': 16, 'J': (5,), 'NG': 45949729863572161, 'l0': 3331510784, 'l1': 906170943680, 'P': 113271366656, 'Pmin': 6569166122940472490271488, 'steps': 9}
+  log2 {'NG': 55.3509, 'nodes': 142.7054, 'first': 168.884, 'second': 71.1687, 'pair': 240.0527, 'cube': 212.881, 'active': 303.9724, 'unpruned': 659.5589}
+  excess {'nodes': 14.7054, 'pair': 112.0527, 'cube': 84.881, 'active': 175.9724, 'unpruned': 531.5589}
+app_18 {'v': 18, 'm': 18, 'A0': 16, 'J': (5, 33), 'NG': 206268337357575430729, 'l0': 3709310976, 'l1': 1008932597216, 'P': 126116573184, 'Pmin': 8143559746845953901410176, 'steps': 9}
+  log2 {'NG': 67.4831, 'nodes': 157.1476, 'first': 169.6738, 'second': 71.5865, 'pair': 241.2603, 'cube': 239.4912, 'active': 306.2859, 'unpruned': 702.9246}
+  excess {'nodes': 29.1476, 'pair': 113.2603, 'cube': 111.4912, 'active': 178.2859, 'unpruned': 574.9246}
+All integer checks passed.
+=== check_finite_counts.py ===
+main, three shells + three balls, log2 product floor 142.75501958386312
+v1 v 1 m 2 rounds >= 8 rank N >= 34 log2 lower product 263.4893488642338 terminal-cube log2 26.610128442674448
+v1 v 15 m 30 rounds >= 8 rank N >= 630 log2 lower product 311.68352018656583 terminal-cube log2 399.1519266401167
+v1 v 16 m 32 rounds >= 8 rank N >= 656 log2 lower product 312.9695352161731 terminal-cube log2 425.76205508279116
+R v 16 m 16 rounds >= 9 rank N >= 368 log2 lower product 441.6048844181966 terminal-cube log2 212.88102754139558
+v1 K,C,J0,N and CRT height bit lower bounds
+K 28484131832226611975098967168 log2 94.52414509182674
+C 26527105444486840321 log2 64.52410106460403
+J0 703687323262923366195352628546151383042 log2 129.04820212920805
+N 60131767453463320603795058961192934892181368762738093062886849895169 log2 225.15730972175595
+255 W 538320802296136375139444760837805808027130 log2 138.62751806678807
+leading sqrt8 and sqrt12 128.88299644284555 157.8487889029555
+core log2 products 160.1345983831606 172.15981081469045 160.0002201361136 132.13446630166038
+=== check_budget.py ===
+§3 log2 record thresholds 156.46085772486356 221.2690669750293 312.9217154497271
+§7 control only and batched 2239337/1769472 6406883893/4915200000
+log2 unit = records. Floating logs are for display only.
+v1 v, m, G, a, q, p, b, A 15 30 144884079282928466796875 453 339 3052 2442 9764
+  §4.2 log2 146.59812874
+  §4.3 log2 129.08393747
+  §4.3 exact count lower bound 721335218439880626025752000000000000000
+main v, m, G, a, q, p, b, A 16 32 85145777109487563964501441198401 625 468 4213 3371 13480
+  §4.2 log2 147.90632876
+  §4.3 log2 160.83915803
+  §4.3 exact count lower bound 2614634845862407047776904731606312219249012441088
+main12 v, m, G, a, q, p, b, A 12 24 886384871716129280658801 469 351 3160 2529 10112
+  §4.2 log2 145.83655878
+  §4.3 log2 128.87301558
+  §4.3 exact count lower bound 623222784647622386557988261747649454080
+app v, m, G, a, q, p, b, A 16 16 45949729863572161 3689455 2767091 66410185 53128149 212512592
+  §4.2 log2 245.00402548
+  §4.3 log2 197.49584686
+  §4.3 exact count lower bound 283252611906199351918949578431375305654018903851423173967872
+Budget checks passed.
+=== check_readonly.py ===
+affine lists / unique / multiple / zero 1200 7834 8923 3282
+entropy atoms 96408
+rational coefficients 911/726 4343/3456
+=== check_stream_review.py ===
+integrals 4343/3456 45758/36501
+gap 119/2160000
+birthday tail identity checked for r=2..33
+=== check_branch_stream.py ===
+exact coefficients verified
+h,k,N,s,conditional 1 2 37 1 False deficit / sum KL / budget 0.37473 0.73631 2.03953
+h,k,N,s,conditional 1 2 37 1 True deficit / sum KL / budget 0.51352 1.00302 1.49409
+h,k,N,s,conditional 2 2 37 3 False deficit / sum KL / budget 1.09122 2.18781 8.07906
+h,k,N,s,conditional 2 2 37 3 True deficit / sum KL / budget 1.49961 3.00311 6.99636
+h,k,N,s,conditional 3 2 37 4 False deficit / sum KL / budget 2.31936 5.45555 15.11859
+h,k,N,s,conditional 3 2 37 4 True deficit / sum KL / budget 3.18904 7.50057 13.49678
+hidden tuples / tested outcomes 54612 23014
+=== check_entropy_stream.py ===
+rational bounds and convex sums verified
+N,h,k / selected / total / tests 46 1 3 9585 91080 54
+N,h,k / selected / total / tests 31 2 2 390 3720 16
+=== check_entropy_adaptive.py ===
+ordered chains 6 history probability 2/5
+adaptive thinning paths [(0, 4608), (1, 1694), (2, 689)]
+=== check_two_hits.py ===
+two-hit bound coefficients 201/125 216/25
+S/u <= 1/25: strictly above 631/500
+S/u <= 1/64: strictly above 14729/10000
+S/u <= 1/4096: strictly above 8029/5000
+=== check_joint_budget.py ===
+S/u, certified tail coefficient, strict byte comparison 43/2 12742938923353597/10165500000000000 457000000000000000000000000000000000000
+S/u, certified tail coefficient, strict byte comparison 104 15830730858265781/14963616000000000 2210000000000000000000000000000000000000
+directions, simulation and reference masses, block cases 1 107/180 481/900 1800
+directions, simulation and reference masses, block cases 2 281/480 8363/14400 14400
+=== check_zero_error_capacity.py ===
+birthday  w=87/1000  b=19/10  f(b)=66969/4000000  area=15041274797/12000000000  h=1: S/u>22  h=2: S/u>22
+P1  w=41733/100000  b=831/500  f(b)=247154089/40000000000  area=4230182650318521/4000000000000000  h=1: S/u>10641/100  h=2: S/u>106
+=== check_adaptive_many.py ===
+exact comparisons passed; L lower, error upper: 2.729059027763144 21.411094610840035
+toy h= 1 mark patterns 17 {'trials': 60480, 'changed suffix': 14760, 'hidden': 4968, 'triple with latest predecessor': 5088}
+toy h= 2 mark patterns 23 {'trials': 15360, 'changed suffix': 7584, 'hidden': 4608, 'triple with latest predecessor': 2304}
+=== check_adaptive_rank.py ===
+key tables passed; L lower and error upper: 2.746543049269318 16.498605263003352
+=== check_adaptive_chain.py ===
+log upper bound 13274467117/19151007876
+budget coefficient 96913/100000 expectation coefficient 6057/10000
+permutation and reference-density checks 504
+weighted layer and integer cutoff checks 108467
+=== check_adaptive_power.py ===
+Taylor integral lower, final lower: 1.6203934633894121 0.8078311824862103
+=== check_adaptive_power_all.py ===
+small-step integral 1.74124701091217
+grid minimum 1.7613664124261206 nodes 27
+uniform lower 0.8407589519020318
+=== check_chain_power.py ===
+partitions, insertions, prefix orders 1155 3558 600504
+chain rules with ordered conditional blocks 54
+finite mean coefficient > 1.17036, stated 1.17; 1 TiB case > 2^144
+=== check_formal_f17.py ===
+F17 finite integral 852997/320000 and endpoint loss verified
+two-color posterior ratios 33418
+reverse conditional exit ratios 5795
+=== check_replay_pass_power.py ===
+rational upper bound 19023/64000 mean coefficient > 1/5, two-pass example > 2^138
+simultaneous transcript ratios 192
+single-pool conditional laws 12960
+=== check_local_replay_finite.py ===
+finite integral 16367/5100 squared information term 63/163840
+monotone schedule and segment-count checks 20440
+binary posterior ratios checked 5624
+All 20 fixed checks passed.

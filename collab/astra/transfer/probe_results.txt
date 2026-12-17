@@ -1,0 +1,16 @@
+q= 32 #E= 33 M= 11 r= 11 h=9 D=1   D tested=[1] {'hidden': 11, 'mixed': 1000, 'beta': 5832}
+q= 64 #E= 56 M=  7 r=  7 h=9 d=7   D tested=[] {'frequency': 7, 'mixed': 320, 'log': 26244}
+q= 27 #E= 38 M= 19 r= 19 h=4 D=1   D tested=[1] {'hidden': 19, 'mixed': 1230, 'beta': 1536}
+q=243 #E=242 M= 11 r= 11 h=4 d=11  D tested=[] {'frequency': 11, 'mixed': 960, 'log': 512}
+q=243 #E=242 M=121 r= 11 h=4 d=11  D tested=[] {'frequency': 121, 'mixed': 19520, 'log': 2048}
+q=243 #E=242 M=121 r= 11 h=4 D=11  D tested=[1, 11] {'hidden': 242, 'frequency': 121, 'mixed': 19560, 'beta': 2048, 'log': 2048}
+q= 19 #E= 18 M=  9 r=  3 h=4 D=1   D tested=[1, 3] {'hidden': 18, 'frequency': 9}
+q= 29 #E= 35 M= 35 r= 35 h=4 d=7   D tested=[] {'mixed': 2190}
+q= 29 #E= 35 M= 35 r=  7 h=4 d=7   D tested=[] {'mixed': 1460}
+q= 43 #E= 35 M= 35 r=  5 h=4 D=7   D tested=[1, 7] {'hidden': 70, 'mixed': 1080, 'beta': 128}
+q=101 #E=100 M=  5 r=  5 h=4 d=5   D tested=[1] {'hidden': 5, 'frequency': 5, 'mixed': 130, 'beta': 32, 'log': 32}
+q=101 #E=100 M= 25 r=  5 h=4 D=5   D tested=[1, 5] {'hidden': 50, 'frequency': 25, 'mixed': 790, 'beta': 512, 'log': 512}
+q=101 #E=100 M= 25 r= 25 h=4 d=25  D tested=[] {'frequency': 25, 'mixed': 2340, 'log': 1536}
+q=197 #E=196 M=  7 r=  7 h=4 D=1   D tested=[1] {'hidden': 7, 'frequency': 7, 'mixed': 340, 'beta': 1024, 'log': 1024}
+q=211 #E=210 M= 35 r= 35 h=4 d=35  D tested=[] {'frequency': 35, 'mixed': 3240, 'log': 384}
+OK {'hidden': 422, 'mixed': 54160, 'beta': 11112, 'frequency': 366, 'log': 34340} branches ['D=1', 'D=11', 'D=5', 'D=7', 'd=11', 'd=25', 'd=35', 'd=5', 'd=7']

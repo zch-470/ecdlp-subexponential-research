@@ -1,0 +1,20 @@
+A=2 B=5 D=1 cusps/type=2 phases=4 rows=4 T=10 target_monomials=0 comparisons=0 jets_by_transport=0
+A=8 B=13 D=9 cusps/type=6 phases=12 rows=12 T=10 target_monomials=2 comparisons=6 jets_by_transport=6
+A=4 B=17 D=16 cusps/type=8 phases=16 rows=16 T=10 target_monomials=3 comparisons=12 jets_by_transport=12
+A=18 B=25 D=34 cusps/type=14 phases=100 rows=36 T=12 target_monomials=5 comparisons=30 jets_by_transport=25
+A=68 B=25 D=34 cusps/type=14 phases=100 rows=36 T=12 target_monomials=5 comparisons=30 jets_by_transport=25
+A=6 B=37 D=81 cusps/type=18 phases=36 rows=36 T=12 target_monomials=8 comparisons=72 jets_by_transport=72
+A=8 B=65 D=240 cusps/type=48 phases=912 rows=144 T=16 target_monomials=17 comparisons=375 jets_by_transport=204
+A=12 B=145 D=1232 cusps/type=112 phases=3920 rows=336 T=24 target_monomials=41 comparisons=2275 jets_by_transport=1148
+A=16 B=257 D=4096 cusps/type=128 phases=256 rows=256 T=24 target_monomials=63 comparisons=4032 jets_by_transport=4032
+A=18 B=325 D=6216 cusps/type=336 phases=22800 rows=1104 T=24 target_monomials=100 comparisons=16940 jets_by_transport=5820
+A=32 B=1025 D=62720 cusps/type=None phases=188000 rows=3680 T=32 target_monomials=314 comparisons=182500 jets_by_transport=60800
+Q: B=5 h=2 dim=3 min_H=2 multi_jet_rank=2 columns=3
+Q: B=5 h=6 dim=7 min_H=6 multi_jet_rank=4 columns=7
+Q: B=13 h=4 dim=29 min_H=27 multi_jet_rank=10 columns=84
+Q: B=17 h=3 dim=34 min_H=31 multi_jet_rank=None columns=None
+Q: B=17 h=4 dim=50 min_H=47 multi_jet_rank=15 columns=192
+Q: B=25 h=2 dim=27 min_H=20 multi_jet_rank=7 columns=105
+Q: B=25 h=3 dim=70 min_H=69 multi_jet_rank=None columns=None
+Q: B=25 h=4 dim=104 min_H=102 multi_jet_rank=27 columns=515
+PASS: finite examples only. No ECDLP implementation or complexity measurement.

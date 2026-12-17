@@ -1,0 +1,122 @@
+
+### check_gauss.py
+{'gauss_norms': 191, 'nonzero_rows': 63655, 'triples': 1707, 'vanishing_rows': 1276, 'mixed_gcd': 6}
+
+### check_chart_lift.py
+short chart 2700
+zero tail 9801
+coherent lift (raw groups, W_35 mod p², columns) (49, 319, 4)
+asymmetric lift (49, 319, 4)
+
+### check_synthetic.py
+Counter({271: 3420, 151: 1722, 181: 1584, 31: 1062, 61: 1062, 19: 924, 13: 402, 97: 402, 7: 282, 2: 138, 3: 24}) 11022
+
+### check_huge_trace.py
+M 3 p 7 h 2 K 10 paired terms 1868 minimum 0
+M 3 p 13 h 3 K 7 paired terms 4024 minimum 0
+M 3 p 13 h 10 K 0 paired terms 1600 minimum -1
+M 5 p 11 h 7 K 1 paired terms 3026 minimum 0
+M 5 p 31 h 3 K 6 paired terms 3288 minimum 0
+M 7 p 29 h 7 K 1 paired terms 3370 minimum 0
+M 9 p 19 h 2 K 7 paired terms 1500 minimum 0
+M 11 p 23 h 2 K 7 paired terms 1680 minimum 0
+M 13 p 53 h 3 K 4 paired terms 1892 minimum 0
+M 15 p 31 h 7 K 1 paired terms 4110 minimum 0
+exact series checks 100 support terms 26358 ragged chart checks 12106
+
+### check_trace_support.py
+3 8 1168
+3 0 1600
+5 2 14888
+7 14 4684
+9 15 35632
+11 -1 2
+11 0 2306
+13 5 2922
+15 2 20842
+21 22 18240
+25 8 9904
+33 8 3900
+paired-support multiset comparisons 12 total terms 116088
+
+### check_radix_pole.py
+B=5, M=27, retained terms 3066 Laurent coefficients {0: 39, -1: 4}
+
+### check_trace_shear.py
+checked M 3 K 0 support 1600
+checked M 5 K 1 support 3026
+checked M 7 K 1 support 3370
+checked M 15 K 1 support 4110
+checked M 5 K 2 support 14888
+paired shear tests 60 nonzero 58 unit chart tests 161964
+
+### check_asymmetric.py
+char 2 M 3 r 3 K 3 terms 1810
+  twist 0 defect order 1 C [0, 1, 1, 1]
+  twist 1 defect order 1 C [8, 9, 9, 9]
+  twist 2 defect order 1 C [9, 8, 8, 8]
+  counts (39, 12, 30, 12, 40872, 378) max |endpoint| 6
+char 19 M 3 r 3 K 3 terms 1810
+  twist 0 defect order 1 C [0, 10, 11, 14]
+  twist 1 defect order 1 C [9, 15, 7, 2]
+  twist 2 defect order 1 C [13, 13, 1, 3]
+  counts (39, 15, 30, 12, 40872, 378) max |endpoint| 6
+char 2 M 5 r 5 K 3 terms 6384
+  twist 0 defect order 1 C [0, 0, 0, 1]
+  twist 1 defect order 1 C [32, 33793, 33793, 33824]
+  counts (137, 79, 32, 8, 143576, 1500) max |endpoint| 6
+char 101 M 5 r 5 K 3 terms 6384
+  twist 0 defect order 1 C [0, 0, 0, 25]
+  twist 1 defect order 1 C [68, 30, 90, 8]
+  counts (137, 82, 32, 8, 143576, 1500) max |endpoint| 6
+char 2 M 9 r 3 K 2 terms 1142
+  twist 0 defect order 1 C [0, 1, 1]
+  twist 1 defect order 3 C [1, 0, 0]
+  twist 3 defect order 1 C [512, 513, 513]
+  counts (39, 22, 80, 22, 13260, 3402) max |endpoint| 4
+char 109 M 9 r 3 K 2 terms 1142
+  twist 0 defect order 1 C [0, 82, 28]
+  twist 1 defect order 3 C [3, 0, 0]
+  twist 3 defect order 1 C [86, 93, 61]
+  counts (39, 22, 80, 22, 13260, 3402) max |endpoint| 4
+char 197 M 7 r 7 K 1 terms 314
+  twist 1 defect order 1 C [116, 12]
+  counts (355, 254, 22, 4, 90170, 4214) max |endpoint| 4
+char 727 M 11 r 11 K 0 terms 2306
+  counts (12, 12, 0, 0, 312, 3630) max |endpoint| 2
+TOTAL local, nonzero local, orbit, nonzero orbit, signed intervals, preimages [797, 498, 306, 88, 485898, 18404]
+
+### check_asymmetric_complex.py
+  twist 0 C (0.001717707817173594405218 + 0.01189724344969227937295j)
+  twist 1 C (1.509444461153854726819 + 0.8585892034536410582659j)
+  twist 2 C (1.488837831028971678776 - 0.8704864469033333376388j)
+M 3 r 3 pair jets 9 orbit tests 15 at periods 9 nonzero 9 worst error 5.29303e-42
+  twist 0 C (0.005153123451520783215655 + 0.03569173034907683811885j)
+  twist 1 C (3.0 + 4.232323844387041474691e-96j)
+  twist 3 C (4.528333383461564180458 + 2.575767610360923174798j)
+M 9 r 3 pair jets 81 orbit tests 30 at periods 25 nonzero 18 worst error 9.25994e-41
+
+### check_weights.py
+q 4 model (0, 0, 2, 0, 0) P (0, 0) M r μ b D R e rprime S G 9 3 1 2 3 9 1 3 3 1 B (64, 3, 3) B* (64, 3, 3)
+  delta examples {0: (1, 1, 1), 3: (1, 3, 2)}
+q 16 model (1, 0, 0, 0, 6) P (7, 9) M r μ b D R e rprime S G 9 3 1 7 3 9 1 3 3 1 B (64, 3, 3) B* (64, 3, 3)
+q 16 model (1, 0, 0, 0, 8) P (2, 0) M r μ b D R e rprime S G 25 5 1 8 5 25 1 5 5 1 B (256, 5, 5) B* (256, 5, 5)
+q 64 model (1, 0, 0, 0, 1) P (22, 41) M r μ b D R e rprime S G 49 7 1 34 7 49 1 7 7 1 B (4096, 7, 7) B* (4096, 7, 7)
+q 64 model (1, 0, 0, 0, 2) P (48, 11) M r μ b D R e rprime S G 9 3 9 14 3 9 1 3 3 1 B (64, 3, 3) B* (64, 3, 3)
+q 64 model (1, 0, 0, 0, 2) P (32, 4) M r μ b D R e rprime S G 81 9 11 3 9 81 1 9 9 1 B (64, 9, 9) B* (64, 9, 9)
+q 27 model (0, 2, 0, 0, 18) P (6, 4) M r μ b D R e rprime S G 169 13 2 11 13 169 1 13 13 1 B (1024, 13, 13) B* (1024, 13, 13)
+q 81 model (0, 1, 0, 0, 2) P (3, 11) M r μ b D R e rprime S G 25 5 21 23 5 25 1 5 5 2 B (256, 5, 5) B* (256, 5, 5)
+q 243 model (0, 2, 0, 0, 2) P (46, 134) M r μ b D R e rprime S G 121 11 1 76 11 121 1 11 11 2 B (256, 11, 11) B* (256, 11, 11)
+  delta examples {0: (1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1), 11: (1, 218, 25, 78, 157, 191, 76, 128, 219, 154, 34)}
+q 16 model (1, 0, 0, 0, 6) P (7, 9) M r μ b D R e rprime S G 45 3 2 11 15 45 1 3 15 1 B (256, 3, 3) B* (256, 3, 3)
+q 16 model (1, 0, 0, 0, 8) P (2, 0) M r μ b D R e rprime S G 75 5 2 13 15 75 1 5 15 1 B (256, 5, 5) B* (256, 5, 5)
+q 64 model (1, 0, 0, 0, 1) P (22, 41) M r μ b D R e rprime S G 147 7 6 36 21 147 1 7 21 1 B (256, 7, 7) B* (256, 7, 7)
+q 64 model (1, 0, 0, 0, 2) P (48, 11) M r μ b D R e rprime S G 63 3 1 48 21 63 1 3 21 1 B (256, 3, 3) B* (256, 3, 3)
+q 64 model (1, 0, 0, 0, 2) P (48, 11) M r μ b D R e rprime S G 63 3 3 23 7 21 3 1 21 31 B (1, 1, 1) B* (1, 1, 1)
+q 64 model (1, 0, 0, 0, 2) P (48, 11) M r μ b D R e rprime S G 9 3 7 1 1 3 3 1 3 31 B (1, 1, 1) B* (1, 1, 1)
+q 16 model (0, 0, 1, 1, 0) P (0, 0) M r μ b D R e rprime S G 25 5 1 1 1 5 5 1 5 1 B (1, 1, 1) B* (1, 1, 1)
+q 243 model (0, 2, 0, 0, 2) P (46, 134) M r μ b D R e rprime S G 121 11 9 1 1 11 11 1 11 23 B (1, 1, 1) B* (1, 1, 1)
+  delta examples {0: (23,), 11: (23,)}
+Totals x, double sums, original probes, modified probes, required characters [1045, 13258429, 7172, 7172, 81]
+
+All fixed Python checks passed.

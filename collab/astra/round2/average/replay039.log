@@ -1,0 +1,21 @@
+=== Independent Adversarial Audit of Astra #030 pt.2, #032, & #033 ===
+[Suite 1] Auditing Eq. (4): Gram matrix, projections, lattice bijection & Fourier blocks...
+  PASS: |F_24|=180, ||G-I||_op=6.2385e-02 <= row_sum=1.7006e-01, proj_err=2.76e-14, bijections=27040, fourier_blk_err=1.48e-11
+[Suite 2] Auditing Eqs. (5)-(7): prime-power Ramanujan projection, Legendre sums, Siegel suppression...
+  PASS: Eq.(6) checked=9519 (max_err=6.19e-15), Legendre=2116, Siegel discs=306 checks=11817, min_exp=0.5304 >= 1/3, tight_split=[17, 13, 11], L107_1-beta: single=1.00e+12 vs diff=1.00e-08
+[Suite 3] Auditing curve class-number weighting (prime, char 2/3, square/non-square) & 4D-only Hasse intervals...
+     F_2: mass=2, classes=5, max_Iq=1, ratio=0.368, ss_traces=[-2, 0, 2]
+     F_3: mass=3, classes=8, max_Iq=2, ratio=0.360, ss_traces=[-3, 0, 3]
+     F_4: mass=4, classes=13, max_Iq=2, ratio=0.231, ss_traces=[-4, -2, 0, 2, 4]
+     F_5: mass=5, classes=12, max_Iq=2, ratio=0.169, ss_traces=[0]
+     F_8: mass=8, classes=17, max_Iq=3, ratio=0.138, ss_traces=[-4, 0, 4]
+     F_9: mass=9, classes=22, max_Iq=3, ratio=0.120, ss_traces=[-6, -3, 0, 3, 6]
+    F_16: mass=16, classes=37, max_Iq=5, ratio=0.104, ss_traces=[-8, -4, 0, 4, 8]
+    F_27: mass=27, classes=56, max_Iq=6, ratio=0.073, ss_traces=[-9, 0, 9]
+  PASS: F_10007 exact Deuring mass=10007, max_Iw=132.00 (avg=24.96, ratio=5.29x), H=12 int_fail=0/401 (0.00%), mass_fail=0.00%; large_Hasse_hits={1048576: (268, 268), 33554432: (261, 261), 4782969: (265, 265), 10000019: (259, 259), 1000000007: (262, 262)}
+[Suite 4] Auditing 70-subset quaternion norm -1 (prime powers & composites) & almost.md mollifier/Fejer...
+  PASS: 70-subset tested=9 (incl. prime powers & RSA semiprimes), min_G=0.6591 >= 0.4913, mollifier exact cancellation & Fejer PASS
+[Suite 5] Auditing Astra #033 (average.md): §3.2 effective Euler ratio (8/15), r<=216 gap, 4-sq doubling & moments...
+  PASS: fund_large=598 (checks=8889, max_ratio=0.3333 <= 1/3 -> 8/15), fund_small=131 (min L(1,chi)=0.2461 > 0), 4-sq doubling & moment thresholds PASS
+
+ALL 5 ADVERSARIAL SUITES PASSED (EXIT 0).

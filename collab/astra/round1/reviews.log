@@ -1,0 +1,140 @@
+### review2a/check_a.py
+Taylor box 1 1 degree 166 relative 1.6287e-12
+Taylor box 2 2 degree 278 relative 8.2507e-13
+Taylor box 64 32 degree 294 relative 7.2178e-14
+QTT 45 16 coord 16 middle 8 at 1e-12 10
+QTT gold 16 coord 11 middle 8 at 1e-12 9
+QTT other_sign 16 coord 2 middle 1 at 1e-12 2
+QTT 45 64 coord 64 middle 8 at 1e-12 13
+QTT gold 64 coord 41 middle 14 at 1e-12 16
+QTT other_sign 64 coord 2 middle 1 at 1e-12 1
+QTT 45 256 coord 256 middle 8 at 1e-12 13
+QTT gold 256 coord 160 middle 27 at 1e-12 29
+QTT other_sign 256 coord 2 middle 1 at 1e-12 1
+QTT 45 1024 coord 1024 middle 5 at 1e-12 12
+QTT gold 1024 coord 634 middle 52 at 1e-12 54
+QTT other_sign 1024 coord 2 middle 1 at 1e-12 1
+discrete Mordell 16 ranks 7 7 lower cutoff lost 0.631631 K(0,0) 0.0036376 continuous 0.0278616
+discrete Mordell 64 ranks 11 12 lower cutoff lost 0.583568 K(0,0) 0.0037224 continuous 0.0281177
+discrete Mordell 256 ranks 16 16 lower cutoff lost 0.57138 K(0,0) 0.0037278 continuous 0.0281338
+discrete Mordell 1024 ranks 22 21 lower cutoff lost 0.568325 K(0,0) 0.0037281 continuous 0.0281348
+PASS
+### review2b/check_audit.py
+A1: P=8 alpha=2 P'=17. Certified noise / target > 2.085112
+A1: s=2 log2(theta)>=4 log2(cond_tilde)=4
+A1: s=8 log2(theta)>=256 log2(cond_tilde)=64
+A1: s=32 log2(theta)>=16384 log2(cond_tilde)=1024
+A1: 10000 repaired rounding envelopes passed.
+A2: 108 parsimonious formula -> positive subset-sum checks passed.
+A2: actual scaled error on T=14, (+,-) noise = 7.24483427e-5
+A2: 29 numerical one-call subset-sum examples passed.
+A3: (1,1), b=L=100. Certified allowed scaled noise > 34.521484
+A3: script +/-2^-29 after e^(3pi) scaling = 2.30812427e-5
+A3: 6 repaired rational single-call extraction examples passed.
+A4: 30 exact Laurent identities, 56775 retained angles, 256 disk bounds passed.
+PASS. All negative tests are counterexamples to the specified claims.
+### review2em/check_em.py
+H=1000  absolute error=6.7809730474343E-3  error/H=6.7809730474343E-6
+H=1000000  absolute error=6.9744910349736E+0  error/H=6.9744910349736E-6
+H=1000000000  absolute error=6.9746845187406E+3  error/H=6.9746845187406E-6
+Neon test 4: independent reference=5711.514381422870903984246928441882322698  rel0=1.430748E-5 rel8=3.077148E-27
+exact rational transport comparisons 1116
+3D mixed-sign correlation K=22 direct vs Taylor relative error 1.50817E-12
+Glauber example a=10 TV lower bound 0.27807 after exp(pi*a)/16
+Glauber example a=100 TV lower bound 0.27807 after exp(pi*a)/16
+Glauber example a=1000 TV lower bound 0.27807 after exp(pi*a)/16
+PASS
+### review2rank/check_rank.py
+B, s=1: target=1.00373488547558 printed_integral=0.0864279872292721
+B, s=2: target=1.04711370314272 printed_integral=0.0901631806091262
+D precision envelopes=1000, rational dual counterexamples=5
+star: s=17, G00=3, rho/L=1.114978
+star: s=65, G00=4, rho/L=1.201985
+star: s=257, G00=6, rho/L=1.380595
+KKT exact rational identities=400
+Filon: h=[Fraction(0, 1), Fraction(0, 1)], panels=144, frequency panels=0, rel.error=2.91e-12
+Filon: h=[Fraction(13, 1), Fraction(4, 1)], panels=144, frequency panels=64, rel.error=4.613e-12
+Filon: h=[Fraction(-50, 1), Fraction(20, 1)], panels=144, frequency panels=0, rel.error=8.325e-12
+Filon: h=[Fraction(10000, 1), Fraction(12, 1)], panels=144, frequency panels=64, rel.error=9.975e-12
+Filon: h=[Fraction(40, 1), Fraction(-11, 1)], panels=144, frequency panels=64, rel.error=6.414e-12
+PASS. Exact counterexamples, finite KKT identities, and reduced-precision quadrature tests.
+### review3b/check_b1b2.py
+B1 prime-to-p canonical lifts 106 distinct chosen responses 106
+B1 wrong sign fails on 5459 chords
+B1 negative cocycle checks mod 101^4 11130
+B1 anomalous F5 generators and (A,B,j mod125,t([5]P) mod625) ((1, 1), [(3, 2, 114, 300), (3, 27, 64, 575)])
+B1 order-vs-exponent and extension example 11 1 10 [2, 5, 5, 5, 5, 10, 10, 10, 10]
+B2 1009 P (0, 188) fundamental discriminant -435 conductor 3
+  square 129 72 poles 0 0
+  cubic 127 60 poles 0 0
+  rational2 122 55 poles 0 1
+  quartic 135 68 poles 0 0
+  rational4 284 152 poles 0 1
+  Chebyshev 266 139 poles 0 0
+  Lattes 0 0 poles 0 0
+  two_poles 121 54 poles 1 1
+B2 4001 P (0, 1689) fundamental discriminant -8779 conductor 1
+  square 498 245 poles 0 0
+  cubic 502 253 poles 0 0
+  rational2 497 256 poles 0 1
+  quartic 467 236 poles 0 0
+  rational4 988 497 poles 2 0
+  Chebyshev 947 465 poles 0 0
+  Lattes 0 0 poles 0 0
+  two_poles 490 243 poles 1 1
+PASS
+### review3c/check_b3.py
+E/F23 has 19 points, ord_19(23)=9, nonflex repeated triple=(2, 11)
+Small-x density 53/510 pair density 5/53 curve mean 127679/255 pair mean 1411413/2756
+Cost model n=4096: minimum 470.99247, r=18
+Cost model n=100000: minimum 4166.66667, r=48
+Cost model n=1000000: minimum 19607.84314, r=102
+Cost model n=100000000: minimum 428265.52463, r=467
+F49 common-x example: squarefree sextic, arithmetic genus 5, normalized genus 4
+GHS magic ranks: g=m+2 and g=3m families confirmed in Frobenius modules
+Tate example over F49, j not in F7: (0, 1) (0, 1) trace 2 base E/F7 6 1 trace -4
+PASS {'formal_dft_triples': 6859, 'pivot_sets': 84454, 'primary_blocks': 9, 'hermitian': 8, 'odd_common_x_genera': 12, 'ghs_m_plus_2': 7, 'ghs_3m': 3, 'binary_coefficients': 4082}
+### review4a/check_negative.py
+Picard: nonzero 2-torsion class (0, 0) psi-kernel size 5
+X0(3): simple node at S=0, smooth CM fiber S=1, marked kernel over base
+Kani (radix, bits, inverse entry) [(5, 9, 2.4950099800399204), (25, 26, 12.499999680000009), (625, 86, 312.5), (390625, 318, 195312.5), (152587890625, 1228, 76293945312.5)]
+CM 19 circulant rank 12 valid off-diagonal support 156
+CM 37 circulant rank 12 valid off-diagonal support 156
+ordinary binary (13, 35) mu 19 G 38
+600 unequal width checks
+PASS
+### review4a/check_positive.py
+Invariant-line counterexample [None, (1, 35), (32, 36), (32, 25), (1, 26)] omega(P)=(13,35)
+Independent kernel values 113 3 P (44, 7) kernels [(83, 0), (96, 0)] values [74, 1, 96]
+Independent kernel values 47 5 P (2, 12) kernels [(13, 31), (38, 4)] values [9, 32, 42]
+dense optimum gamma 0.378937382 a 2.449489743
+literal gamma 0.353553391 a 2.828427125
+strict claimed gamma 0.310237860 a 3.102378596
+naive gamma 0.193953652 a 3.604241733
+PASS {'eisenstein_coeffs': 4104, 'residue_monomials': 92}
+### review4a/check_squarefree.py
+  projected degree-7 kernel at x = 1 value 608
+  projected degree-7 kernel at x = 102 value 0
+X0(15): p=691, curve coefficients 427 312 S-residue length 160 sheets 24 target (197, 51) separator coefficient 1
+  one-variable CT 4 (276, 61) value 245158
+  one-variable CT 7 (451, 86) value 937503
+PASS {'fundamental': 3043, 'composite': 2119, 'max_u': 5, 'cone_coeffs': 4536, 'cusp_types': 28, 'kernel_factors': 622, 'actual_sheet_values': 24, 'cusp_power_sums': 25, 'lagrange_omissions': 5344, 'low_probes': 732, 'singular_node_differences': 18, 'grid_pairs': 2090, 'scalar_ct_nodes': 55622}
+### review4b/check_neon4b.py
+F27: all F3 j=0 traces after extension are 0, actual traces -9 and 9
+first jets: F101 old=82,7,0 corrected=82 for all three; F32 old=1 corrected=23
+local powers and Hall saturation {'pair': 24570, 'opposite': 180, 'hall': 2438, 'peel': 1410, 'saturate': 84, 'local': 1202, 'higher': 12}
+abstract perfect pairings {'bilinear': 12024, 'isotropic': 3480}
+char2 F256 period-5 probes 6561 coverage [328, 382, 382, 382, 382]
+t1=0 compatible pairs {'period_basis': 176, 'proper': 20}
+PASS
+### review4b/check_smallchar.py
+gcd profiles=17120 blocks=21829 repeated=6391 noncommon_k=246
+small-characteristic trace and extension identities 1764
+q= 32 #E= 33 k=2 M= 11 r= 11 abs_degree=10 field_size=1024 ratio_checks=4
+q= 27 #E= 37 k=6 M= 37 r= 37 abs_degree=18 field_size=387420489 ratio_checks=4
+q=243 #E=242 k=1 M=121 r= 11 abs_degree=5 field_size=243 ratio_checks=4
+q= 19 #E= 20 k=2 M=  5 r=  5 abs_degree=2 field_size=361 ratio_checks=2
+q= 29 #E= 35 k=2 M= 35 r= 35 abs_degree=2 field_size=841 ratio_checks=4
+q=139 #E=140 k=2 M= 35 r= 35 abs_degree=2 field_size=19321 ratio_checks=4
+PASS
+PASS: 11 finite verification programs. No end-to-end solver tested.

@@ -1,0 +1,71 @@
+# Swarm Research Archive: All Verified Breakthroughs, Audits & Obstructions (Rounds 1–4)
+
+Every theorem, algorithm, bug fix, and obstruction below was independently checked and numerically reproduced by at least one dedicated adversarial verifier (`verifier-algebraic`, `verifier-analytic`, or `verifier-deep`). For full narrative prose, see [swarm_research_report.md](file:///f:/workspace/ecdlp-research/swarm_research_report.md).
+
+---
+
+## 1. Unified Verified Complexity Atlas (Post-Astra + Rounds 1–4)
+
+| Curve / Group Family | Best Verified Worst-Case Constant $c$ in $L[1/2, c]$ | Model / Space | Source & Independent Verifier |
+|---|---|---|---|
+| **General finite-field ECDLP** $E/\mathbb F_q$ | **$\sqrt{8} \approx 2.8284$** (down from v1 $\sqrt{12}\approx 3.4641$) | Det. 1-tape TM, $\log_2\mathrm{Space}=O(\sqrt n)$ | Astra [general.md](file:///f:/workspace/ecdlp-research/astra-result/general.md) — audited in [01_ASTRA_SQRT8_AUDIT_VERDICT.md](file:///f:/workspace/ecdlp-research/archive/01_ASTRA_SQRT8_AUDIT_VERDICT.md) |
+| **Multiplicative subgroup $\mathbb G_m(\mathbb F_Q)$** of order $M$ (arbitrary $Q=q^k$) | **$2.0$** in $L_M[1/2, 2.0]$ ($\sqrt 6\times$ faster than Zhang `2612.01628v1`'s $2\sqrt 6$, decouples $M$ from $Q$) | Det. 1-tape TM, $2^{O(\sqrt{\log M})}$ space | `supersing-transfer` R4: [report_supersing_transfer.md](file:///f:/workspace/ecdlp-research/swarm_work/supersing-transfer/report_supersing_transfer.md) ｜ [audit_supersing_transfer_r4.py](file:///f:/workspace/ecdlp-research/swarm_work/verifier-deep/audit_supersing_transfer_r4.py) |
+| **Supersingular & Pairing-Friendly Curves**:<br>• $j\in\{0,1728\}$ & char $2,3$ SS ($\gcd(r,M/r)=1$, after $2,3,p$-stripping)<br>• All $E_{\mathrm{ss}}/\mathbb F_{p^{2r}}$<br>• $t=\pm 2\sqrt q$ (Las Vegas)<br>• All SS & poly-$k$ pairing-friendly (Las Vegas, reduced Tate–Lichtenbaum) | • Det. **$2.0$**<br>• Det. **$\sqrt 6 \approx 2.4495$**<br>• Zero-error LV **$\sqrt 2 \approx 1.4142$**<br>• Zero-error LV **$2.0$** | Det. 1-tape / Zero-error Las Vegas | `supersing-transfer` R4: [report_supersing_transfer.md](file:///f:/workspace/ecdlp-research/swarm_work/supersing-transfer/report_supersing_transfer.md) ｜ [audit_supersing_transfer_r4.py](file:///f:/workspace/ecdlp-research/swarm_work/verifier-deep/audit_supersing_transfer_r4.py) |
+| **Large-base-field $j$-subfield curves** $j(E)\in\mathbb F_r\setminus\{0,1728\}, q=r^{m'}$ (arbitrary $r\gg D_*$, all char $p\ge 2$) | **$\sqrt{12\,\theta(m',\chi)}$**<br>($q=r^2,\chi=+1 \Rightarrow \mathbf{\sqrt 6}$; $q=r^3 \Rightarrow \sqrt 8$) | Det. 1-tape (square-root-free twisted Frobenius $\phi_r$ + §9.4 $\implies O(\sqrt n)$ log-space) | `new-paradigms` R2: [round2_report.md](file:///f:/workspace/ecdlp-research/swarm_work/new-paradigms/round2_report.md) ｜ [audit_new_paradigms_r2.py](file:///f:/workspace/ecdlp-research/swarm_work/verifier-algebraic/audit_new_paradigms_r2.py) |
+| **Prime-field CM curves**:<br>• All $h(D_0)=1$ & smooth-conductor orders; arbitrary $|D_0|\le 2^{O(\sqrt n)}$ via $X_0(d_\omega)$<br>• Intermediate CM $|D_0|=L_p[1/2,\gamma]$ via **Zero-Denominator Model-A** $X_0(d_\omega)$ & multi-step $X_0(\ell_1)\times_S\cdots\times_S X_0(\ell_m)$ | • **$\sqrt 6 \approx 2.4495$**<br>• **$c(\gamma) < \sqrt{12}$** up to $\gamma_{\max,A}=0.6830$ ($m=1$) and **$\gamma_{\max}=\sqrt{12}-\sqrt 6 \approx 1.0146$** ($m=3$, RAM; $1.0075$ at $\rho=2.5$; $0.8660$ Newton 1-tape); strictly $<\sqrt 8$ for small $\gamma$ | Det. 1-tape (kernel-free $\mathbb F_p$ homogeneous Vélu + zero-den sheet projector $\Phi_*(s_1)$) | `lambda-general` R1/R3/R4: [report_direction5.md](file:///f:/workspace/ecdlp-research/swarm_work/lambda-general/report_direction5.md), [round3_report.md](file:///f:/workspace/ecdlp-research/swarm_work/lambda-general/round3_report.md), [round4_report.md](file:///f:/workspace/ecdlp-research/swarm_work/lambda-general/round4_report.md) ｜ [audit_lambda_general_r4.py](file:///f:/workspace/ecdlp-research/swarm_work/verifier-algebraic/audit_lambda_general_r4.py) |
+| **Subgroups of size $q^{1/\lambda}$** with $\gcd(M_{\mathrm{sub}},q-1)=1$ | **$\sqrt{8/\lambda}$** ($2.0$ at $\lambda=2$) | Det. 1-tape, $\log_2\mathrm{Space}=O(\sqrt n)$ | `gamma-w-windows` Astra audit: [astra_audit_8_11_report.md](file:///f:/workspace/ecdlp-research/swarm_work/gamma-w-windows/astra_audit_8_11_report.md) ｜ [verify_astra_8_11.py](file:///f:/workspace/ecdlp-research/swarm_work/verifier-analytic/verify_astra_8_11.py) |
+| **Typical random prime-field curve** (average-case log complexity vs worst-case) | Expected LV constant **$2.7035$** (median $2.6978$, via Lenstra–Pomerance + Dickman $\mathbb E[\theta]=0.62433$; worst-case & arithmetic mean remain full constant) | Zero-error Las Vegas (pre-Astra baseline; with Astra $\sqrt 8$, drops further by $\sqrt{8/12}$ factor!) | `new-paradigms` R3: [round3_report.md](file:///f:/workspace/ecdlp-research/swarm_work/new-paradigms/round3_report.md) ｜ [audit_new_paradigms_r3.py](file:///f:/workspace/ecdlp-research/swarm_work/verifier-algebraic/audit_new_paradigms_r3.py) |
+
+---
+
+## 2. Standalone Positive Algorithmic & Complexity-Theoretic Theorems
+
+1. **Continuous Real-PD Orthant Gaussian Integral FPT Algorithm** (`gamma-w-windows` R1 — [report_gamma_w.md](file:///f:/workspace/ecdlp-research/swarm_work/gamma-w-windows/report_gamma_w.md), [verify_gamma_w_windows.py](file:///f:/workspace/ecdlp-research/swarm_work/verifier-analytic/verify_gamma_w_windows.py)):
+   - Evaluates $\int_{\mathbb R_{\ge 0}^d} e^{-\pi(x-\mu)^T A(x-\mu)}\,dx$ ($A\succ 0$) in **$O(2^d \operatorname{poly}(d, M, \log\kappa))$** (completely eliminating $M^d$ and $(\log\kappa)^d$) via closed $2^d$-subset Plackett/Schläfli ODE + geometrically graded Chebyshev grids ($3.55\times 10^{-15}$ accuracy at $\kappa=4\times 10^7$).
+2. **Flat Real-PD Discrete Orthant FPT + Pure Positive Orthant $\mathbb Z_{\ge 0}^s \implies$ General ECDLP Equivalence Theorem** (`new-paradigms` R4 — [round4_report.md](file:///f:/workspace/ecdlp-research/swarm_work/new-paradigms/round4_report.md), [verify_new_paradigms_round4.py](file:///f:/workspace/ecdlp-research/swarm_work/verifier-analytic/verify_new_paradigms_round4.py)):
+   - Positive FPT ($2^{O(d)}\operatorname{poly}(d,M,\log\kappa)$) for flat real-PD ($Q=0$) discrete orthants via Leibniz–Schur + Midpoint Euler–Maclaurin + Plackett ODE (uniform-scale crossover $\gamma_w = 1/4$).
+   - **Equivalence Theorem**: Via conformal Möbius extrapolation with exact Lagrange barycentric weights at rounded nodes + $\Delta=1$ unimodularity, **any** $Q=0$ real-PD discrete lattice sum oracle on standard pure positive orthants $\mathbb Z_{\ge 0}^s$ running in $2^{O(s)}(\log L)^{\gamma' d}$ ($\gamma'<1$) breaks general prime-field ECDLP (to $L_p[1/2, \sqrt{12\gamma'}]$ on v1, or $\sqrt{8\gamma'}$ on Astra!), and $\gamma'=0$ FPT collapses ECDLP to $2^{O(\sqrt n)}$.
+3. **`W[1]`- / `#W[1]`-Hardness & ETH Tightness of Unoscillated Discrete Sphere Lattice Sums** (`gamma-w-windows` R4 — [round4_report.md](file:///f:/workspace/ecdlp-research/swarm_work/gamma-w-windows/round4_report.md), [verify_gamma_w_round4.py](file:///f:/workspace/ecdlp-research/swarm_work/verifier-analytic/verify_gamma_w_round4.py)):
+   - `k-Clique` reduces to $S(\tau I_{4k}, 0, P_G)$ ($Q=0, d\gg s$) via Jacobi four-squares + antipodal pair ($0\in K_0$), proving **`W[1]`- & `#W[1]`-hardness** and ETH $d^{\Theta(s)}$ tightness — separating discrete lattice Gaussian sums from ILP feasibility under $\mathrm{FPT}\ne\mathrm{W}[1]$.
+4. **2D Cubic-Phase Lattice Gaussian Sum NP-Hardness & Factoring Reduction** (`new-paradigms` R1 & `audit-loopholes` R3 — [report.md](file:///f:/workspace/ecdlp-research/swarm_work/new-paradigms/report.md), [round3_redteam_report.md](file:///f:/workspace/ecdlp-research/swarm_work/audit-loopholes/round3_redteam_report.md)):
+   - Reduces `QUADRATIC CONGRUENCE` (NP-complete) and integer factoring to $O(N^7)$ calls to 2D ($s=2$) cubic-phase lattice Gaussian sums (end-to-end verified with 478,800 pure oracle calls factoring $35=5\times 7$).
+5. **Single-Tape Outer Cost Compression & `gaussian.tex` Improvements** (`audit-loopholes` R1, `sub-exp-arith-circuit` R4, `beta-f-shells` R1, `new-paradigms` R1):
+   - Single-tape outer exponent $T_{\mathrm{outer}}=D_* K^\rho$ compressed from $\rho=5,6$ to **$\rho=2.5$** (lower bound $\rho_{\min}=2$); `gaussian.tex` $2^{Cs}$ cut from $C=11.170$ to **$8.0$ (det.) / $6.0$ (rand.)** + **Diagonal FWHT Collapse** ($2^{2s}\to 2^s$) + **Exact Linear-Phase $Q$-Separation Theorem** (Tate/Voronoi/$h=0$ doubling tables are 100% independent of target $Q$); Eisenstein $A_2$ shells ($2.25\times$ smaller tables).
+
+---
+
+## 3. Baseline Audits & Unconditional Fixes (`analysis_and_improvements.md`)
+
+7 concrete bugs/gaps identified and fixed across [analysis_and_improvements.md](file:///f:/workspace/ecdlp-research/analysis_and_improvements.md) and [verify_analysis.py](file:///f:/workspace/ecdlp-research/verify_analysis.py):
+1. **§2.3(3) Composite-$B$ Cyclotomic Obstruction**: $|H|\le O(M\log\log M)$ fails ($B=91, M=4 \Rightarrow |H|=36$; $B=455, M=6 \Rightarrow |H|=144$); unconditionally fixed via Frattini nilpotent lift $\log_2|H|\le 2M-1$.
+2. **§4.1 CM Sign Test Bug (C1/C2)**: Point test fails when $\operatorname{ord}(P)\mid 3v^2$ or $2v^2$; fixed in $O(1)$ without square roots via tangent derivative $u + v\,d\omega\equiv 0\pmod p$.
+3. **§4.2 Rank-4 Net Admissibility (C3)**: Crashes when $Q\in\{\pm\omega(P),\pm\omega^2(P)\}$ or $E[3]$; fixed by shift $Q'=Q+[k]P$.
+4. **§4.1 Small-Discriminant CM & Dimension Threshold (C4)**: $d_\omega=2$ needs shifted net; $|D|=O(\sqrt n)$ explodes dimension (tight threshold $|D|=o(\sqrt n)$ for direct Vélu, later superseded up to $|D_0|\le 2^{O(\sqrt n)}$ by our $X_0(d_\omega)$ projector).
+5. **§3 $K^{1/2}$-Space Algorithm**: Missing $p$-adic guard precision $u_{\mathrm{guard}}=\lfloor\log_p(N_{\lim}-1)\rfloor$, off-by-one when $L\mid K$, missing deterministic generator scan, and zero-margin $\rho=6$ outer cost (now superseded by Astra §9.4's $\log_2\mathrm{Space}=O(\sqrt n)$!).
+6. **§5 Twisted Frobenius Admissibility**: Added boundary fixes for $\pi_r(P')=\pm P'$ and $\pi_r(Q')=\pm Q'$.
+7. **§5 Char-2 Twist Degree (caught by `neon_cm_review.md` §7.1 & verified by `verifier-analytic`)**: $y^2+y=x^3+x \cong y^2+y=x^3$ over $\mathbb F_2$ requires extension degree **$8$** (not $\le 6$); fix by replacing $\le 6$ with $|\operatorname{Aut}(E_0)|\le 24$.
+
+---
+
+## 4. Tiered Obstruction Atlas (All Verified Across Rounds 1–4)
+
+- **Tier A (Architecture-Independent / Complexity-Theoretic)**:
+  - 2D cubic-phase lattice sum NP-hardness & factoring reduction;
+  - 4D-sphere unoscillated lattice sum `W[1]`- / `#W[1]`-hardness & ETH $d^{\Theta(s)}$ tightness;
+  - Shoup generic group $\Omega(2^{n/2})$; black-box scalar node query lower bound;
+  - Direct $\mathbb F_p$ character-sum Parseval + zero-mean Curve-Restricted Cauchy–Schwarz $\Omega(\sqrt M/(C_0\log p))$ (`audit-loopholes` R4 — [round4_cuspidal_report.md](file:///f:/workspace/ecdlp-research/swarm_work/audit-loopholes/round4_cuspidal_report.md)).
+- **Tier B (Sharp Within Specific Primitives — Note Which Astra Bypassed)**:
+  - *Bypassed by Astra's degree-2 trace section*: v1's Shioda height $\beta_N=1$ ($K=\Omega(Y^2)$), v1's $2g$-level $\beta_f=2$ shells, and v1's joint $N\cdot N_f\ge Y^{6-o(1)}$ catalecticant/butterfly-rank walls ([beta_N_obstruction_report.md](file:///f:/workspace/ecdlp-research/swarm_work/beta-n-interp/beta_N_obstruction_report.md), [round4_report.md (beta-n)](file:///f:/workspace/ecdlp-research/swarm_work/beta-n-interp/round4_report.md)).
+  - *Still intact post-Astra*:
+    - Cuspidal $\mathbb G_a$ ($y^2=x^3$) 4-wall obstruction incl. `#P`-hard Wick permanent ([round4_cuspidal_report.md](file:///f:/workspace/ecdlp-research/swarm_work/audit-loopholes/round4_cuspidal_report.md));
+    - Siegel $\mathrm{Sp}_4,\mathrm{Sp}_6$ shells ($3.5\times$–$375\times$ worse), genus-2 $\overline{\mathcal A}_2$ & prime-field cover index calculus ([report_siegel_higher_genus.md](file:///f:/workspace/ecdlp-research/swarm_work/siegel-higher-genus/report_siegel_higher_genus.md));
+    - EC-NFS 4 height/sieve walls, FMM/Williams, and table/phase conservation for $(E,P)$-preprocessing & batch ECDLP ([report_sub_exp_arith_circuit.md](file:///f:/workspace/ecdlp-research/swarm_work/sub-exp-arith-circuit/report_sub_exp_arith_circuit.md));
+    - Unconditional basis-invariant Rosati-Frobenius Krylov bound ($\lambda\ge 2$ for ordinary endomorphism embeddings) & $L_p[2/3]$ multi-curve deformation wall ([report_direction5.md](file:///f:/workspace/ecdlp-research/swarm_work/lambda-general/report_direction5.md));
+    - Char-$p$ horizontal curves in $\overline{\mathcal M}_{1,m+1}$ (Chow rigidity + BDELU $\gamma(C)\ge\lfloor(m+2)/12\rfloor+1$) & abelian-surface Translation–Bézout $h^0\ge \frac M2 - O(\sqrt M)$ ([round4_report.md (theta-tate)](file:///f:/workspace/ecdlp-research/swarm_work/theta-tate/round4_report.md));
+    - Entangled Gaussian extent $\xi_{\mathrm{Gauss}}=(\Omega(\log L))^d$ (Schur + Fischer), Wigner $L^1$-mana refutation, dyadic-wavelet Hafnian bound, Toeplitz–bidiagonal rank bound ([report_quantum_inspired_tn.md](file:///f:/workspace/ecdlp-research/swarm_work/quantum-inspired-tn/report_quantum_inspired_tn.md));
+    - 6 curved-contour / Lefschetz-thimble / residue / $\mathrm{Sp}_{2s}(\mathbb Z)$ / Zwegers attacks on $\Delta=1$ torus integral ([round4_report.md (gamma-w)](file:///f:/workspace/ecdlp-research/swarm_work/gamma-w-windows/round4_report.md));
+    - Projective-curve 4 theorems & $B\le 169$ shell sweeps + `B=25, h=2` gap resolution ([round4_report.md (beta-f)](file:///f:/workspace/ecdlp-research/swarm_work/beta-f-shells/round4_report.md)).
+- **Tier C (Genuine Open Frontiers)**:
+  - Fixed-axis ($d\le s$) real-PD pure positive orthant sum $\mathbb Z_{\ge 0}^s$ in $(\log L)^{o(d)}$ (equivalent to breaking general ECDLP via `new-paradigms` R4!);
+  - Conjectures `(G1)–(G3)` for $h\ll B$ modular-form shells (`beta-f-shells` R4);
+  - Post-Astra questions: reducing Astra's $2d$ intervals ($\gamma_w=1$) or $g$ shells ($\beta_f=1$) — see [03_POST_ASTRA_COLLABORATION_ROADMAP.md](file:///f:/workspace/ecdlp-research/archive/03_POST_ASTRA_COLLABORATION_ROADMAP.md).

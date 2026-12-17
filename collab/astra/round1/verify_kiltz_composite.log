@@ -1,0 +1,34 @@
+Running Independent Adversarial Audit Suite (Kiltz + Astra #005/#006 + Conic + Sub-2.0)...
+
+=== SUITE 1: Composite Pullback, Complex Theta, CRT, Bezout(3|r) & Derivative ===
+  [1A PASS] All 38 prime-power & composite planes (incl. r=9,25,27,49,75, gcd(x,r)>1) have primitive orthogonal rows.
+  [1B PASS] Complex odd-theta double sums match c and c^2 multiplicities & hit-vanishing to <1e-10 for non-coprime (5,5,25), (7,7,49), (9,3,27)!
+  [1C PASS] Verified 3|r counterexample for Bezout (3); content=c^4 & Bezout (3) passed (incl. 3 no-single-unit cases); Kronecker derivative recovery passed all 18 cases (max t=2 <= 138).
+
+=== SUITE 2: Kiltz Y-[a]T Torsion Lift (mod p^3) & Net Gamma_B in Char 2, 3, Odd ===
+  [2 PASS] char 2, r=5, M=25 (non-coprime!) (#E=20): Y-[a]T preserved [r]P=O & Q=[x]P mod p^3; Gamma_M=Gamma_r^c & p^3->p^2->p verified.
+  [2 PASS] char 3, r=5, M=25 (non-coprime!) (#E=20): Y-[a]T preserved [r]P=O & Q=[x]P mod p^3; Gamma_M=Gamma_r^c & p^3->p^2->p verified.
+  [2 PASS] char 101, r=9, M=27 (prime power & non-coprime!) (#E=99): Y-[a]T preserved [r]P=O & Q=[x]P mod p^3; Gamma_M=Gamma_r^c & p^3->p^2->p verified.
+
+=== SUITE 3: Adversarial Weil Pairing Audit (Non-Cyclic E[r], Mid-Loop T=O at r=185) ===
+  [3 PASS] Curve E/F_911 (#E=925, r=185=5*37, full E[5]): 7 members & 28 non-members 100% exact (max trial j=7); mid-loop T=O at prefix '101'=5 verified; overannihilator trap e_925(P,R)=1 confirmed!
+
+=== SUITE 4: Deterministic Conic (C): AP+Schoof vs GRH, Newton Lift, CM E^4 & E^8 ===
+  [4A PASS] AP+Schoof on y^2=x^3-x solved a^2+b^2=-1 mod M for all 156 odd composites M in [9..501] (max t=10; Heath-Brown O(log^2 M) vs GRH O(M log^2 M)!).
+  [4B PASS] Astra from_norm + Newton combine verified on all 14 adversarial moduli (incl. 5^5, 7^3, 3^2*5^3); leaves <= log_3(M).
+  [4C PASS] Small-D CM deterministic conic verified: E^4 for D!=7 mod 8 (3..163) & E^8 quaternionic J^T J=-I_4 + odd unimodular proof (r*e1 has odd norm r => Z^8, never E_8) for D=7,15,23!
+
+=== SUITE 5: Sub-2.0 Large-r j-Subfield (gcd(M1,M2)>1) & CM E^2 Single-Stage Collapse ===
+  [5A PASS] Large-r j-subfield E/F_101^2 (t_r=-17, M1=119, M2=85, shared odd prime=17):
+            Naive scalar [M2]P lost factor 17; phi_r projectors + generalized CRT recovered x=205 mod 595 and rejected fake Q_bad!
+            Verified sub-2.0 exponents c = 2*sqrt(theta(m', chi)):
+              q=r^2, chi=+1     : theta = 0.5000  =>  c = 1.4142  (< 2.0)
+              q=r^3, chi=+/-1   : theta = 0.6667  =>  c = 1.6330  (< 2.0)
+              q=r^6, chi=+1     : theta = 0.3333  =>  c = 1.1547  (< 2.0)
+              q=r^30, chi=+1    : theta = 0.2667  =>  c = 1.0328  (< 2.0)
+  [5B PASS] j=1728 (Z[i]) (l=13, x=4): single-stage E^2 sum vanishes on both Hermitian lines (|hit1|=1.33e-11, |hit2|=1.13e-11, |miss|=0.322)!
+  [5B PASS] j=0 (Z[omega], secp256k1 family) (l=7, x=3): single-stage E^2 sum vanishes on both Hermitian lines (|hit1|=2.23e-13, |hit2|=3.42e-13, |miss|=0.405)!
+  [5C PASS] Astra #017/#019 E^2 patch verified: 6 canonical-orientation curves (u=-a/f, lam=(1-a)/f), coset invariance, Gaussian Pic^0[2]=0, 6 Q_*=P order calls (g=1 ALWAYS), 18 direct & 5 self-split mixed-CRT G(Z,W) recoveries!
+  [5B PASS] GLV 2D splitting conservation confirmed: c_1D = c_2D = 2.000 (E^2 collapses nesting/dimension, not c=2.0).
+
+ALL 5 ADVERSARIAL AUDIT SUITES PASSED (EXIT CODE 0).

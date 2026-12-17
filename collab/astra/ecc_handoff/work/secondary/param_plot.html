@@ -1,0 +1,61 @@
+<figure class="paramPlot" id="paramFigure" hidden>
+<style>
+.paramPlot{margin:1.5em 0 2em;padding:16px;border:1px solid #ccdedb;border-radius:8px;background:#fbfdfc}
+.paramPlot h4{margin:0;color:var(--dark);font-weight:650}.paramPlot figcaption{font-size:13px;color:#385965;line-height:1.65;margin:4px 0 7px}
+.paramPlot svg{display:block;width:100%;height:auto;touch-action:pan-y}
+.paramPlot input{accent-color:#09685d;width:100%;margin:4px 0 8px;min-height:24px}
+.paramPlot .output{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px;line-height:1.65}
+.paramPlot output{font-variant-numeric:tabular-nums}
+.paramPlot button{border:1px solid #bdd4cf;border-radius:5px;color:#175552;padding:6px 10px;background:white;font-family:inherit;cursor:pointer}
+.paramPlot button[aria-pressed=true]{background:var(--brand);color:white}
+@media(max-width:600px){.paramPlot{padding:12px}.paramPlot .output{gap:6px;font-size:13px}.paramPlot svg{min-height:110px}}
+@media print{.paramPlot input,.paramPlot button{display:none}}
+</style>
+<h4>分组取整的振荡</h4>
+<figcaption>令 n = 2<sup>L</sup>。曲线只显示式 (R3) 的中间项乘 √L 的结果。实行 a = dg 后，这一项恒为零。</figcaption>
+<svg viewBox="0 0 760 227" role="img" aria-label="L 从 18 到 288，分组取整误差在零到二之间呈锯齿形。每当 L 等于两倍平方数时接近零，下一点又跃升至接近二。"></svg>
+<label class="output" for="takeL"><output id="picked" aria-live="polite"></output><span><button type="button" data-take="128">L = 128</button> <button type="button" data-take="129">L = 129</button></span></label>
+<input type="range" id="takeL" min="18" max="288" value="129" step="1" aria-label="调整抽象参数 L">
+</figure>
+<script>
+(()=>{
+const fig=document.getElementById("paramFigure"),svg=fig.querySelector("svg"),r=fig.querySelector("input"),o=fig.querySelector("output");
+const lo=Number(r.min),hi=Number(r.max),X=t=>33+(t-lo)*701/(hi-lo),Y=v=>188-83*v;
+function sqrtCeil(n){
+  let low=0n,high=n;
+  while(low+1n<high){let mid=(low+high)/2n;if(mid*mid<n)low=mid;else high=mid}
+  return high;
+}
+function sample(t){
+  let L=BigInt(t),n=1n<<L,a=sqrtCeil(n),d=sqrtCeil((2n*n+L-1n)/L),g=(a+d-1n)/d;
+  return {t,g:Number(g),v:2*Number(g*d-a)/Number(d)*Math.pow(2,t/2)/Number(a)};
+}
+let series=Array.from({length:hi-lo+1},(_,k)=>sample(k+lo));
+function element(name,attrib,content){
+  const el=document.createElementNS("http://www.w3.org/2000/svg",name);
+  for(const k in attrib)el.setAttribute(k,attrib[k]);
+  if(content!=null)el.textContent=content;svg.appendChild(el);return el;
+}
+for(let v of [0,1,2]){
+  element('line',{x1:X(lo),y1:Y(v),x2:X(hi),y2:Y(v),stroke:v?"#d5e1df":"#789491","stroke-width":1});
+  element('text',{x:12,y:Y(v)+5,fill:"#466065","font-size":15},v);
+}
+for(let t of [18,50,98,162,242,288])element('text',{x:X(t),y:212,"text-anchor":"middle",fill:"#466065","font-size":15},t);
+element('path',{d:series.map((s,i)=>(i?'L':'M')+X(s.t)+','+Y(s.v)).join(' '),fill:'none',stroke:'#087b68','stroke-width':2.2});
+let cross=element("line",{y1:17,y2:190,stroke:"#a45719","stroke-dasharray":"4 3","stroke-width":1.5}),sel=element("circle",{r:5.2,stroke:"white","stroke-width":1.5,fill:"#a45719"});
+function update(){
+ const {t,g,v}=series[Number(r.value)-lo];
+ sel.setAttribute("cx",X(t));sel.setAttribute("cy",Y(v));
+ cross.setAttribute("x1",X(t));cross.setAttribute("x2",X(t));
+ o.textContent="L = "+t+"　g = "+g+"　放大后的取整项 "+(v!==0&&v<0.00001?v.toExponential(3):v.toFixed(6));
+ for(const b of fig.querySelectorAll("button"))b.setAttribute("aria-pressed",String(Number(b.dataset.take)===t));
+}
+r.addEventListener("input",update);
+for(const b of fig.querySelectorAll("button"))b.addEventListener("click",()=>{r.value=b.dataset.take;update()});
+svg.addEventListener("click",evt=>{
+ let rect=svg.getBoundingClientRect(),x=(evt.clientX-rect.left)*760/rect.width;
+ r.value=Math.round(lo+(x-33)*(hi-lo)/701);update();
+});
+update();fig.hidden=false;
+})();
+</script>

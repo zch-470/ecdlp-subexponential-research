@@ -1,0 +1,213 @@
+### coupling/check_masks.py
+F32, #E=33, exponent=33, r=11, roots=1, rank=109, coupled masks rejected
+F27, #E=28, exponent=14, r=7, roots=1, rank=41, coupled masks rejected
+F17, #E=18, exponent=18, r=9, roots=1, rank=71, coupled masks rejected
+F19, #E=21, exponent=21, r=7, roots=1, rank=41, coupled masks rejected
+F29, #E=30, exponent=30, r=15, roots=1, rank=209, coupled masks rejected
+F31, #E=27, exponent=27, r=9, roots=3, rank=71, coupled masks rejected
+F41, #E=50, exponent=50, r=5, roots=5, rank=19, coupled masks rejected
+F37, #E=40, exponent=20, r=5, roots=1, rank=19, coupled masks rejected
+F101, #E=102, exponent=102, r=17, roots=1, rank=271, coupled masks rejected
+F113, #E=114, exponent=114, r=19, roots=1, rank=341, coupled masks rejected
+F64, M=3, delta=ones, samples=40, global rank=10, fiber rank=9, M*V_is_zero=True
+F64 ordinary, a6=7, #E=72, r=3, roots=3, rank=5
+F289, M=3, delta=(1,M), samples=27, global rank=10, fiber rank=9, M*V_is_zero=True
+F841, M=5, delta=(1,M), samples=35, global rank=26, fiber rank=25, M*V_is_zero=False
+F729, M=7, delta=ones, samples=200, global rank=50, fiber rank=49, M*V_is_zero=False
+PASS
+### jets/check_genus8.py
+charts 65536
+Segre_solutions 40320
+bounds 3200
+poles 458
+stages 16
+selector 254
+mixed 448
+frames 64
+univariate_crt 576
+D=7 9
+grid_calls 273689
+literal_grids 14
+PASS
+### jets/check_genus8_theta.py
+GF(1024) order=3 D=2 r=11 labels=162 first=2 leading=771 zero_probe=exact
+GF(256) order=5 D=1 r=17 labels=1250 first=4 leading=152 zero_probe=exact
+GF(729) order=7 D=3 r=13 labels=4802 first=6 leading=445 zero_probe=exact
+GF(4096) order=9 D=2 r=13 labels=13122 first=8 leading=876 zero_probe=exact
+GF(256) order=15 D=11 r=17 labels=101250 first=14 leading=11 zero_probe=exact
+PASS
+### jets/check_reciprocal.py
+weighted partition points 2400
+GF(1024), M=11, [b]=[2], geometric fiber=1, centered checks=605
+GF(729), M=7, [b]=[3], geometric fiber=1, centered checks=245
+GF(1849), M=11, [b]=[2], geometric fiber=4, centered checks=605
+### jets/check_twists.py
+prime_identities 25
+max_aux_prime 1019
+norms 9358
+even 4515
+twist_cases 9341
+odd 4752
+scalar 680
+twos 13161
+overlap 10845
+A 5259
+lambda+1 4895
+nonreduced 44
+actual_twists 89
+exc_scalar 44
+actual_exceptional 141
+exc_zero 48
+exc_cm 49
+exc_twos 66
+exc_gcd 19
+PASS
+### shell/check_probe_miller.py
+q=101 N=100 M=5 r=5 P4_offsets=[1, 2, 3, 4] {'P4': 180, 'P6': 126, 'P7': 416, 'P3+': 26, 'P3-': 0}
+q=32 N=33 M=11 r=11 P4_offsets=[] {'P6': 234, 'P7': 1881, 'P3+': 19, 'P3-': 0}
+q=128 N=150 M=5 r=5 P4_offsets=[1, 2, 3, 4] {'P4': 180, 'P6': 126, 'P7': 585, 'P3+': 13, 'P3-': 0}
+q=256 N=250 M=25 r=5 P4_offsets=[0] {'P4': 504, 'P6': 189, 'P7': 1170, 'P3+': 6, 'P3-': 20}
+q=1024 N=1089 M=121 r=11 P4_offsets=[0] {'P4': 504, 'P6': 468, 'P7': 3762, 'P3+': 38, 'P3-': 0}
+q=243 N=242 M=11 r=11 P4_offsets=[0] {'P4': 504, 'P6': 234, 'P7': 1672, 'P3+': 38, 'P3-': 0}
+q=243 N=242 M=121 r=11 P4_offsets=[0] {'P4': 504, 'P6': 468, 'P7': 3344, 'P3+': 38, 'P3-': 38}
+q=29 N=35 M=35 r=35 P4_offsets=[] {'P6': 999, 'P7': 896, 'P3+': 14, 'P3-': 0}
+q=211 N=210 M=35 r=35 P4_offsets=[] {'P6': 999, 'P7': 384, 'P3+': 6, 'P3-': 0}
+PASS {'P4': 2376, 'P6': 3843, 'P7': 14110, 'P3+': 198, 'P3-': 58}
+### shell/check_radial.py
+A=2 B=5 D=1 cusps/type=2 phases=4 rows=4 T=10 target_monomials=0 comparisons=0 jets_by_transport=0
+A=8 B=13 D=9 cusps/type=6 phases=12 rows=12 T=10 target_monomials=2 comparisons=6 jets_by_transport=6
+A=4 B=17 D=16 cusps/type=8 phases=16 rows=16 T=10 target_monomials=3 comparisons=12 jets_by_transport=12
+A=18 B=25 D=34 cusps/type=14 phases=100 rows=36 T=12 target_monomials=5 comparisons=30 jets_by_transport=25
+A=68 B=25 D=34 cusps/type=14 phases=100 rows=36 T=12 target_monomials=5 comparisons=30 jets_by_transport=25
+A=6 B=37 D=81 cusps/type=18 phases=36 rows=36 T=12 target_monomials=8 comparisons=72 jets_by_transport=72
+A=8 B=65 D=240 cusps/type=48 phases=912 rows=144 T=16 target_monomials=17 comparisons=375 jets_by_transport=204
+A=12 B=145 D=1232 cusps/type=112 phases=3920 rows=336 T=24 target_monomials=41 comparisons=2275 jets_by_transport=1148
+A=16 B=257 D=4096 cusps/type=128 phases=256 rows=256 T=24 target_monomials=63 comparisons=4032 jets_by_transport=4032
+A=18 B=325 D=6216 cusps/type=336 phases=22800 rows=1104 T=24 target_monomials=100 comparisons=16940 jets_by_transport=5820
+A=32 B=1025 D=62720 cusps/type=None phases=188000 rows=3680 T=32 target_monomials=314 comparisons=182500 jets_by_transport=60800
+Q: B=5 h=2 dim=3 min_H=2 multi_jet_rank=2 columns=3
+Q: B=5 h=6 dim=7 min_H=6 multi_jet_rank=4 columns=7
+Q: B=13 h=4 dim=29 min_H=27 multi_jet_rank=10 columns=84
+Q: B=17 h=3 dim=34 min_H=31 multi_jet_rank=None columns=None
+Q: B=17 h=4 dim=50 min_H=47 multi_jet_rank=15 columns=192
+Q: B=25 h=2 dim=27 min_H=20 multi_jet_rank=7 columns=105
+Q: B=25 h=3 dim=70 min_H=69 multi_jet_rank=None columns=None
+Q: B=25 h=4 dim=104 min_H=102 multi_jet_rank=27 columns=515
+PASS: finite examples only. No ECDLP implementation or complexity measurement.
+### factor/check_affine.py
+PASS {'char2_only_orbits': 364, 'data': 542, 'different_norms': 0, 'finite_field_orbit_sums': 191127, 'integer_zero_orbits': 20820, 'moving_slopes': 541, 'nonunit_delta': 2, 'nonzero_even_polynomials': 66}
+Out-of-range example M=11, signed hit = 12 = 2 (mod 5)
+### factor/check_composition.py
+PASS p=2, precision=1, m=3, r=5, M=25, x=2, ord(Q)=5, a6=7, grid hits=65/81
+PASS p=2, precision=1, m=5, r=7, M=49, x=2, ord(Q)=7, a6=33, grid hits=369/625
+PASS p=3, precision=1, m=7, r=5, M=25, x=3, ord(Q)=5, a6=20, grid hits=1105/2401
+PASS p=419, precision=1, m=7, r=15, M=45, x=5, ord(Q)=3, a6=0, grid hits=1105/2401
+PASS p=419, precision=1, m=5, r=21, M=63, x=6, ord(Q)=7, a6=0, grid hits=369/625
+PASS p=419, precision=3, m=7, r=15, M=45, x=5, ord(Q)=3, a6=0, grid hits=1105/2401
+PASS p=1399, precision=1, m=7, r=25, M=125, x=5, ord(Q)=5, a6=0, grid hits=1105/2401
+{'miller_max_trials': 8, 'weil_member': 27, 'weil_nonmember': 140, 'ward': 840, 'joint_labels': 875, 'zero_joint': 27, 'grid_points': 10935}
+### factor/check_conic.py
+PASS {'all_zero_stream': 125, 'composite_roots': 356, 'composite_successes': 115, 'counted_pairs': 2667125, 'gaussian_roots': 654, 'prime_power_tests': 722, 'seeded_random': 48, 'unit_fibers': 12882}
+### factor/check_interpolation.py
+PASS {'cleared_coordinates': 576, 'negative_terms': 32, 'diagonal_selections': 16, 'generic_branch_terms': 16, 'nonunit_rank_traces': 1080, 'orders': 2000}
+### factor/check_lifts.py
+PASS p=2, unramified degree=10, lift=p^3, M=25, r=5, m=3, complete recombination checked
+PASS p=3, unramified degree=6, lift=p^3, M=25, r=5, m=7, complete recombination checked
+{'unit_jacobian': 16, 'ward': 240, 'lifted_joint': 100}
+### transfer/check_lang.py
+q=  8 char=  2 #H= 14 exp= 14 r=  7 p|M=1 a=  1 {'cocycle': 2744, 'p-rel': 21, 'rho': 49, 'collision': 42, 'arc': 7, 'simple': 5, 'double': 12}
+q= 16 char=  2 #H=  9 exp=  3 r=  3 p|M=0 a=  0 {'cocycle': 729, 'p-rel': 12, 'rho': 9, 'collision': 27, 'double': 4, 'simple': 1}
+q=  9 char=  3 #H= 16 exp=  4 r=  4 p|M=0 a=  0 {'cocycle': 4096, 'p-rel': 20, 'rho': 16, 'collision': 48, 'arc': 4, 'simple': 3, 'double': 6}
+q=  9 char=  3 #H= 15 exp= 15 r=  5 p|M=1 a=  1 {'cocycle': 3375, 'p-rel': 20, 'rho': 25, 'collision': 45, 'arc': 5, 'simple': 3, 'double': 8}
+q= 27 char=  3 #H= 38 exp= 38 r= 38 p|M=0 a=  2 {'cocycle': 4332, 'p-rel': 76, 'rho': 1444, 'collision': 114, 'arc': 38, 'simple': 35, 'double': 73}
+q=  5 char=  5 #H=  6 exp=  6 r=  6 p|M=0 a=  0 {'cocycle': 216, 'p-rel': 12, 'rho': 36, 'collision': 18, 'arc': 6, 'simple': 3, 'double': 9}
+q=  7 char=  7 #H=  9 exp=  3 r=  3 p|M=0 a=  6 {'cocycle': 729, 'p-rel': 12, 'rho': 9, 'collision': 27, 'double': 4, 'simple': 1}
+q= 19 char= 19 #H= 18 exp=  6 r=  6 p|M=0 a=  2 {'cocycle': 5832, 'p-rel': 24, 'rho': 36, 'collision': 54, 'arc': 6, 'simple': 4, 'double': 9}
+q= 29 char= 29 #H= 35 exp= 35 r= 35 p|M=0 a= 24 {'cocycle': 3675, 'p-rel': 70, 'rho': 1225, 'collision': 105, 'arc': 35, 'simple': 32, 'double': 67}
+q= 47 char= 47 #H= 48 exp= 48 r= 48 p|M=0 a=  0 {'cocycle': 6912, 'p-rel': 96, 'rho': 2304, 'collision': 144, 'arc': 48, 'simple': 45, 'double': 93}
+q=101 char=101 #H=106 exp=106 r=106 p|M=0 a= 97 {'cocycle': 33708, 'p-rel': 212, 'rho': 11236, 'collision': 318, 'arc': 106, 'simple': 103, 'double': 209, 'fit': 3}
+q=191 char=191 #H=197 exp=197 r=197 p|M=0 a=186 {'cocycle': 116427, 'p-rel': 394, 'rho': 38809, 'collision': 591, 'arc': 197, 'simple': 194, 'double': 391, 'fit': 3}
+OK {'cocycle': 182775, 'p-rel': 969, 'rho': 55198, 'collision': 1533, 'arc': 452, 'simple': 429, 'double': 885, 'fit': 6}
+### transfer/check_probe.py
+q= 32 #E= 33 M= 11 r= 11 h=9 D=1   D tested=[1] {'hidden': 11, 'mixed': 1000, 'beta': 5832}
+q= 64 #E= 56 M=  7 r=  7 h=9 d=7   D tested=[] {'frequency': 7, 'mixed': 320, 'log': 26244}
+q= 27 #E= 38 M= 19 r= 19 h=4 D=1   D tested=[1] {'hidden': 19, 'mixed': 1230, 'beta': 1536}
+q=243 #E=242 M= 11 r= 11 h=4 d=11  D tested=[] {'frequency': 11, 'mixed': 960, 'log': 512}
+q=243 #E=242 M=121 r= 11 h=4 d=11  D tested=[] {'frequency': 121, 'mixed': 19520, 'log': 2048}
+q=243 #E=242 M=121 r= 11 h=4 D=11  D tested=[1, 11] {'hidden': 242, 'frequency': 121, 'mixed': 19560, 'beta': 2048, 'log': 2048}
+q= 19 #E= 18 M=  9 r=  3 h=4 D=1   D tested=[1, 3] {'hidden': 18, 'frequency': 9}
+q= 29 #E= 35 M= 35 r= 35 h=4 d=7   D tested=[] {'mixed': 2190}
+q= 29 #E= 35 M= 35 r=  7 h=4 d=7   D tested=[] {'mixed': 1460}
+q= 43 #E= 35 M= 35 r=  5 h=4 D=7   D tested=[1, 7] {'hidden': 70, 'mixed': 1080, 'beta': 128}
+q=101 #E=100 M=  5 r=  5 h=4 d=5   D tested=[1] {'hidden': 5, 'frequency': 5, 'mixed': 130, 'beta': 32, 'log': 32}
+q=101 #E=100 M= 25 r=  5 h=4 D=5   D tested=[1, 5] {'hidden': 50, 'frequency': 25, 'mixed': 790, 'beta': 512, 'log': 512}
+q=101 #E=100 M= 25 r= 25 h=4 d=25  D tested=[] {'frequency': 25, 'mixed': 2340, 'log': 1536}
+q=197 #E=196 M=  7 r=  7 h=4 D=1   D tested=[1] {'hidden': 7, 'frequency': 7, 'mixed': 340, 'beta': 1024, 'log': 1024}
+q=211 #E=210 M= 35 r= 35 h=4 d=35  D tested=[] {'frequency': 35, 'mixed': 3240, 'log': 384}
+OK {'hidden': 422, 'mixed': 54160, 'beta': 11112, 'frequency': 366, 'log': 34340} branches ['D=1', 'D=11', 'D=5', 'D=7', 'd=11', 'd=25', 'd=35', 'd=5', 'd=7']
+### transfer/check_subfield.py
+p= 2 q= 64 r= 8 m=2 chi=+1 N= 80 t= +1 ann=[8, 10] {'ok': 3591, 'absent': 2809}
+p= 2 q= 64 r= 8 m=2 chi=-1 N= 50 t= +1 ann=[50] {'ok': 1563, 'absent': 937}
+p= 2 q= 64 r= 4 m=3 chi=+1 N= 76 t= +1 ann=[4, 19] {'ok': 3773, 'absent': 2003}
+p= 2 q= 64 r= 4 m=3 chi=-1 N= 54 t= +1 ann=[6, 9] {'ok': 561, 'absent': 2355}
+p= 2 q= 64 r= 2 m=6 chi=+1 N= 56 t= -1 ann=[4, 2, 1, 7] {'ok': 1849, 'absent': 1287}
+p= 3 q= 81 r= 9 m=2 chi=+1 N= 84 t= +4 ann=[6, 14] {'ok': 2107, 'absent': 4949}
+p= 3 q= 81 r= 9 m=2 chi=-1 N= 80 t= +4 ann=[80] {'ok': 1155, 'absent': 5245}
+p= 3 q= 27 r= 3 m=3 chi=+1 N= 36 t= +1 ann=[3, 12] {'ok': 427, 'absent': 869}
+p= 3 q= 27 r= 3 m=3 chi=-1 N= 20 t= +1 ann=[5, 4] {'ok': 147, 'absent': 253}
+p= 5 q= 25 r= 5 m=2 chi=+1 N= 27 t= -3 ann=[9, 3] {'ok': 187, 'absent': 542}
+p= 5 q= 25 r= 5 m=2 chi=-1 N= 25 t= -3 ann=[25] {'ok': 521, 'absent': 104}
+p= 5 q=125 r= 5 m=3 chi=+1 N=108 t= -3 ann=[9, 12] {'ok': 3829, 'absent': 7835}
+p= 5 q=125 r= 5 m=3 chi=-1 N=144 t= -3 ann=[3, 48] {'ok': 3355, 'absent': 17381}
+p= 7 q= 49 r= 7 m=2 chi=+1 N= 55 t= +3 ann=[5, 11] {'ok': 2331, 'absent': 694}
+p=11 q=121 r=11 m=2 chi=+1 N=140 t= -2 ann=[14, 10] {'ok': 6321, 'absent': 13279}
+p=19 q=361 r=19 m=2 chi=+1 N=399 t= -1 ann=[21, 19] {'ok': 103243, 'absent': 55958}
+OK {'ok': 134960, 'absent': 116500}
+### kiltz/check_blocks.py
+{'inputs': 11948, 'binary': 8358, 'nontrivial_gcd': 8449, 'repeated': 5754, 'period_identities': 14, 'quaternion': 14140}
+PASS
+### kiltz/check_cm.py
+{'all': 10862, 'quaternion': 10229, 'two_coordinate': 1245, 'needs_four': 2049, 'iterated': 1933, 'overlap': 1933}
+PASS
+### kiltz/check_composite.py
+{'direct': 2152, 'four_square': 2500, 'lifts': 78, 'square': 10, 'split': 399, 'crt': 377, 'first_zero': 165, 'no_single_unit': 28, 'recovered': 165, 'literal_grid': 9}
+PASS
+### kiltz/check_norm.py
+{'unit': 1023, 'represented': 1179, 'one_coordinate': 4, 'lift': 42, 'split': 169, 'trace': 6793}
+PASS
+### surface/check_live.py
+p,T,s,r,M,x = 73 0 3 5 5 1 {'joint': 90, 'zeros': 17, 'grid': 81}
+p,T,s,r,M,x = 73 0 3 5 5 2 {'joint': 90, 'zeros': 17, 'grid': 81}
+p,T,s,r,M,x = 73 0 3 5 5 4 {'joint': 90, 'zeros': 17, 'grid': 81}
+p,T,s,r,M,x = 151 -1 5 7 7 1 {'joint': 350, 'zeros': 49, 'grid': 625}
+p,T,s,r,M,x = 151 -1 5 7 7 2 {'joint': 350, 'zeros': 49, 'grid': 625}
+p,T,s,r,M,x = 151 -1 5 7 7 6 {'joint': 350, 'zeros': 49, 'grid': 625}
+p,T,s,r,M,x = 409 0 3 5 25 1 {'joint': 450, 'zeros': 17, 'grid': 81}
+p,T,s,r,M,x = 409 0 3 5 25 2 {'joint': 450, 'zeros': 17, 'grid': 81}
+p,T,s,r,M,x = 409 0 3 5 25 4 {'joint': 450, 'zeros': 17, 'grid': 81}
+p,T,s,r,M,x = 409 0 3 25 25 1 {'joint': 450, 'zeros': 17, 'grid': 81}
+p,T,s,r,M,x = 409 0 3 25 25 2 {'joint': 450, 'zeros': 17, 'grid': 81}
+p,T,s,r,M,x = 409 0 3 25 25 5 {'joint': 450, 'zeros': 17, 'grid': 81}
+p,T,s,r,M,x = 409 0 3 25 25 24 {'joint': 450, 'zeros': 17, 'grid': 81}
+p,T,s,r,M,x = 1171 -1 5 7 49 1 {'joint': 2450, 'zeros': 49, 'grid': 625}
+p,T,s,r,M,x = 1171 -1 5 7 49 2 {'joint': 2450, 'zeros': 49, 'grid': 625}
+p,T,s,r,M,x = 1171 -1 5 7 49 6 {'joint': 2450, 'zeros': 49, 'grid': 625}
+p,T,s,r,M,x = 1171 -1 5 49 49 1 {'joint': 2450, 'zeros': 49, 'grid': 625}
+p,T,s,r,M,x = 1171 -1 5 49 49 2 {'joint': 2450, 'zeros': 49, 'grid': 625}
+p,T,s,r,M,x = 1171 -1 5 49 49 7 {'joint': 2450, 'zeros': 49, 'grid': 625}
+p,T,s,r,M,x = 1171 -1 5 49 49 48 {'joint': 2450, 'zeros': 49, 'grid': 625}
+p,T,s,r,M,x = 449 0 7 5 5 1 {'joint': 490, 'zeros': 97, 'grid': 2401}
+p,T,s,r,M,x = 449 0 7 5 5 2 {'joint': 490, 'zeros': 97, 'grid': 2401}
+p,T,s,r,M,x = 449 0 7 5 5 4 {'joint': 490, 'zeros': 97, 'grid': 2401}
+p,T,s,r,M,x = 991 -1 5 13 13 1 {'joint': 650, 'zeros': 49, 'grid': 625}
+p,T,s,r,M,x = 991 -1 5 13 13 2 {'joint': 650, 'zeros': 49, 'grid': 625}
+p,T,s,r,M,x = 991 -1 5 13 13 3 {'joint': 650, 'zeros': 49, 'grid': 625}
+p,T,s,r,M,x = 991 -1 5 13 13 12 {'joint': 650, 'zeros': 49, 'grid': 625}
+PASS {'joint': 25690, 'zeros': 1147, 'grid': 16763}
+### surface/check_surface.py
+split 25 2 5 [((-4, -2), (2, 1)), ((-2, 1), (-4, 2))]
+split 25 9 5 [((-4, 2), (-1, -2)), ((-2, -1), (-2, 4))]
+split 25 12 5 [((-4, 2), (2, -1)), ((-2, -1), (-4, -2))]
+{'axis': 34, 'order': 34, 'linear': 490, 'split': 254, 'gamma': 134}
+PASS
+PASS: 21 finite verification programs. No end-to-end solver tested.

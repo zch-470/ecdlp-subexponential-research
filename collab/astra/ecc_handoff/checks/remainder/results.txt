@@ -1,0 +1,35 @@
+
+check_budget.py
+parameter identities: 20000, oscillation tests: 18, rounded coefficients: 6
+Gamma_8, Gamma_12, sqrt(2)*Gamma_8: 25.011967387881832 13.005983693940916 35.37226350157604
+one base / two bases: 52.15361924162119 52.132654403981384
+alternating matrix checks: 7195 odd lengths: 4106
+negative-binomial bounds: 45 completion-of-square identities: 4000
+
+check_directions.py
+closest point checks: 17496 longest test path: 4
+
+check_e8.py
+classes 15 residues 390625 H 8 theta totals [1, 480, 61920, 1050240, 7926240, 37500480, 135480960, 395301120, 1014559200]
+p 2 [1, 0, 0, 0, 1, 0, 0, 0, 0]
+p 3 [1, 2, 2, 2, 1, 0, 0, 0, 0]
+p 5 None
+p 7 [1, 0, 6, 4, 2, 0, 0, 0, 0]
+p 11 [1, 9, 6, 8, 4, 0, 0, 0, 0]
+p 13 [1, 2, 4, 11, 12, 0, 0, 0, 0]
+p 17 [1, 5, 8, 13, 15, 0, 0, 0, 0]
+p 19 [1, 8, 12, 13, 16, 0, 0, 0, 0]
+p 23 [1, 9, 21, 1, 12, 0, 0, 0, 0]
+p 29 [1, 7, 1, 14, 7, 0, 0, 0, 0]
+p 31 [1, 15, 11, 10, 5, 0, 0, 0, 0]
+
+check_bivariate.py
+bivariate polynomial tests passed 48
+distinct prime points per test 20 165
+
+check_timing_gaussian.py
+2D exact phases: 1296
+1D direct vs packed max error: 1.7272337e-76
+1D separate vs packed max error: 3.3039845e-76
+
+All five fixed checks passed.

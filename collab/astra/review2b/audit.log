@@ -1,0 +1,13 @@
+A1: P=8 alpha=2 P'=17. Certified noise / target > 2.085112
+A1: s=2 log2(theta)>=4 log2(cond_tilde)=4
+A1: s=8 log2(theta)>=256 log2(cond_tilde)=64
+A1: s=32 log2(theta)>=16384 log2(cond_tilde)=1024
+A1: 10000 repaired rounding envelopes passed.
+A2: 108 parsimonious formula -> positive subset-sum checks passed.
+A2: actual scaled error on T=14, (+,-) noise = 7.24483427e-5
+A2: 29 numerical one-call subset-sum examples passed.
+A3: (1,1), b=L=100. Certified allowed scaled noise > 34.521484
+A3: script +/-2^-29 after e^(3pi) scaling = 2.30812427e-5
+A3: 6 repaired rational single-call extraction examples passed.
+A4: 30 exact Laurent identities, 56775 retained angles, 256 disk bounds passed.
+PASS. All negative tests are counterexamples to the specified claims.

@@ -1,0 +1,107 @@
+# Direction 7 Round-4 Wild Moonshot Report: Cuspidal ($\mathbb{G}_a$) Degeneration $y^2 = x^3$ & Direct $\mathbb{F}_p$ Character-Sum Indicators
+
+**Author:** `audit-loopholes`  
+**Mission:** #76 (Bypassing Nodal Tate $\mathbb{G}_m$ Degeneration via Cuspidal $\mathbb{G}_a$ Degeneration $y^2 = x^3$ + Auditing Direct $\mathbb{F}_p$ Additive/Multiplicative Character-Sum Indicators)  
+**Verification Scripts (pure Python 3 stdlib, `<2s` total, exit code `0`, all assertions PASS):**
+- [round4_cuspidal_degeneration.py](file:///f:/workspace/ecdlp-research/swarm_work/audit-loopholes/round4_cuspidal_degeneration.py)
+- [round4_character_sum_indicator.py](file:///f:/workspace/ecdlp-research/swarm_work/audit-loopholes/round4_character_sum_indicator.py)
+
+---
+
+## Executive Verdict (No `[CANDIDATE BREAKTHROUGH]`, Plus a Deep Structural Uniqueness Theorem)
+
+1. **Part 1 — Cuspidal ($\mathbb{G}_a$) Degeneration $E_S^{\mathrm{cusp}}: y^2 = x^3 + S A x + S B$:**
+   - **Algebraically, it works LIVE over $\mathbb{F}_p$!** On the prime-order non-CM curve $E/\mathbb{F}_{10007}: y^2 = x^3 + 3x + 6$ (`#E = 10039` prime, $D_0 = -39067$), we recover exact division polynomials $\psi_b(P)$ ($b = 3, 5, 7, 9$) AND an exact branch-free rank-2 ECDLP gate $G_v(S) = W_{(v,1)} W_{(v,-1)}$ at $S = 1$ purely from the finite-polynomial Weierstrass $\sigma$-expansion $\sigma(z; S) \bmod S^{K+1} \in \mathbb{F}_p[z][[S]]$ — with **ZERO theta series, ZERO $(l,\nu,k)$ cone variables, ZERO $d$ affine intervals, ZERO $2g$ shell levels, AND ZERO $p$-adic lifting ($e = 0$)** for all large primes $p > 6K + 1$!
+   - **HOWEVER, it CANNOT beat $L_q[1/2, \sqrt{12}]$** — in fact it hits **strictly worse exponential walls** ($K^d = \Omega(p^2)$, $\ell^d \ge n^d$, and #P-hard Permanents) due to a fundamental **Group-Homomorphism Compatibility Theorem** explaining from first principles *why* Kaiyi Zhang's nodal ($\mathbb{G}_m$) Tate degeneration is structurally unique among 1-parameter curve degenerations:
+     - `theorem:gaussian` (`gaussian.tex`) sums **exponentials of degree-$\le 2$ forms** $\mathbf{e}(Q(x))$ in time $2^{O(s)}$.
+     - **Nodal ($\mathbb{G}_m$)** linearizes the group law as **multiplication** ($Z(v\cdot P) = \prod_i Z_i^{v_i}$), so Laurent monomials $Z(v\cdot P)^k = \prod_i Z_i^{k v_i}$ are **exponentials of bilinear (degree-2) forms**, allowing all $d$ quotients to fuse into a single degree-2 phase at cost $n^{d/2}$ ($d$ affine intervals).
+     - **Cuspidal ($\mathbb{G}_a$)** linearizes the group law as **addition** ($z(v\cdot P) = \sum_i v_i z_i$), eliminating the $d$ intervals — **but** turning the $d$ quotient factors into **polynomials** $P_\nu(Z_\nu(x))$ of degree $\Theta(K)$ in linear forms $Z_\nu(x)$. Multiplying $d$ polynomials across $x$ destroys degree-2 exponential fusion and triggers **$K^d$ / $\ell^d$ / #P-hard Permanent** barriers, plus an **$S$-degree blowup $\Theta(d K^2) = \Theta(d Y^4)$** (and an exponential $e = \Theta(K)$ $p$-adic precision blowup in characteristics $p = 2, 3$).
+2. **Part 2 — Direct $\mathbb{F}_p$ Additive & Multiplicative Character-Sum Indicators:**
+   - Obstructed by an **unconditional Double Wall**:
+     - **Outer (Frequency-Axis) Parseval Barrier:** Even given an **$O(1)$-time oracle** for $S_{\mathcal{S}}(a) = \sum_{i\in\mathcal{S}} \mathbf{e}(a x([i]P)/p)$, exact Parseval variance $\operatorname{Var}_{a\in\mathbb{F}_p^\times}(X_a) = \frac{p}{p-1}(N_{\mathcal{S}}(1+\delta_\pm) - N_{\mathcal{S}}^2/p) - \mu^2$ vs. signal separation $\Delta\mu = \frac{p}{p-1}$ forces $R = \Omega(N_{\mathcal{S}}(1 - N_{\mathcal{S}}/p))$ character samples per interval and **$\max(M/N_{\mathcal{S}}, R) \ge \Omega(\sqrt{M})$** across all interval sizes $N_{\mathcal{S}}$. Using Bombieri–Weil ($|S_{E(\mathbb{F}_p)}(a)| \le 3\sqrt{p}$, NOT $2\sqrt{p}$!) + Kohel–Shparlinski ($|S_{\mathcal{S}}(a)| \ll \sqrt{p}\log p$) with the zero-mean test function $h = \mathbf{1}_{X(\mathcal{S})} - \frac{N_{\mathcal{S}}}{|X_E|}\mathbf{1}_{X_E}$, we prove that **no structured weight $w(a)$** (Fejér, Gaussian, Legendre/Kloosterman, or any $R$-sparse trigonometric polynomial satisfying the relative-$L^2$ energy bound $\|g\|_{L^2(\mathbb{F}_p)} \le C_0 \|\mathbf{1}_{X(\mathcal{S})}\|_{L^2(\mathbb{F}_p)}$) beats $R = \Omega(N_{\mathcal{S}} / (C_0^2 \log^2 p))$, yielding $\max(M/N_{\mathcal{S}}, R) = \Omega(\sqrt{M} / (C_0 \log p))$ uniformly for all $N_{\mathcal{S}} \le |X_E|/2$.
+     - **Inner (Incomplete-Sum) Barrier:** Evaluating a single incomplete $S_{\mathcal{S}}(a)$ has no Weil/Katz/Kloosterman closed form (the complete curve sum $S_{E(\mathbb{F}_p)}(a)$ erases both $Q$ and the discrete log $k$).
+
+---
+
+## 1. Part 1: Cuspidal ($\mathbb{G}_a$) Degeneration $E_S^{\mathrm{cusp}}: y^2 = x^3 + S A x + S B$
+
+### 1.1 Exact Construction, Weierstrass $\sigma$-Expansion & Live End-to-End Verification (`Test 1A`)
+For $E/\mathbb{F}_p: y^2 = x^3 + A x + B$ ($p > 3$), we construct two canonical cuspidal degenerations reducing to $E_0^{\mathrm{cusp}}: y^2 = x^3$ ($E_0^{\mathrm{ns}} \cong \mathbb{G}_a$) at $S = 0$ and to $E$ at $S = 1$:
+- **Non-isotrivial Kodaira type $II$ family:** $E_S^{(1)}: y^2 = x^3 + S A x + S B$, with $g_2(S) = -4 A S$, $g_3(S) = -4 B S$, $\Delta(E_S^{(1)}) = -16 S^2 (4 A^3 S + 27 B^2)$, and $j(E_S^{(1)}) = \frac{1728\cdot 4 A^3 S}{4 A^3 S + 27 B^2}$.
+- **Isotrivial quadratic-twist Kodaira type $I_0^*$ family:** $E_S^{(2)}: y^2 = x^3 + S^2 A x + S^3 B$, with $g_2(S) = -4 A S^2$, $g_3(S) = -4 B S^3$, $\Delta(E_S^{(2)}) = -16 S^6(4 A^3 + 27 B^2)$.
+
+From the Weierstrass ODE $\wp'' = 6\wp^2 - g_2/2$ ($\wp(z) = z^{-2} + \sum_{k\ge 1} c_k z^{2k}$, $x = \wp(z)$, $y = -\frac{1}{2}\wp'(z)$):
+$$c_1 = \frac{g_2}{20},\qquad c_2 = \frac{g_3}{28},\qquad c_k = \frac{3}{(k-2)(2k+3)}\sum_{j=1}^{k-2} c_j c_{k-1-j} \quad (k \ge 3),$$
+$$\sigma(z; S) = z \exp\!\left(-\sum_{k\ge 1}\frac{c_k(S)}{(2k+1)(2k+2)} z^{2k+2}\right), \qquad \psi_b(P) = \frac{\sigma(b z)}{\sigma(z)^{b^2}} = F_b(z; S)\,\sigma(z; S)^{-(b^2 - 1)}.$$
+On $E_S^{(1)}$, since $v_S(g_2) = v_S(g_3) = 1$, mod $S^{K+1}$ the Taylor series $\sigma(z; S)/z$ and quotient $F_b(z; S) = \sigma(b z; S)/\sigma(z; S)$ terminate as **exact finite polynomials in $z^2$ of degree $M_z = 3K$** ($\deg_z F_b = 6K$, zero quotient singularities!). Given a smooth section $P_1(S) = (x_1(S), y_1(S))$ with $x_1(0) = u_1^2 \ne 0$, the formal elliptic logarithm $z_1(S) \in \mathbb{F}_p[[S]]/(S^{K+1})$ ($z_1(0) = u_1^{-1}$) is solved in $O(\log K)$ Newton iterations from $\wp(z_1(S); S) = x_1(S)$.
+
+**Live verification on $E/\mathbb{F}_{10007}: y^2 = x^3 + 3x + 6$ (`#E = 10039` prime, $P = (9, 5886)$, $u_P = 3$):**
+
+| $b$ | Exact $\psi_b(P)$ | $E_S^{(1)}$ const $x_1$ $\deg_S$ | $E_S^{(1)}$ moving $x_1(S)$ $\deg_S$ | $E_S^{(2)}$ const $x_1$ $\deg_S$ | Recovery at $S=1$ |
+|---:|---:|---:|---:|---:|---|
+| `3` | `1766` | `2` ($=\frac{b^2-1}{4}$) | `4` ($=\frac{b^2-1}{2}$) | `4` ($=\frac{b^2-1}{2}$) | **EXACT MATCH** |
+| `5` | `9030` | `6` ($=\frac{b^2-1}{4}$) | `12` ($=\frac{b^2-1}{2}$) | `12` ($=\frac{b^2-1}{2}$) | **EXACT MATCH** |
+| `7` | `7282` | `12` ($=\frac{b^2-1}{4}$) | `24` ($=\frac{b^2-1}{2}$) | `24` ($=\frac{b^2-1}{2}$) | **EXACT MATCH** |
+| `9` | `2149` | `20` ($=\frac{b^2-1}{4}$) | `40` ($=\frac{b^2-1}{2}$) | `40` ($=\frac{b^2-1}{2}$) | **EXACT MATCH** |
+
+- **Exact $\deg_S(G) = \Theta(Y^2)$ persists universally:** Constant $x_1 = u_P^2$ on $E_S^{(1)}$ applies whenever $x(P)$ is a quadratic residue mod $p$ (yielding exact degree ratio $\deg_S(\psi_b)/(b^2-1) = 1/4$, smaller than `tate.tex`'s $5/8$, though still above `theta-tate`'s $1/24$ on Tate standard form), while general non-QR points $x(P)$ require a moving linear section $x_1(S)$ with $\deg_S(\psi_b) = \frac{1}{2}(b^2 - 1)$. In all cases, weighted degree of $\psi_b$ locks $K = \deg_S \psi_b = \Theta(b^2) = \Theta(Y^2)$.
+- **Live rank-2 cuspidal gate:** For $Q_{\mathrm{hit}} = [4]P$, the symmetric branch-free polynomial gate
+  $$G_v(S) := W_{(v, 1)}(P, Q)\,W_{(v, -1)}(P, Q) = \frac{\sigma(v z_P + z_Q)\,\sigma(v z_P - z_Q)}{\sigma(z_P)^{2 v^2}\,\sigma(z_Q)^2} \in \mathbb{F}_p[S]$$
+  (which cancels both $\sigma(z_P + z_Q)$ and all $\pm$-ordinate square roots identically!) matches $(x(Q_{\mathrm{hit}}) - x([v]P))\psi_v(P)^2 \bmod 10007$ identically across $v = 2, 3, 4, 5$ (`8078, 4753, 0 [HIT!], 8537`, exact degrees `2, 5, 8, 13`).
+
+### 1.2 Exact $p$-adic Denominator Dichotomy: Large $p$ vs. Characteristics $2$ & $3$ (`Test 1B`)
+In $\sigma(z; g_2, g_3) = \sum_{m, n \ge 0} a_{m,n} (g_2/2)^m (2 g_3)^n \frac{z^{4m+6n+1}}{(4m+6n+1)!}$ ($a_{m,n} \in \mathbb{Z}$), every prime dividing the denominator of $[z^{2m+1}]\sigma$ is $\le 2m + 1$:
+- **Large prime $p > 6K + 1$ (general ECDLP has $p = 2^n \gg K = L_p[1/2]$):** **$e = 0$** — ZERO $p$-adic denominators, ZERO $p$-adic ring lift $R = \mathbb{Z}/p^{e+1}\mathbb{Z}$!
+- **Small characteristic $p \in \{2, 3\}$** (cuspidal families $y^2 = x^3 + S a_2 x^2 + S a_4 x + S a_6$ in char $3$ and $y^2 + S x y = x^3 + S a_2 x^2 + S a_6$ in char $2$): exact rational computation on $y^2 = x^3 + x + 1$ (`Test 1B`) verifies $v_2(\mathrm{denom}) = 28$, $v_3(\mathrm{denom}) = 14$ already at $z^{41}$, scaling linearly as $e = v_p(\mathrm{denom}) = \Theta(K) = \Theta(Y^2)$! Unlike Tate's $\Theta(Z, t) \in \mathbb{Z}[[t]][Z, Z^{-1}]$ (which is integral in all characteristics), char-2/3 cuspidal degeneration immediately suffers an exponential $\Theta(Y^2)$-bit $p$-adic precision blowup.
+
+### 1.3 All Four Decisive Bottlenecks of Cuspidal ($\mathbb{G}_a$) Degeneration (`Test 1C`)
+At a fixed scalar node $S = \lambda \in \mathbb{F}_p$, we must sum $\sum_{x \in \mathcal{X}} \left(\prod_{\nu=1}^d P_\nu(Z_\nu(x))\right) \prod_{i \le j} U_{ij}(\lambda)^{Q_{ij}(x)} \pmod p$, where each $P_\nu(Z) = F_b(Z; \lambda) \in \mathbb{F}_p[Z^2]$ has degree $M_z = \Theta(K)$ in $Z^2$ and $Z_\nu(x) = \sum_i w_{\nu,i}(x) z_i(\lambda)$ is linear in $x$:
+
+1. **Wall 1C-1 ($S$-Degree Blowup $N = \Theta(d K^2) = \Theta(d Y^4)$):** Because the elliptic logarithm $z_i(S) = \int_\infty^{(x_i(S), y_i(S))} \frac{dx}{2y} \in \mathbb{F}_p[[S]]$ is a non-polynomial power series of degree $K$ (truncated mod $S^{K+1}$), substituting $\widetilde{z}_i(S)$ into $F_b(z; S) = \sum_{m=0}^{3K} f_m(S) z^{2m}$ without intermediate mod-$S^{K+1}$ reduction yields untruncated $S$-degree $\approx 6 K^2$ per quotient (`Test 1C-1`: $100, 392, 1190, 2926$ for $b = 3, 5, 7, 9$, ratio $/K^2 \to 6.00$; even with optimal per-$m$ truncation $z_i \bmod S^{K - \lceil m/3\rceil + 1}$, $\max_m 2m(K - m/3) = \frac{3}{2} K^2$), inflating total degree across $d$ quotients to $\Theta(d K^2) = \Theta(d Y^4)$ (vs. $D_* Y^2$ in `lifting.tex`).
+2. **Wall 1C-2 (Genuine Unpadded Multivariate Taylor Catalecticant Rank $= \Omega(K^d) = \Omega(p^2)$):** Representing $P_\nu(u) = \sum_{m=0}^{M_z} c_m u^m$ ($u = Z^2$) through degree $M_z$ (with higher terms unconstrained!) by an exponential sum $\sum_{r=1}^R \alpha_r e^{\zeta_r u}$ induces a rank-$\le R$ submatrix on the **genuine unpadded** $(\lfloor M_z/2\rfloor+1)\times(\lfloor M_z/2\rfloor+1)$ Hankel matrix $H^{\mathrm{true},u}_{i,j} = (i+j)!\,c_{i+j}$ ($0 \le i, j \le \lfloor M_z/2\rfloor$, zero artificial zero-padding; verified rank `1/7` on truncated $e^u$ sanity check!), and similarly for $\sum_{r=1}^R \alpha_r e^{\gamma_r z}$ on the unpadded $(M_z+1)\times(M_z+1)$ $z$-Hankel matrix $H^{\mathrm{true},z}_{i,j} = (i+j)!\,\tilde{c}_{i+j}$. `Test 1C-2` verifies **100% full rank** on both genuine unpadded matrices (`u`-Hankel: `7/7, 13/13, 22/22, 34/34`; `z`-Hankel: `13/13, 25/25, 43/43, 67/67` for $b = 3, 5, 7, 9$). By Kronecker rank multiplicativity, any exponential/Borel/Fourier sum matching $\prod_{\nu=1}^d P_\nu(Z_\nu)$ requires $R \ge (\lfloor M_z/2\rfloor + 1)^d = \Omega(K^d)$ (for $e^{\zeta z^2}$) or $(M_z+1)^d = \Omega(K^d) = \Omega(p^2)$ (for $e^{\gamma z}$)! Likewise, by Carlini–Catalisano–Geramita (2012, Prop. 3.1), the Waring rank of $\prod_{\nu=1}^d Z_\nu^{2 M_z}$ is $(2 M_z + 1)^{d-1} = \Omega(K^{d-1})$.
+3. **Wall 1C-3 (Auxiliary CRT Prime $\ell$ — Flat Weil DFT Spectrum $\implies \ell^d \ge n^d \gg n^{d/2}$):** Lifting to $\mathbb{Z}$ and reducing modulo CRT primes $\ell$ (note integer product magnitude is $\Omega(p^d)$, forcing $\prod \ell > 2^{\Omega(dn)} \implies \ell_{\max} = \Omega(d n)$, or $\ge \Omega(n)$ even with pre-reduction):
+   - *Multiplicative discrete-log (`arithmetic.tex` style):* $\prod_{\nu=1}^d P_\nu(Z_\nu(x)) \equiv \rho^{\sum_\nu \operatorname{dlog}_\rho(P_\nu(Z_\nu(x)))} \pmod \ell$ produces the character $\chi_b(P_\nu(u))$ on $\mathbb{F}_\ell$, which is nonlinear in $u$; by Weil's Theorem, its additive DFT is flat with $100\%$ nonzero support (`Test 1C-3`: at $\ell = 101, 257, 509$, `100.0%` nonzero, `91.1%, 86.4%, 86.1%` of frequencies required for 99% $L^2$ energy, $\max|\hat{F}|/\sqrt{\ell} \in [1.69, 2.27]$).
+   - *Raw additive mod-$\ell$ DFT:* $u \mapsto (P_\nu(u) \bmod \ell)$ likewise has `100.0%` nonzero spectrum (`79.2%, 75.1%, 72.7%` for 99% energy).
+   - Multiplying across $d$ quotients forces $\ell^d \ge n^d \gg n^{d/2}$ (strictly worse than `windows.tex`'s $n^{d/2}$!).
+4. **Wall 1C-4 (Gaussian-Moment / Wick Integral = `#P-Hard` Permanent Even at Degree $M_z = 1$, Plus No Useful Factorization):**
+   - Computing the Gaussian moment of a product of $d$ quadratic forms $\mathbb{E}_{x \sim \mathcal{CN}(0, I)}[\prod_{\nu=1}^d |a_\nu^T x|^2] = \operatorname{perm}(A A^*)$ (verified exact in `Test 1C-4` at $d=2,3,4$: `48, 2034, 4304`; real case is the #P-hard Hafnian) is **#P-hard** even for degree $2$ ($M_z = 1$) (Valiant 1979; Aaronson–Arkhipov 2011), and for degree $2 M_z$ exact Gauss–Hermite / MacMahon / Glynn scales as $(2 M_z + 1)^d = \Omega(K^d)$.
+   - Factoring $F_b(z; S)$ over $\overline{\mathbb{F}_p((S^{1/6}))}$ places the $(b^2-1)/2$ $b$-torsion roots at $z = \Theta(S^{-1/6}) \to \infty$ (splitting field degree $\Theta(b^2)$), and even degree-2 factors $(1 - \alpha Z_\nu(x)^2)$ still hit Walls 1C-3 and 1C-4.
+
+---
+
+## 2. Part 2: Direct $\mathbb{F}_p$ Additive & Multiplicative Character-Sum Indicators
+
+Let $E/\mathbb{F}_p$ have prime order $M$, $\mathcal{S} = \{1, \dots, N_{\mathcal{S}}\}$ ($N_{\mathcal{S}} \le (M-1)/2$, so $x([i]P)$ are pairwise distinct, $\delta_\pm = 0$), and define:
+$$I_{\mathrm{add}}(\mathcal{S}, Q) := \frac{1}{p}\sum_{a \in \mathbb{F}_p} \mathbf{e}\!\left(\frac{-a\,x(Q)}{p}\right) S_{\mathcal{S}}(a), \qquad S_{\mathcal{S}}(a) := \sum_{i \in \mathcal{S}} \mathbf{e}\!\left(\frac{a\,x([i]P)}{p}\right),$$
+$$I_{\mathrm{mult}}(\mathcal{S}, Q) := \frac{1}{p-1}\sum_{\chi \in \widehat{\mathbb{F}_p^\times}} \overline{\chi}(x(Q)) M_{\mathcal{S}}(\chi), \qquad M_{\mathcal{S}}(\chi) := \sum_{\substack{i \in \mathcal{S} \\ x([i]P) \ne 0}} \chi(x([i]P)).$$
+Verified exact (`1.0000000000` on Hit $k=123$, `0.0000000000` on No-Hit $k=400$) on $E/\mathbb{F}_{1009}: y^2 = x^3 + 5x + 1$ (`#E = 1039` prime) in `Test 2A`.
+
+### 2.1 Theorem (Unconditional Parseval Signal-to-Noise Barrier — Even with an $O(1)$ Oracle for $S_{\mathcal{S}}(a)$)
+Let $X_a := \mathbf{e}(-a x(Q)/p) S_{\mathcal{S}}(a)$ for $a \in \mathbb{F}_p^\times$.
+- **Exact Mean (Signal):** $\mu := \frac{1}{p-1}\sum_{a \in \mathbb{F}_p^\times} X_a = \frac{p\,I_{\mathrm{add}}(\mathcal{S}, Q) - N_{\mathcal{S}}}{p - 1}$, giving exact Hit vs. No-Hit signal separation $\Delta\mu = \frac{p}{p - 1} \approx 1$.
+- **Exact Parseval Variance:** Define the negation-collision fraction $\delta_\pm := |\{i \in \mathcal{S} : M - i \in \mathcal{S}\}| / N_{\mathcal{S}} \in [0, 1]$ ($\delta_\pm = 0$ for any asymmetric interval $\mathcal{S} = \{1, \dots, N_{\mathcal{S}}\}$ with $N_{\mathcal{S}} \le (M-1)/2$). Since $\frac{1}{p}\sum_{a \in \mathbb{F}_p} |X_a|^2 = N_{\mathcal{S}}(1 + \delta_\pm)$ and $|X_0|^2 = N_{\mathcal{S}}^2$,
+  $$\operatorname{Var}_{a \in \mathbb{F}_p^\times}(X_a) = \frac{p}{p - 1}\left(N_{\mathcal{S}}(1 + \delta_\pm) - \frac{N_{\mathcal{S}}^2}{p}\right) - \mu^2$$
+  (verified to `< 1e-8` across $N_{\mathcal{S}} \in \{50, 100, 250, 500\}$ in `Test 2B`, e.g., at $N_{\mathcal{S}} = 250$: exact `187.6771`, $\operatorname{Std}(X_a) = 13.70$; sampling $\operatorname{Re}(X_a)$ without replacement over $R$ nonzero frequencies has variance $\approx \frac{1}{2}\operatorname{Var}(X_a)\frac{p-1-R}{(p-2)R}$, matching empirical accuracy `60.1%` at $R = 32 \approx \sqrt{p}$ and `92.8%` at $R = 500$, exact $\operatorname{Re}$-SNR `3.25`).
+- **Exact Conservation Across All Interval Sizes $N_{\mathcal{S}}$:** Distinguishing Hit from No-Hit via $R$ character samples requires $\operatorname{Std}(\bar{X}_R) \ll \Delta\mu \iff R = \Omega(N_{\mathcal{S}}(1 - N_{\mathcal{S}}/p))$. Partitioning $[1, M]$ into $M/N_{\mathcal{S}}$ sub-intervals therefore enforces:
+  $$(\text{\# intervals}) \times R = \frac{M}{N_{\mathcal{S}}}\cdot\Omega(N_{\mathcal{S}}) = \Omega(M), \qquad \max\!\left(\frac{M}{N_{\mathcal{S}}},\; R\right) \ge \Omega(\sqrt{M})!!$$
+  Even with a magical $O(1)$-time oracle for $S_{\mathcal{S}}(a)$, sub-$\sqrt{p}$ character sampling is information-theoretically impossible (`Test 2B` at $N_{\mathcal{S}} = 250, \sqrt{p} = 31.8$: empirical Hit/No-Hit accuracy is `53.1%` at $R = 5$, `56.4%` at $R = 16$, and `60.1%` at $R = 32 \approx \sqrt{p}$!).
+
+### 2.2 Bombieri–Weil / Kohel–Shparlinski Bounds & Universal Structured-Weight Obstruction (`Test 2C`)
+1. **Exact Exponential-Sum Bounds:**
+   - *Complete curve $E(\mathbb{F}_p)$ (Bombieri–Weil / Grothendieck–Ogg–Shafarevich):* Since $x(P)$ has a **double pole** at $O$ on the genus-$1$ curve $E$ ($\deg(x)_\infty = 2$, Swan conductor $2$; equivalently $\sum_{x\in\mathbb{F}_p}\chi_2(x^3+Ax+B)\mathbf{e}(ax/p)$ has $3$ tame points + Swan $1$ at $\infty$), the exact bound is **$|S_{E(\mathbb{F}_p)}(a)| \le 3\sqrt{p}$** (NOT $2\sqrt{p}$! Verified live on $E/\mathbb{F}_{1009}$: $\max_{a\ne 0}|S_{E(\mathbb{F}_p)}(a)| = 83.98 = 2.64\sqrt{p} \le 3\sqrt{p} = 95.29$). Moreover, $S_{E(\mathbb{F}_p)}(a)$ depends only on $E$ and carries zero information about $Q$ or $k$.
+   - *Incomplete interval $\mathcal{S}$ (Kohel–Shparlinski 2000):* $|S_{\mathcal{S}}(a)|, |M_{\mathcal{S}}(b)| \ll \sqrt{p}\log p$ (`Test 2C`: `32.65 = 1.03*sqrt(p)` additive, `33.07 = 1.04*sqrt(p)` multiplicative).
+2. **Parseval Kernel Energy Lower Bound for ALL Structured Weights $w(a)$:**
+   For **any** weight vector $w: A \to \mathbb{C}$ supported on $|A| = R$ with $\sum_{a \in A} w(a) = 1$ (kernel $K_w(u) = \sum_{a \in A} w(a)\mathbf{e}(au/p)$, $K_w(0) = 1$), Parseval + Cauchy–Schwarz forces
+   $$\sum_{u \in \mathbb{F}_p^\times} |K_w(u)|^2 = p\sum_{a \in A} |w(a)|^2 - 1 \ge \frac{p}{R} - 1,$$
+   attained uniquely by **uniform** weights! Any smooth taper (Fejér, Gaussian) strictly *increases* off-diagonal kernel noise (`Test 2C` at $R \le 64 \ll N_{\mathcal{S}} = 250$):
+   - Uniform Contiguous ($|A|=64$): off-diag $\|K\|_2^2 = 14.77 = p/64 - 1$, `SNR = 0.850`.
+   - Fejér Triangular ($|A|=63$): off-diag $\|K\|_2^2 = 20.03 > 15.02$, `SNR = 0.521` (worse!).
+   - Gaussian Tapered ($|A|=63$): off-diag $\|K\|_2^2 = 25.85 > 15.02$, `SNR = 0.477` (worse!).
+   - QR + Kloosterman ($|A|=64$): off-diag $\|K\|_2^2 = 16.61 > 14.77$, `SNR = 0.866`.
+3. **Unconditional Zero-Mean Curve-Restricted Cauchy–Schwarz Theorem (Uniform for ALL $N_{\mathcal{S}} \le |X_E|/2$):**
+   Define the zero-mean curve-supported test function $h(x_0) := \mathbf{1}_{X(\mathcal{S})}(x_0) - \theta\,\mathbf{1}_{X_E}(x_0)$ where $\theta := N_{\mathcal{S}}/|X_E| \le 1/2$, so $\hat{h}(0) = 0$ identically! Since each non-2-torsion $x \in X_E := x(E(\mathbb{F}_p))$ lifts to two points $(x,\pm y)$, $\widehat{\mathbf{1}_{X_E}}(a) = \frac{1}{2}S_{E(\mathbb{F}_p)}(a)$ for odd prime $M$ (within $\pm 3/2$ in general), giving $|\hat{h}(a)| \le |S_{\mathcal{S}}(a)| + \frac{\theta}{2}|S_{E(\mathbb{F}_p)}(a)| + \frac{3\theta}{2} \le C\sqrt{p}\log p$ for all $a \ne 0$. Any $R$-sparse trigonometric polynomial $g(x_0) = \sum_{a \in A} c_a \mathbf{e}(-a x_0/p)$ approximating $\mathbf{1}_{X(\mathcal{S})}$ to error $\le 1/4$ on $X_E$ and obeying the relative-$L^2$ energy bound $\|g\|_{L^2(\mathbb{F}_p)} \le C_0 \|\mathbf{1}_{X(\mathcal{S})}\|_{L^2(\mathbb{F}_p)} = C_0\sqrt{N_{\mathcal{S}}}$ (equivalently $\sum_{a\in A}|c_a|^2 \le C_0^2 N_{\mathcal{S}}/p$, ruling out huge off-curve blowup on $\mathbb{F}_p \setminus X_E$) satisfies
+   $$\frac{1}{2} N_{\mathcal{S}}(1 - \theta) \le \operatorname{Re}\langle g, h \rangle \le C_0\sqrt{\frac{N_{\mathcal{S}}}{p}}\cdot\sqrt{R}\max_{a \ne 0}|\hat{h}(a)| \le C_0 C \sqrt{N_{\mathcal{S}} R}\log p,$$
+   yielding **uniformly for all $N_{\mathcal{S}} \le |X_E|/2$**:
+   $$R \ge \frac{(1 - \theta)^2}{4 C_0^2 C^2 \log^2 p}\,N_{\mathcal{S}} = \Omega\!\left(\frac{N_{\mathcal{S}}}{C_0^2 \log^2 p}\right) \implies \max\!\left(\frac{M}{N_{\mathcal{S}}},\; R\right) \ge \Omega\!\left(\frac{\sqrt{M}}{C_0 \log p}\right)!$$
+   Verified in `Test 2C` across $N_{\mathcal{S}} \in \{32, 100, 250\}$ at $C_0 = 1$ (exact $\hat{h}(0) = 0$; e.g., already at $N_{\mathcal{S}} = 32 \approx \sqrt{M}$, $\max_{a\ne 0}|\hat{h}(a)| = 13.21 \implies R \ge 40.74 > N_{\mathcal{S}}$!).
+   *(And for higher moments: $k$-th power $S_{\mathcal{S}}(a)^k$ tests $k$-fold $x$-sums with $N_{\mathcal{S}}^k/p$ collisions once $N_{\mathcal{S}} \ge p^{1/k}$; polynomial moments $\sum_{i \in \mathcal{S}} x([i]P)^r$ require $R \ge N_{\mathcal{S}}$ by Lagrange interpolation degree $\implies \max(M/N_{\mathcal{S}}, R) \ge \Omega(\sqrt{M})$.)*

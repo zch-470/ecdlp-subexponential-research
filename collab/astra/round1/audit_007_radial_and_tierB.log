@@ -1,0 +1,35 @@
+==============================================================================
+AUDIT 1: radial.md — Complex H Verification of Eq. (4) & (6), Cube B=125
+==============================================================================
+  [PASS] 1A Complex H direct check of Eq. (4) across 24 cusps (B=13, 25 [gcd(C,B)=5], 65): max rel err = 7.94e-13 < 1e-11!
+  [PASS] 1B Cube prime power B=5^3=125 (A=182, C=265, gcd(C,B)=5, D=915): 1042 phase checks & gcd(eta,a)=1 ALL PASS!
+  [PASS] 1C Multi-jet (11)-(12) ALL r=1..3: B=13, h=2 (D= 9, dim W_j= 4, E_j= 6, dim W_h= 10, min_H=  8)
+  [PASS] 1C Multi-jet (11)-(12) ALL r=1..3: B=13, h=4 (D= 9, dim W_j=10, E_j= 9, dim W_h= 29, min_H= 27)
+  [PASS] 1C Multi-jet (11)-(12) ALL r=1..4: B=17, h=2 (D=16, dim W_j= 5, E_j=12, dim W_h= 15, min_H= 10)
+  [PASS] 1C Multi-jet (11)-(12) ALL r=1..4: B=17, h=4 (D=16, dim W_j=15, E_j=18, dim W_h= 50, min_H= 47)
+  [PASS] 1C Multi-jet (11)-(12) ALL r=1..5: B=25, h=2 (D=34, dim W_j= 7, E_j=28, dim W_h= 27, min_H= 20)
+  [PASS] 1C Multi-jet (11)-(12) ALL r=1..5: B=25, h=4 (D=34, dim W_j=27, E_j=42, dim W_h=104, min_H=102)
+  [PASS] 1D §7 B=4^r+1 (r=1..24, 69 prime factors): 0 excluded hits; emp density=0.4360 (~7/16=0.4375), exact v2=2=0.3339 (~1/3=0.3333)!
+  [PASS] 1E Lattice bound (9) verified directly on Lambda_v (b'=65, S=14): exact O(S^2/lam^2 + S^4/b')!
+
+==============================================================================
+AUDIT 2: one_reciprocal.md — Ordinary Char-2 & Char-3 (d=1) Inseparable Checks
+==============================================================================
+  [PASS] 2 Char-2 ORDINARY F_{2^8} (y^2+xy=x^3+x^2+1): ORDINARY (|E[2]|=2, d=1), M=3, [b]=[2], geom fiber=2, mult=2, 36 centered checks exact!
+  [PASS] 2 Char-3 ORDINARY F_{3^6} (y^2=x^3+x^2+a6): ORDINARY (|E[3]|=3, d=1), M=7, [b]=[3], geom fiber=3, mult=3, 196 centered checks exact!
+
+==============================================================================
+AUDIT 3: affine.md — Unequal-Norm Fixtures (||b||^2 != ||b'||^2) & Char-2 Even Polys
+==============================================================================
+  [PASS] 3A PROVED BONUS RIGIDITY: under rho > 4 h B^2 (h>=2), |v_1^2 - v_0 v_2| <= 8 B^2 < rho forces |v_i| constant along every cycle => lam == +-1 (mod rho) => ||b||^2 == ||b'||^2 AUTOMATICALLY!
+  [PASS] 3B Char-2 alpha=-1 fixture (M=79, R=(-1,3,2), v=(2,1,-1)): fixed orbit gives nonzero EVEN poly {(0, (1, 1)): -2} (==0 mod 2); all 39 2-orbits == 0 in Z!
+
+==============================================================================
+AUDIT 4: lang.md — Direct Zero-Count Bound (7), |T| <= h+1, & J(Z) Irreducibility
+==============================================================================
+  [PASS] 4 Supersingular F_47 (alpha=0) (r=48): B_s cocycle exact; max zeros (D=3,k=1)=4 <= 30.8, (D=3,k=2)=4 <= 49.9!
+  [PASS] 4 Ordinary F_101 (alpha!=0) (r=106): B_s cocycle exact; max zeros (D=3,k=1)=4 <= 43.9, (D=3,k=2)=5 <= 71.7!
+
+==============================================================================
+ALL ORTHOGONAL ADVERSARIAL AUDIT CHECKS FOR #007 PASSED (EXIT CODE 0)!
+==============================================================================

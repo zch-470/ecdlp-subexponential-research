@@ -1,0 +1,27 @@
+=== TEST 1 (Theorem 1): {4, 8} Uniqueness, 165/2501 vs 3/31 Mass, G=12 & G=16 ===
+  [PASS] 1A Ternary Golay G_12 -> D_12^+ (0 norm-1, 264 roots); exact m=3 plane law (165/2501, 576/2501, 1760/2501) != Siegel mass (3/31, 6/31, 22/31)!
+  [PASS] 1B Empirical walk sample at m=5: 22/24 non-split (D_12^+=8, E_8(+)Z^4=14, Z^12=2)!
+  [PASS] 1B Empirical walk sample at m=7: 22/24 non-split (D_12^+=4, E_8(+)Z^4=18, Z^12=2)!
+  [PASS] 1C/1D Witt index, G_12(+)C_4 Construction-A non-split (4<16 norm-1), G=16 octonions (0 norm-1), & HR rho(16)=9!
+
+=== TEST 2 (Theorem 2): Row Convention Fix, I_4 (+) c_0 I_4, & Astra Rank-4 Reduction ===
+  [PASS] 2A/2B Row convention (a=2,b=1,M=5), non-graph singular, & 27 I_4(+)c_0 I_4 instances PASS!
+  [PASS] 2C Astra #034 Rank-4 arbitrary small-P reduction PASS (unit_z=104, zero_z=5, split_z=29)!
+
+=== TEST 3 (Theorem 3): M=231, Carmichael 561, DET-CONIC ==_P DET-4-SQ, & Prime Powers ===
+  [PASS] 3A/3B/3C M=231 (58,130), Carmichael 561, DET-CONIC==_P DET-4-SQ (incl. (0,0,4,7) & (0,5,0,0)), Hensel, & Schoof PASS!
+
+=== TEST 4 (Theorem 4): Exact 2^{15/8}, 291-bit Counterexample, M=65/901 R=0 Fix, & RSA Semiprimes ===
+  [PASS] 4A Exact 2^(15/8) (<3.66802) & 291-bit counterexample to 3.668 verified; M=65 & M=901 R=0 fixed at k=1!
+  [PASS] 4B   64-bit hard RSA semiprimes (3x3, 1x1, 1x3 mod 4): 3/3 SOLVED in k=[1, 1, 1]!
+  [PASS] 4B  128-bit hard RSA semiprimes (3x3, 1x1, 1x3 mod 4): 3/3 SOLVED in k=[1, 1, 1]!
+  [PASS] 4B  256-bit hard RSA semiprimes (3x3, 1x1, 1x3 mod 4): 3/3 SOLVED in k=[1, 1, 1]!
+  [PASS] 4B  512-bit hard RSA semiprimes (3x3, 1x1, 1x3 mod 4): 3/3 SOLVED in k=[1, 1, 1]!
+  [PASS] 4B 1024-bit hard RSA semiprimes (3x3, 1x1, 1x3 mod 4): 3/3 SOLVED in k=[4, 1, 1]!
+  [PASS] 4B 2048-bit hard RSA semiprime  (3x3 mod 4): SOLVED in k=1 step(s)!
+
+=== TEST 5 (Theorem 5): Single 8-Sq Cert, Fam 3 F_137 Fix, Real F_p & Counted F_{r^2} Curves ===
+  [PASS] 5A Astra #034 Fam 3 F_137 regression (y^2=x^3+x+30, N=132, M=A=Delta=11) fixed via 8-sq cert & small-A peel!
+  [PASS] 5B/5C Real F_p curves: Fam1=134, Fam2=33, Fam3(all-tau 8-sq)=104, Fam4-k2=51, Fam4-k3=139, Fam5b(uncapped D)=435; REAL counted F_{r^2}=12 (3 composite M)!
+
+ALL 5 TARGET (i) VERIFICATION & ASTRA #034 REGRESSION SUITES PASSED (EXIT 0).

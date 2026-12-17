@@ -1,0 +1,17 @@
+# Python caches & temporary artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.DS_Store
+__MACOSX/
+._*
+Thumbs.db
+
+# Empty scratch folder
+neon-workspace/
+
+# External third-party baseline preprint sources (cited by URL in README.md)
+hexagon-2612.02490v1-source/
+collab/astra/ecc_handoff/sources/zhang-v1/
+collab/astra/kiltz/fourfold.tex

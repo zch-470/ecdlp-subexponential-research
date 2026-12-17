@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@mdit/plugin-katex": "^1.2.1",
+    "katex": "^0.19.1",
+    "markdown-it": "^15.1.0",
+    "playwright-core": "^1.66.0"
+  }
+}

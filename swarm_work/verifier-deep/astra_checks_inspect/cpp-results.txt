@@ -1,0 +1,2 @@
+p=2, precision=4, q=4096, checks=3, nodes=145800, nonunit U pairs=2
+p=3, precision=9, q=6561, checks=3, nodes=145800, nonunit U pairs=3

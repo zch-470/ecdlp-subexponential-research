@@ -1,0 +1,50 @@
+==============================================================================
+TEST 1: Parameter Audit, 1-Var Schur-Lifting (h != 0 -> h = 0), & ECDLP Wedge
+==============================================================================
+  [PASS] 1-Var Schur-Lifting (positive shift h=(2.7, 1.4)):
+         exact=2.090484080194853, recovered=2.090484080194853, rel_err=2.2e-46
+  [PASS] 1-Var Schur-Lifting (mixed/negative shift h=(-1.8, 3.2)):
+         exact=0.01374630662240039, recovered=0.01374630662240039, rel_err=8.18e-45
+
+  [ECDLP Unimodular Block Spectrum & Diagonal Sharpness-Flatness Wedge]:
+    L=  1e+02: eigs=[0.000254, ..., 1.78, ..., 2.94e+4], kappa=1.16e+8, 1/sqrt(A_00)=0.657, sqrt(A^-1_00)=62.8, rho_0=95.6
+    L=  1e+04: eigs=[2.42e-8, ..., 1.79, ..., 2.43e+8], kappa=1.0e+16, 1/sqrt(A_00)=0.657, sqrt(A^-1_00)=6.42e+3, rho_0=9.78e+3
+    L=  1e+06: eigs=[2.04e-12, ..., 1.81, ..., 2.34e+12], kappa=1.15e+24, 1/sqrt(A_00)=0.657, sqrt(A^-1_00)=7.0e+5, rho_0=1.07e+6
+
+Shift test (mpf('0.09016318060912620280713589876764853741794793718856521776173254'), 12, 336)
+==============================================================================
+TEST 3: Theorem B — Arbitrary-Dim Rank-1 Sharp Solver (3D/4D/6D Irrational!)
+==============================================================================
+  [PASS] 3D IRRATIONAL v=(0.5,-0.7,sqrt(0.26)) vs exact brute force (L=12):
+         exact=28.76474622163717, HS=28.76474622163717, rel_err=2.34e-24 (54 panels, 1080 evals)
+  [PASS] 4D IRRATIONAL v=(0.4,-0.6,0.5,-sqrt(0.23)) vs exact brute force (L=5):
+         exact=20.51319805772883, HS=20.51319805772883, rel_err=5.17e-28 (28 panels, 504 evals)
+
+  [Multi-Dim High-kappa Scaling Benchmark (Irrational Rank-1 Sharp, LINEAR in log kappa!)]:
+    Dim | kappa    | Panels | Time(ms) | Value (16 sig figs)      | GL14 vs GL20 Diff
+    ----+----------+--------+----------+--------------------------+------------------
+     3D | 10^4     |     81 |   7278.4 | 2002.20680124545         | 5.93e-19
+     3D | 10^8     |    189 |  11015.3 | 19446788.41767111        | 5.86e-19
+     3D | 10^12    |    291 |  13719.9 | 194410532231.2186        | 5.86e-19
+     4D | 10^8     |    209 |  13597.7 | 106925781477.3739        | 1.41e-19
+     4D | 10^12    |    323 |  17045.2 | 1.068875316705662e+17    | 1.41e-19
+     6D | 10^10    |    186 |  12440.7 | 2.535849488234761e+23    | 5.43e-18
+
+  [3D Irrational d_sharp=1 Persistent Theta(1/L) Boundary-Ray Discrepancy]:
+    L=10^2: disc=2002.20680125, bulk_cont=1944.00233168, (disc-bulk)/L = 0.5820447 (rel_err = 0.02907 = Theta(1/L)!)
+    L=10^3: disc=194989.428495, bulk_cont=194409.855732, (disc-bulk)/L = 0.57957276 (rel_err = 0.002972 = Theta(1/L)!)
+    L=10^4: disc=19446788.4177, bulk_cont=19440995.1965, (disc-bulk)/L = 0.57932212 (rel_err = 0.0002979 = Theta(1/L)!)
+
+==============================================================================
+TEST 6: Obstructions 2 & 5 — Discrete Plackett Pole Failure & Mordell Rank
+==============================================================================
+  [PASS] Discrete Plackett pole non-annihilation verified to < 1e-45:
+         (2*pi*i*w)/(1 - e^(-2*pi*i*w)) leaves ALL m != 0 poles 2*w^2/(w^2 - m^2) alive!
+
+  [2D Positive-Definite Mordell/Zwegers Kernel SVD Rank vs log(L)]:
+    L=10^2 (2*ln L =   9.2): rk_unw(1e-4/L) =  15 (rk/ln L = 3.26), rk_norm(1e-6) =  16 (rk/ln L = 3.47)
+    L=10^4 (2*ln L =  18.4): rk_unw(1e-4/L) =  33 (rk/ln L = 3.58), rk_norm(1e-6) =  31 (rk/ln L = 3.37)
+    L=10^6 (2*ln L =  27.6): rk_unw(1e-4/L) =  57 (rk/ln L = 4.13), rk_norm(1e-6) =  46 (rk/ln L = 3.33)
+    L=10^8 (2*ln L =  36.8): rk_unw(1e-4/L) =  84 (rk/ln L = 4.56), rk_norm(1e-6) =  61 (rk/ln L = 3.31)
+  [PASS] Positive-definite Mordell t-integral kernel exhibits clean Omega(log L) diagonal rank!
+
